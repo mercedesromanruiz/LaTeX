@@ -123,6 +123,56 @@
       \field{title}{OWID Homepage}
       \field{year}{2024}
     \endentry
+    \entry{Accionamientos_Electricos}{book}{}{}
+      \name{author}{4}{}{%
+        {{hash=bb74bf529b0b5d68b75efb1b7a12937d}{%
+           family={González\bibnamedelima Prieto},
+           familyi={G\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Ángel},
+           giveni={Á\bibinitperiod}}}%
+        {{hash=220e14585252d42f90477fa79ee92aeb}{%
+           family={Aciego\bibnamedelima Gallardo},
+           familyi={A\bibinitperiod\bibinitdelim G\bibinitperiod},
+           given={Juan\bibnamedelima José},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=aeb0afc0148ec678eafc798700a405e4}{%
+           family={González\bibnamedelima Prieto},
+           familyi={G\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Ignacio},
+           giveni={I\bibinitperiod}}}%
+        {{hash=7b15934b17f808343458eff95b4453f4}{%
+           family={Durán\bibnamedelima Martínez},
+           familyi={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Mario\bibnamedelima Javier},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {spa}%
+      }
+      \list{location}{1}{%
+        {Madrid}%
+      }
+      \list{publisher}{1}{%
+        {Paraninfo}%
+      }
+      \strng{namehash}{75ad6ee896669b63861a22d517297f59}
+      \strng{fullhash}{af1b29918e93afe91cedd82de0fa445d}
+      \strng{fullhashraw}{af1b29918e93afe91cedd82de0fa445d}
+      \strng{bibnamehash}{75ad6ee896669b63861a22d517297f59}
+      \strng{authorbibnamehash}{75ad6ee896669b63861a22d517297f59}
+      \strng{authornamehash}{75ad6ee896669b63861a22d517297f59}
+      \strng{authorfullhash}{af1b29918e93afe91cedd82de0fa445d}
+      \strng{authorfullhashraw}{af1b29918e93afe91cedd82de0fa445d}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Accionamientos eléctricos : Fundamentos, control y aplicaciones}
+      \field{isbn}{978-84-1366-520-7}
+      \field{title}{Accionamientos eléctricos : Fundamentos, control y aplicaciones}
+      \field{year}{2022}
+      \keyw{Accionamiento eléctrico}
+    \endentry
     \entry{infineonAN2017-46}{report}{}{}
       \name{author}{1}{}{%
         {{hash=8aea662ff77fef4f35191d192d1b1114}{%
@@ -392,6 +442,42 @@
       \endverb
       \keyw{Inverters;Power system stability;Synchronous generators;Stability analysis;Impedance;Frequency control;Voltage control;Power grids;Grid forming;Droop control;grid disturbance;grid-forming inverters (GFMIs);small signal;stability analysis;strong grid;virtual synchronous generator (VSG);weak grid}
     \endentry
+    \entry{Sze_Physics}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=f349932f80e2a572d66ce8bc5d583f93}{%
+           family={Sze},
+           familyi={S\bibinitperiod},
+           given={S.\bibnamedelimi M.},
+           giveni={S\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=3a098cf0efb234b77c1016e613b83730}{%
+           family={Ng},
+           familyi={N\bibinitperiod},
+           given={Kwok\bibnamedelima K.},
+           giveni={K\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Hoboken, NJ}%
+      }
+      \list{publisher}{1}{%
+        {John Wiley \& Sons}%
+      }
+      \strng{namehash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{fullhash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{fullhashraw}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{bibnamehash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{authorbibnamehash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{authornamehash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{authorfullhash}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \strng{authorfullhashraw}{e10c414f32ebc84d69221aa1c9dba1d5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3}
+      \field{isbn}{978-0-471-14323-9}
+      \field{title}{Physics of Semiconductor Devices}
+      \field{year}{2007}
+    \endentry
     \entry{MathWorks_GraphDataExtractor}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
@@ -540,6 +626,7 @@
       \keyw{MOSFET;Costs;Silicon carbide;Multichip modules;Switches;High-voltage techniques;Logic gates;gate driver;Power Module;Series-Connected}
     \endentry
   \enddatalist
+  \missing{15}
 \endrefsection
 \endinput
 

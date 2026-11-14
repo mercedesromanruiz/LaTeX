@@ -1,22 +1,33 @@
 \chapter{Estado del Arte}
 
+En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el MOSFET. Después se centra en el MOSFET de carburo de silicio, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los módulos inteligentes de potencia, ya que el MOSFET que se modela en este proyecto forma parte de uno de ellos.
+
 \section{Evolución de los Inversores}
 
-El sistema eléctrico actual está experimentando un cambio profundo, derivado del reemplazo progresivo de los generadores síncronos basados en combustibles fósiles por fuentes de energía renovables, como la solar o la eólica. Estas fuentes se conectan a la red mediante recursos basados en inversores (IBRs, por sus siglas en inglés), que asumen así un papel cada vez más relevante en la estabilidad y la fiabilidad del sistema. Desde este punto de vista, las estrategias de control de los IBRs resultan críticas para facilitar una integración fluida de las energías renovables.
+Un inversor es un convertidor electrónico de potencia que transforma corriente continua (DC) en corriente alterna (AC) de amplitud y frecuencia variables. \cite{Accionamientos_Electricos}. Como se ha visto en la introducción, es el elemento que permite inyectar en la red la energía que generan los paneles fotovoltaicos o alimentar el motor de un vehículo eléctrico a partir de su batería.
 
-En la actualidad, la mayoría de los IBRs operan en modo seguidor de red (\textit{Grid-Following} o GFL), basado en técnicas de sincronización con la red como el lazo de seguimiento de fase (PLL, por sus siglas en inglés). En este modo, el inversor sigue la tensión de la red e inyecta la corriente necesaria, por lo que se comporta como una fuente de corriente. Esta característica lo distingue de los generadores síncronos, que actúan como fuentes de tensión a una frecuencia constante. Dada la fuerte dependencia del lazo de sincronización, en condiciones de red débil los inversores GFL presentan un comportamiento no deseado, caracterizado por oscilaciones de baja frecuencia que pueden derivar en inestabilidad. Esta limitación, junto con su falta de capacidad para soportar la red, ha motivado el desarrollo de los inversores formadores de red (\textit{Grid-Forming} o GFM), concebidos para proporcionar regulación de tensión y de frecuencia en sistemas que no cuentan con generadores síncronos.
+La topología más extendida es el inversor trifásico en puente (Figura \ref{fig: Inversor Trifasico de dos niveles}), también conocido como inversor trifásico de dos niveles porque cada una de sus salidas solo puede conectarse al positivo o al negativo de la tensión continua. Está formado por seis interruptores dispuestos en serie dos a dos, de manera que cada pareja forma una rama. La tensión de salida se obtiene abriendo y cerrando estos interruptores mediante técnicas como la modulación por ancho de pulso (PWM, \textit{Pulse Width Modulation}), que determina el ancho de los pulsos para conseguir una señal lo más parecida posible a una senoide de la amplitud y frecuencia deseadas. \cite{Accionamientos_Electricos}.
 
-El comportamiento de los inversores GFM es el opuesto: emulan una fuente de tensión. Frente a sus homólogos seguidores de red, que se sincronizan mediante PLL y requieren estar conectados a una red robusta, los GFM utilizan principalmente conceptos de sincronización basados en el control de potencia para establecer la tensión. Por ello, no solo son capaces de operar en redes débiles, sino que también proporcionan servicios auxiliares críticos, como el soporte de tensión, de frecuencia y de inercia. Se prevé, por tanto, que desempeñen un papel protagonista en los sistemas eléctricos futuros~\cite{10457945}.
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.75 \textwidth]{Imagenes/inversor_trifasico.png}
+    \caption{Inversor trifásico de dos niveles.}
+    \label{fig: Inversor Trifasico de dos niveles}
+\end{figure}
 
-La electrónica de potencia no es determinante únicamente en la red eléctrica, sino también en el sector del transporte. La creciente demanda de vehículos eléctricos ha impulsado el desarrollo tecnológico en este ámbito, ya que los usuarios exigen autonomías más prolongadas, tiempos de carga más cortos y soluciones económicamente viables. La autonomía puede mejorarse optimizando las baterías y/o incrementando la eficiencia de los inversores. En este contexto adquieren relevancia los semiconductores de banda ancha (WBG, por sus siglas en inglés), como el carburo de silicio (SiC) y el nitruro de galio (GaN), que permiten alcanzar mayores velocidades de conmutación, menores pérdidas y una excelente resistencia a altas temperaturas. En particular, los transistores MOSFET de SiC se han consolidado como una solución muy prometedora para optimizar el rendimiento de los inversores en aplicaciones de tracción eléctrica. Frente al silicio tradicional, ofrecen ventajas sustanciales: menores pérdidas de conmutación, alta eficiencia y una capacidad superior para operar a frecuencias elevadas~\cite{11648147}.
+Cada uno de estos interruptores es un dispositivo semiconductor, y sus características limitan las del inversor: la tensión y la corriente que soporta fijan la potencia, la rapidez con la que conmuta fija la frecuencia de trabajo y sus pérdidas determinan el rendimiento. Por este motivo, la evolución de los inversores ha estado marcada por la aparición de nuevos dispositivos, siempre con el objetivo de trabajar con mayores potencias, mayores frecuencias de conmutación y mayor eficiencia \cite{Accionamientos_Electricos}. Los más utilizados son los siguientes:
 
-Sin embargo, para explotar al máximo estas ventajas a nivel de sistema, y mejorar simultáneamente la densidad de potencia y las funcionalidades de los convertidores, el diseño del empaquetado resulta fundamental. En este contexto, los módulos inteligentes de potencia (\textit{Intelligent Power Modules} o IPM) han ganado interés como solución prometedora, ya que integran dispositivos de potencia, controladores de puerta y funcionalidades auxiliares en un solo paquete. Esta integración no solo reduce la complejidad del circuito periférico, sino que también mejora la fiabilidad y facilita el diseño de convertidores de potencia compactos e inteligentes~\cite{11630585}.
+\begin{itemize}
+    \item Tristor. Entra en conducción al excitar su puerta, pero su apagado depende de la corriente que circula por él, lo que dificulta el control. Soporta tensiones y corrientes muy elevadas, por lo que se emplea en sistemas de muy alta potencia.
+    \item MOSFET. Se controla por tensión tanto en el encendido como en el apagado. Su conmutación es rápida y con pocas pérdidas, y tradicionalmente se ha utilizado en aplicaciones de baja y media potencia.
+    \item IGBT. Combina el control por tensión del MOSFET con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los $20 kHz$ y es el dispositivo más utilizado en los inversores de media y alta potencia.
+\end{itemize}
 
-En conjunto, tanto el control avanzado de los inversores como los avances en semiconductores y empaquetado apuntan hacia convertidores más eficientes, fiables y capaces de dar soporte a sistemas eléctricos con una alta penetración de energías renovables.
+El último paso de esta evolución no ha sido un dispositivo nuevo, sino un material nuevo. Los rangos de potencia y frecuencia anteriores se encuentran en constante evolución gracias a los dispositivos basados en carburo de silicio (SiC) y nitruro de galio (GaN) \cite{Accionamientos_Electricos}, que conmutan más rápido, tienen menos pérdidas y soportan temperaturas más altas que los de silicio \cite{11648147}. De este modo, un MOSFET de SiC puede trabajar en las potencias que hasta ahora estaban reservadas al IGBT.
+
+Este cambio llega, además, en un momento en el que al inversor se le exige cada vez más. En la red eléctrica, los inversores que conectan las fuentes renovables van sustituyendo a los generadores síncronos y empiezan a asumir sus funciones de soporte de tensión y frecuencia \cite{10457945}. En el vehículo eléctrico, la demanda de autonomías más largas y cargas más rápidas requiere convertidores más eficientes \cite{11648147}. Y en el control de motores en la industria se buscan equipos cada vez más compactos y fiables, lo que está llevando a sustituir los módulos del IGBT por otros basados en MOSFET de SiC \cite{11269412}.
 
 \section{Tecnologías de Semiconductores}
-
-% Libro Tecnología Electrónica (PACHECO)
 
 Según la teoría de las bandas de energía de los sólidos, los materiales pueden clasificarse en aislantes, semiconductores y conductores en función de la cantidad de energía que debe recibir un electrón para saltar el intervalo entre la banda de valencia y la de conducción, conocido como banda prohibida. En los aislantes, este intervalo es grande, mientras que en los semiconductores es relativamente estrecho. En conductores como el cobre, las bandas de conducción y de valencia se solapan. (Figura \ref{fig: Distribucion de bandas de energia en los solidos.})
 
@@ -33,9 +44,7 @@ El verdadero interés de los semiconductores reside en que se puede modificar su
 
 \subsection{Transistor MOSFET}
 
-% Libro Tecnología Electrónica (PACHECO)
-
-El MOSFET pertenece a la familia de transistores de efecto de campo que completan el JFET (FET de unión) y el MESFET (metal-semiconductor). Otros términos con los que se conoce al MOSFET son IGFET, MISFET o MOST. La tecnología MOSFET se divide en N-MOS (canal N) y C-MOS (canales p y n complementarios en el mismo substrato), estando la tecnología P-MOS en desuso dada la escasa movilidad de los semiconducores tipo p. El transistor MOSFET se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
+El MOSFET pertenece a la familia de transistores de efecto de campo que completan el JFET (FET de unión) y el MESFET (metal-semiconductor). Otros términos con los que se conoce al MOSFET son IGFET, MISFET o MOST. La tecnología MOSFET se divide en N-MOS (canal N) y C-MOS (canales p y n complementarios en el mismo substrato), estando la tecnología P-MOS en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor MOSFET se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
 
 Los parámetros importantes del MOSFET son:
 \begin{itemize}
@@ -59,7 +68,7 @@ A continuación se analiza el comportamiento del MOSFET en diferentes regiones d
 
 \subsubsection{Región de corte}
 
-En esta región, la tensión de puerta es menor que la tensión umbral. No se crea canal, y la corriente que circula entre derandor y fuente, $I_D$, se puede estudiar como la de un transistor bipolar lateral (n+ - p - n+)
+En esta región, la tensión de puerta es menor que la tensión umbral. No se crea canal, y la corriente que circula entre drenador y fuente, $I_D$, se puede estudiar como la de un transistor bipolar lateral (n+ - p - n+)
 
 \begin{equation}
     I_D = e ^ {\frac{q (V_G - V_T)}{K \cdot T}}
@@ -69,17 +78,17 @@ donde $q$ es la carga del electrón, $K$ es la constante de Boltzmann, $T$ es la
 
 \subsubsection{Región lineal}
 
-Cuando la tensión de puerta es mayor al umbral, se crea un canal tipo n entre fuente y drenador. Por este canal puede ahora circular la corriente $I_D$ de mayoritarios (electrones). Mientras que la tensión en drenador. $V_D$, sea mucho menor que ($V_G - V_T$), o sea, la tensión en drenador tenga un valor pequeño, se cumplirá que:
+Cuando la tensión de puerta es mayor al umbral, se crea un canal tipo n entre fuente y drenador. Por este canal puede ahora circular la corriente $I_D$ de mayoritarios (electrones). Mientras que la tensión en drenador, $V_D$, sea mucho menor que ($V_G - V_T$), o sea, la tensión en drenador tenga un valor pequeño, se cumplirá que:
 
 \begin{equation}
     I_D \approx \frac{Z}{L} \mu_n C_O (V_G - V_T) V_D
 \end{equation}
 
-Conforme aumenta $V_D$, el campo eléctrico se hace más fuerte cerca del denador, y el estrechamiento del canal también es más intenso en esta zona. Llega un momento en el que el canal se estrangula ($V_D = V_{Dsat}$), y entonces se dice que el drenador se ha saturado. En esta situación $I_D$ alcanza un valor de saturación, $I_{DSS}$, prácticamente constante aunque se varíe $V_D$.
+Conforme aumenta $V_D$, el campo eléctrico se hace más fuerte cerca del drenador, y el estrechamiento del canal también es más intenso en esta zona. Llega un momento en el que el canal se estrangula ($V_D = V_{Dsat}$), y entonces se dice que el drenador se ha saturado. En esta situación $I_D$ alcanza un valor de saturación, $I_{DSS}$, prácticamente constante aunque se varíe $V_D$.
 
 \subsubsection{Región de saturación}
 
-Si, una vez estrangulado el canal, se sigue aumentando $V_D$, la corriente de drenador alzanzada con $V_D$ será:
+Si, una vez estrangulado el canal, se sigue aumentando $V_D$, la corriente de drenador alcanzada con $V_D$ será:
 
 \begin{equation}
     I_{Dsat} = \frac{Z}{L} \mu_n C_O (V_G - V_T)^2 / 2
@@ -97,9 +106,59 @@ La frecuencia de transición se define como aquella para la cual se cumple que $
 
 Un MOSFET de SiC es un dispositivo de conmutación de potencia que utiliza carburo de silicio como material semiconductor en lugar del silicio convencional. Conserva el principio de funcionamiento del MOSFET, es decir, el control por tensión mediante una puerta aislada y la conducción por portadores mayoritarios, pero lo combina con las propiedades de un material de banda ancha.
 
-Las ventajas de esta tecnología tienen su origen en el propio material. La banda prohibida del SiC es considerablemente más ancha que la del silicio, lo que le permite soportar campos eléctricos mucho más intensos. Gracias a ello, el dispositivo puede bloquear tensiones elevadas con una resistencia en conducción reducida y, por tanto, con menores pérdidas. Además, el SiC conduce el calor mejor que el silicio, lo que facilita su evacuación y permite reducir el sistema de refrigeración. Por otro lado, al ser un dispositivo unipolar, carece de la corriente de cola que presentan los IGBT de silicio durante el apagado, debida a la recombinación de portadores minoritarios. Esto le permite conmutar a frecuencias mucho más altas y disminuir así el tamaño de los componentes pasivos.
+\subsection{Propiedades del carburo de silicio}
+El SiC pertenece, junto con el GaN, a los semiconductores de banda ancha (WBG, \textit{Wide Bandgap}). Como su nombre indica, su banda prohibida es mayor que la del silicio, y de ahí derivan el resto de sus propiedades. En la Tabla \ref{tab: propiedades SiC} se elabora una comparativa entre los tres materiales.
 
-La Figura~\ref{fig: Aplicaciones WBG} muestra el ámbito de aplicación de cada tecnología en función de la potencia y la frecuencia. El SiC destaca en aplicaciones de alta potencia que exigen más eficiencia y velocidad de conmutación de las que ofrece el silicio, como los inversores fotovoltaicos, los cargadores de vehículos eléctricos y los convertidores DC-DC de alta potencia. Sus bajas pérdidas, sus tensiones nominales iguales o superiores a 1200~V y su estabilidad térmica lo convierten en una opción sólida para los inversores de tracción y las fuentes de alimentación industriales.
+\begin{table}
+    \centering
+    \caption{Comparativa de materiales semiconductores para aplicaciones de potencia. \cite{15}}
+    \begin{tabular}{l c c c}
+        \hline
+        \textbf{Propiedad} & \textbf{Si} & \textbf{SiC} & \textbf{GaN} \\
+        \hline
+        Banda prohibida ($eV$) & $1.12$ & $3.0$ & $3.4$ \\
+        Campo eléctrico de ruptura ($V/cm$) & $\approx 3 \cdot 10^5$ & $\approx 4 \cdot 10^6$ & $\approx 4 \cdot 10^6$ \\
+        Velocidad de saturación ($cm/s$) & $ 1 \cdot 10^7$ & $2 \cdot 10^7$ & $ 1.5 \cdot 10^7$ \\
+        Movilidad de electrones ($cm^2/Vs$) & $ 1350$ & $ 800$ & $ 1000$ \\
+        Conductividad térmica ($W /cm \cdot K$) & $ 1.5$ & $ 4.9$ & $ 1.3$ \\
+        \hline
+    \end{tabular}
+    \label{tab: propiedades SiC}
+\end{table}
+
+Respecto al silicio, en el SiC destacan tres diferencias: un campo eléctrico de ruptura más de diex veces mayor, el doble de velocidad de saturación y una conductividad térmica unas tres veces superior. De cada una de ellas se deriva una de las ventajas del dispotivo, como se ve a continuación.
+
+\subsection{Ventajas e invonvenientes}
+
+La primera ventaja es la reducción de las pérdidas de conducción. Al soportar campos eléctricos más intensos, el dispositivo puede bloquear la misma tensión con una capa de material más fina, lo que reduce su resistencia en conducción. La segunda es la velocidad de conmutación. Al ser un dispositivo unipolar, no presenta la corriente de cola que aparece en el apagado de los IGBT de silicio por la recombinación de portadores minoritarios. Esto le permite conmutar a frecuencias mucho más altas, con lo que disminuye el tamaño de los componentes pasivos. La tercera es el comportamiento térmico, ya que el SiC conduce el calor mejor que el silicio, lo que facilita su evacuación y permite reducir el sistema de refrigeración \cite{11648147}.
+
+Por otro lado, el MOSFET de SiC no está exento de inconvenientes. El coste de los dispositivos es superior al de sus equivalentes de silicio, aunque puede compensarse a nivel de sistema con el ahorro en componentes pasivos y en refrigeración. Además, la misma rapidez de conmutación que constituye su principal ventaja genera interferencias electromagnéticas y sobretensiones, y exige un diseño más cuidadoso del circuito de disparo. Por último, su fiabilidad a largo plazo todavía es objeto de estudio \cite{11648147}. En la Tabla \ref{tab: ventajas y desventajas SiC} se resumen las ventajas y desventajas de esta tecnología.
+
+\begin{table}
+    \centering
+    \caption{Ventajas y desventajas del MOSFET de SiC frente a los dispositivos de silicio.}
+    \begin{tabular}{p{0.45\textwidth}p{0.45\textwidth}}
+        \hline
+        \textbf{Ventajas} & \textbf{Desventajas} \\
+        \hline
+        Menor resistencia en conducción a tensiones elevadas & Coste del dispositivo superior al del silicio \\
+        Sin corriente de cola en el apagado & Interferencias electromagnéticas y sobretensiones en la conmutación \\
+        Mayor frecuencia de conmutación y componentes pasivos más pequeños & Diseño más exigente del circuito de disparo \\
+        Mejor evacuación del calor y menor refrigeración & Fiabilidad a largo plazo todavía en estudio \\
+        \hline
+    \end{tabular}
+    \label{tab: ventajas y desventajas SiC}
+\end{table}
+
+\subsection{Estructura del dispositivo}
+
+Para aprovechar estas propiedades, los MOSFET de potencia no se construyen como el MOSFET lateral descrito en el apartado anterior. En general emplean óxidos más gruesos, uniones más profundas y canales más largos, y suelen tener una estructura vertical en la que el drenador se sitúa en el sustrato. A continuación del canal se encuentra una región de deriva poco dopada, que es la que permite soportar tensiones elevadas \cite{Sze_Physics}. Esta región es precisamente la capa que se puede hacer más fina al utilizar SiC \cite{11648147}.
+
+Dentro de esta estructura vertical, en el mercado encontramos MOSFET de SiC planares y de trinchera (\textit{trench}). En estos últimos el canal también se forma en vertical, lo que aumenta la densidad de corriente y reduce la resistencia en conducción por unidad de área \cite{11269412}. Concretamente, el dispositivo estudiado es un MOSFET de SiC de 1200 V con estructura de trinchera \cite{infineonAN2017-46}, que se describe con más detalle en el Capítulo 3.
+
+\subsection{Aplicaciones}
+
+Las ventajas e inconvenientes anteriores determinan dónde se utiliza cada tecnología. La Figura \ref{fig: Aplicaciones WBG} muestra su ámbito de aplicación en función de la potencia y la frecuencia. El silicio sigue siendo la opción más económica en alta potencia y baja frecuencia, mientras que el GaN domina en frecuencias muy altas y potencias bajas. El SiC ocupa la zona de alta potencia que exige más eficiencia y velocidad de conmutación de las que ofrece el silicio. Aquí encontramos los inversores fotovoltaicos, los cargadores de vehículos eléctricos, los convertidores DC-DC de alta potencia y, gracias a sus tensiones nominales de 1200 V o superiores, los inversores de tracción y las fuentes de alimentación industriales \cite{11648147}.
 
 \begin{figure}
     \centering
@@ -107,8 +166,6 @@ La Figura~\ref{fig: Aplicaciones WBG} muestra el ámbito de aplicación de cada 
     \caption{Ámbitos de aplicación del Si, el SiC y el GaN según la potencia y la frecuencia de conmutación. \cite{11648147}}
     \label{fig: Aplicaciones WBG}
 \end{figure}
-
-No obstante, la tecnología presenta inconvenientes. El coste de los dispositivos es superior al de sus equivalentes de silicio, aunque puede compensarse a nivel de sistema gracias al ahorro en componentes pasivos y refrigeración. Además, la rapidez de sus conmutaciones genera interferencias electromagnéticas y exige un diseño más cuidadoso del circuito de disparo. Por todo ello, su adopción ha avanzado más despacio de lo previsto, aunque las perspectivas siguen siendo positivas. Para aprovechar plenamente sus ventajas son imprescindibles módulos de potencia de altas prestaciones, y el empaquetado se ha convertido en uno de los principales focos de investigación y desarrollo.
 
 \section{Módulos Inteligentes de Potencia (IPM)}
 
@@ -119,3 +176,5 @@ Los módulos inteligentes de potencia son el resultado de esta segunda tendencia
 Esta integración aporta ventajas tanto para el usuario como para el propio funcionamiento del convertidor. Por un lado, reduce la complejidad del circuito periférico y el tiempo de desarrollo, de modo que el uso del módulo se aproxima a un esquema \textit{plug-and-play} \cite{10089509}. Por otro, al situar el circuito de disparo junto a los dispositivos se acorta el lazo de puerta y disminuye su inductancia parásita, lo que mejora el comportamiento en conmutación. Asimismo, disponer de la medida de corriente y de la protección dentro del módulo permite detectar un cortocircuito y actuar con rapidez, aspecto especialmente relevante en los dispositivos de SiC \cite{11630585}.
 
 Aunque los módulos inteligentes se desarrollaron inicialmente con IGBT de silicio, hoy existen versiones equivalentes basadas en MOSFET de SiC que mantienen el mismo encapsulado y permiten trabajar a frecuencias y temperaturas más altas con menores pérdidas \cite{11269412}. La investigación actual se orienta a aumentar aún más el grado de integración y a extender el concepto a tensiones más elevadas, por ejemplo mediante la conexión en serie de varios dispositivos \cite{11630585, 10567643}. Sus principales inconvenientes son el coste, superior al de las soluciones basadas en componentes discretos, y la falta de estandarización, ya que cada fabricante emplea un diseño propio \cite{10089509}.
+
+El módulo utilizado en este trabajo, el IM828-XCC de Infineon, es un ejemplo de esta evolución: parte de un IPM diseñado para IGBT \cite{8507961} en el que estos se han sustituido por MOSFET de SiC de 1200 V \cite{11269412}
