@@ -10,9 +10,10 @@
 \contentsline {figure}{\numberline {3.1}{\ignorespaces Soluciones con MOSFET CoolSiC de 1200 V \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{17}{}%
 \contentsline {figure}{\numberline {3.2}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{18}{}%
 \addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del Bloque MOSFET (Ideal, Switching)}}{23}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del Bloque N-Channel MOSFET}}{26}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces \relax }}{26}{}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces \relax }}{26}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces N-Channel MOSFET - Validación características estáticas}}{27}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

@@ -2410,14 +2410,24 @@
     <bcf:citekey order="43" intorder="1">11269412</bcf:citekey>
     <bcf:citekey order="44" intorder="1">infineonAN2017-46</bcf:citekey>
     <bcf:citekey order="45" intorder="1">infineonAN2017-46</bcf:citekey>
-    <bcf:citekey order="46" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="47" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="48" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="49" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="50" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
-    <bcf:citekey order="51" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
-    <bcf:citekey order="52" intorder="1">infineonAN2017-46</bcf:citekey>
-    <bcf:citekey order="53" intorder="1">MathWorks_GraphDataExtractor</bcf:citekey>
+    <bcf:citekey order="46" intorder="1">MathWorks_Simulink</bcf:citekey>
+    <bcf:citekey order="47" intorder="1">MathWorks_R2026a</bcf:citekey>
+    <bcf:citekey order="48" intorder="1">MathWorks_SimscapeHowItWorks</bcf:citekey>
+    <bcf:citekey order="49" intorder="1">MathWorks_SimscapeElectrical</bcf:citekey>
+    <bcf:citekey order="50" intorder="1">MathWorks_PowerElectronics</bcf:citekey>
+    <bcf:citekey order="51" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
+    <bcf:citekey order="52" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
+    <bcf:citekey order="55" intorder="1">MathWorks_MOSFETIdealSwitching</bcf:citekey>
+    <bcf:citekey order="56" intorder="1">MathWorks_PartCollection</bcf:citekey>
+    <bcf:citekey order="57" intorder="1">infineonAIMW120R045M1</bcf:citekey>
+    <bcf:citekey order="58" intorder="1">MathWorks_BlockParameterizationManager</bcf:citekey>
+    <bcf:citekey order="59" intorder="1">MathWorks_PartCollection</bcf:citekey>
+    <bcf:citekey order="60" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
+    <bcf:citekey order="61" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
+    <bcf:citekey order="62" intorder="1">infineonAN2017-46</bcf:citekey>
+    <bcf:citekey order="63" intorder="1">MathWorks_GraphDataExtractor</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

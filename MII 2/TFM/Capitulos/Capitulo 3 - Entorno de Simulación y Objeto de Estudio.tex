@@ -21,10 +21,14 @@
 
 El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un módulo de potencia inteligente trifásico (IPM por sus siglas en inglés) trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores.
 
-
-
 \section{Software de simulación: Simulink}
 
-Simulink es un entorno de diagramas de bloques para diseñar sistemas con modelos multidominio, simular antes de implementar en hardware y desplegar sin necesidad de escribir código.
+Simulink es un entorno gráfico de modelado y simulación de sistemas dinámicos desarrollado por MathWorks. Los modelos se representan mediante diagramas de bloques, en los que cada bloque, tomado de una librería, describe un elemento o una operación del sistema, y las conexiones entre bloques definen cómo se transmiten las señales. Una vez construido el modelo, el programa lo resuelve en el tiempo y permite visualizar los resultados durante la propia simulación, de modo que un sistema puede simularse y validarse antes de construirlo físicamente \cite{MathWorks_Simulink}.
 
-La integración de inteligencia artificial en Simulink y MATLAB está disponible desde la versión R2026a, la cual introdujo de forma oficial herramientas nativas de IA generativa como Simulink Copilot y kits de herramientas basados en agentes.
+Simulink está integrado con MATLAB, el entorno de cálculo de la misma empresa, de modo que los parámetros de los bloques pueden definirse desde MATLAB y los resultados de la simulación pueden analizarse después con este mismo programa. En este trabajo se ha empleado la versión R2026a, publicada en abril de 2026, que incorporó herramientas de inteligencia artificial generativa, como Simulink Copilot, un asistente que responde preguntas sobre el modelo en el que se está trabajando \cite{MathWorks_R2026a}.
+
+Los bloques estándar de Simulink representan operaciones matemáticas, como sumas, ganancias o integradores, de modo que el usuario debe plantear las ecuaciones del sistema. Este enfoque resulta adecuado para algoritmos de control, pero es poco práctico para describir circuitos eléctricos. Para ello se emplea Simscape, una extensión de Simulink que permite construir el modelo uniendo componentes físicos, como resistencias, fuentes o transistores, igual que se conectarían en el circuito real. A partir de estas conexiones, el propio programa plantea y resuelve las ecuaciones del sistema \cite{MathWorks_SimscapeHowItWorks}.
+
+Simscape se organiza en varias librerías, cada una dedicada a un campo de la física, como el eléctrico, el mecánico o el hidráulico. La que corresponde a los sistemas eléctricos es Simscape Electrical, que incluye componentes como semiconductores, máquinas eléctricas y convertidores \cite{MathWorks_SimscapeElectrical}. Simscape Electrical también facilita la parametrización de los dispositivos con datos del fabricante e incluye un catálogo de componentes comerciales ya parametrizados, entre ellos varios de Infineon \cite{MathWorks_PowerElectronics}.
+
+La elección de Simulink responde al fin último del trabajo. El modelo del MOSFET de SiC está destinado a integrarse en el simulador y en el control del accionamiento de máquinas multifásicas que emplea el grupo de investigación, desarrollados en este mismo entorno. Además, Simscape Electrical permite modelar un mismo dispositivo con distintos niveles de detalle y elegir en cada caso el equilibrio entre precisión y coste computacional.

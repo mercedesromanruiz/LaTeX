@@ -1,10 +1,10 @@
 \chapter{Estado del Arte}
 
-En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el MOSFET. Después se centra en el MOSFET de carburo de silicio, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los módulos inteligentes de potencia, ya que el MOSFET que se modela en este proyecto forma parte de uno de ellos.
+En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el MOSFET. Después se centra en el MOSFETLa tensión de la fuente se toma como referencia, al drenador se le aplica una tensión positiva y la de la puerta se varía según convenga. de carburo de silicio, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los módulos inteligentes de potencia, ya que el MOSFET que se modela en este proyecto forma parte de uno de ellos.
 
 \section{Evolución de los Inversores}
 
-Un inversor es un convertidor electrónico de potencia que transforma corriente continua (DC) en corriente alterna (AC) de amplitud y frecuencia variables. \cite{Accionamientos_Electricos}. Como se ha visto en la introducción, es el elemento que permite inyectar en la red la energía que generan los paneles fotovoltaicos o alimentar el motor de un vehículo eléctrico a partir de su batería.
+Un inversor es un convertidor electrónico de potencia que transforma corriente continua (CC) en corriente alterna (CA) de amplitud y frecuencia variables. \cite{Accionamientos_Electricos}. Como se ha visto en la introducción, es el elemento que permite inyectar en la red la energía que generan los paneles fotovoltaicos o alimentar el motor de un vehículo eléctrico a partir de su batería.
 
 La topología más extendida es el inversor trifásico en puente (Figura \ref{fig: Inversor Trifasico de dos niveles}), también conocido como inversor trifásico de dos niveles porque cada una de sus salidas solo puede conectarse al positivo o al negativo de la tensión continua. Está formado por seis interruptores dispuestos en serie dos a dos, de manera que cada pareja forma una rama. La tensión de salida se obtiene abriendo y cerrando estos interruptores mediante técnicas como la modulación por ancho de pulso (PWM, \textit{Pulse Width Modulation}), que determina el ancho de los pulsos para conseguir una señal lo más parecida posible a una senoide de la amplitud y frecuencia deseadas. \cite{Accionamientos_Electricos}.
 
@@ -18,7 +18,7 @@ La topología más extendida es el inversor trifásico en puente (Figura \ref{fi
 Cada uno de estos interruptores es un dispositivo semiconductor, y sus características limitan las del inversor: la tensión y la corriente que soporta fijan la potencia, la rapidez con la que conmuta fija la frecuencia de trabajo y sus pérdidas determinan el rendimiento. Por este motivo, la evolución de los inversores ha estado marcada por la aparición de nuevos dispositivos, siempre con el objetivo de trabajar con mayores potencias, mayores frecuencias de conmutación y mayor eficiencia \cite{Accionamientos_Electricos}. Los más utilizados son los siguientes:
 
 \begin{itemize}
-    \item Tristor. Entra en conducción al excitar su puerta, pero su apagado depende de la corriente que circula por él, lo que dificulta el control. Soporta tensiones y corrientes muy elevadas, por lo que se emplea en sistemas de muy alta potencia.
+    \item Tiristor. Entra en conducción al excitar su puerta, pero su apagado depende de la corriente que circula por él, lo que dificulta el control. Soporta tensiones y corrientes muy elevadas, por lo que se emplea en sistemas de muy alta potencia.
     \item MOSFET. Se controla por tensión tanto en el encendido como en el apagado. Su conmutación es rápida y con pocas pérdidas, y tradicionalmente se ha utilizado en aplicaciones de baja y media potencia.
     \item IGBT. Combina el control por tensión del MOSFET con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los $20 kHz$ y es el dispositivo más utilizado en los inversores de media y alta potencia.
 \end{itemize}
@@ -44,7 +44,7 @@ El verdadero interés de los semiconductores reside en que se puede modificar su
 
 \subsection{Transistor MOSFET}
 
-El MOSFET pertenece a la familia de transistores de efecto de campo que completan el JFET (FET de unión) y el MESFET (metal-semiconductor). Otros términos con los que se conoce al MOSFET son IGFET, MISFET o MOST. La tecnología MOSFET se divide en N-MOS (canal N) y C-MOS (canales p y n complementarios en el mismo substrato), estando la tecnología P-MOS en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor MOSFET se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
+El MOSFET pertenece a la familia de transistores de efecto de campo que completan el JFET (FET de unión) y el MESFET (metal-semiconductor). Otros términos con los que se conoce al MOSFET son IGFET, MISFET o MOST. La tecnología MOSFET se divide en NMOS (canal N) y CMOS (canales p y n complementarios en el mismo substrato), estando la tecnología PMOS en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor MOSFET se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
 
 Los parámetros importantes del MOSFET son:
 \begin{itemize}
@@ -64,7 +64,7 @@ El electrodo puerta será una capacidad metal-óxido-semiconductor (MOS) que se 
     \label{fig: Esquema MOSFET}
 \end{figure}
 
-A continuación se analiza el comportamiento del MOSFET en diferentes regiones de funcionamiento. El voltaje en surtidor será tomado como tensión de referencia, en drenador se aplica una tensión positiva y la de la puerta se varía según convenga.
+A continuación se analiza el comportamiento del MOSFET en diferentes regiones de funcionamiento. La tensión de la fuente se toma como referencia, al drenador se le aplica una tensión positiva y la de la puerta se varía según convenga.
 
 \subsubsection{Región de corte}
 
@@ -104,10 +104,10 @@ La frecuencia de transición se define como aquella para la cual se cumple que $
 
 \section{El MOSFET de SiC}
 
-Un MOSFET de SiC es un dispositivo de conmutación de potencia que utiliza carburo de silicio como material semiconductor en lugar del silicio convencional. Conserva el principio de funcionamiento del MOSFET, es decir, el control por tensión mediante una puerta aislada y la conducción por portadores mayoritarios, pero lo combina con las propiedades de un material de banda ancha.
+Un MOSFET de SiC es un dispositivo de conmutación de potencia que utiliza carburo de silicio como material semiconductor en lugar del silicio convencional. Conserva el principio de funcionamiento del MOSFET, es decir, el control por tensión mediante una puerta aislada y la conducción por portadores mayoritarios, pero lo combina con las propiedades de un material de banda prohibida ancha.
 
 \subsection{Propiedades del carburo de silicio}
-El SiC pertenece, junto con el GaN, a los semiconductores de banda ancha (WBG, \textit{Wide Bandgap}). Como su nombre indica, su banda prohibida es mayor que la del silicio, y de ahí derivan el resto de sus propiedades. En la Tabla \ref{tab: propiedades SiC} se elabora una comparativa entre los tres materiales.
+El SiC pertenece, junto con el GaN, a los semiconductores de banda prohibida ancha (WBG, \textit{Wide Bandgap}). Como su nombre indica, su banda prohibida es mayor que la del silicio, y de ahí derivan el resto de sus propiedades. En la Tabla \ref{tab: propiedades SiC} se elabora una comparativa entre los tres materiales.
 
 \begin{table}
     \centering
@@ -158,7 +158,7 @@ Dentro de esta estructura vertical, en el mercado encontramos MOSFET de SiC plan
 
 \subsection{Aplicaciones}
 
-Las ventajas e inconvenientes anteriores determinan dónde se utiliza cada tecnología. La Figura \ref{fig: Aplicaciones WBG} muestra su ámbito de aplicación en función de la potencia y la frecuencia. El silicio sigue siendo la opción más económica en alta potencia y baja frecuencia, mientras que el GaN domina en frecuencias muy altas y potencias bajas. El SiC ocupa la zona de alta potencia que exige más eficiencia y velocidad de conmutación de las que ofrece el silicio. Aquí encontramos los inversores fotovoltaicos, los cargadores de vehículos eléctricos, los convertidores DC-DC de alta potencia y, gracias a sus tensiones nominales de 1200 V o superiores, los inversores de tracción y las fuentes de alimentación industriales \cite{11648147}.
+Las ventajas e inconvenientes anteriores determinan dónde se utiliza cada tecnología. La Figura \ref{fig: Aplicaciones WBG} muestra su ámbito de aplicación en función de la potencia y la frecuencia. El silicio sigue siendo la opción más económica en alta potencia y baja frecuencia, mientras que el GaN domina en frecuencias muy altas y potencias bajas. El SiC ocupa la zona de alta potencia que exige más eficiencia y velocidad de conmutación de las que ofrece el silicio. Aquí encontramos los inversores fotovoltaicos, los cargadores de vehículos eléctricos, los convertidores CC-CC de alta potencia y, gracias a sus tensiones nominales de 1200 V o superiores, los inversores de tracción y las fuentes de alimentación industriales \cite{11648147}.
 
 \begin{figure}
     \centering

@@ -22,16 +22,16 @@
 \contentsline {section}{\numberline {3.3}Software de simulación: Simulink}{17}{}%
 \contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{19}{}%
 \contentsline {section}{\numberline {4.1}MOSFET (Ideal, Switching) with Thermal Port}{21}{}%
-\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{21}{}%
-\contentsline {section}{\numberline {4.3}SPICE NMOS}{23}{}%
-\contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{23}{}%
-\contentsline {chapter}{\numberline {5}Validación y Comparativa de Resultados}{25}{}%
-\contentsline {chapter}{\numberline {6}Responsabilidad Profesional y Sostenibilidad}{27}{}%
-\contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{27}{}%
-\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{27}{}%
-\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{27}{}%
-\contentsline {chapter}{\numberline {7}Gestión del Proyecto}{29}{}%
-\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{29}{}%
-\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{29}{}%
-\contentsline {chapter}{\numberline {8}Conclusiones y Líneas Futuras}{31}{}%
-\contentsline {chapter}{Bibliografía}{32}{}%
+\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{23}{}%
+\contentsline {section}{\numberline {4.3}SPICE NMOS}{25}{}%
+\contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{25}{}%
+\contentsline {chapter}{\numberline {5}Validación y Comparativa de Resultados}{27}{}%
+\contentsline {chapter}{\numberline {6}Responsabilidad Profesional y Sostenibilidad}{29}{}%
+\contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{29}{}%
+\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{29}{}%
+\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{29}{}%
+\contentsline {chapter}{\numberline {7}Gestión del Proyecto}{31}{}%
+\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{31}{}%
+\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{31}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones y Líneas Futuras}{33}{}%
+\contentsline {chapter}{Bibliografía}{34}{}%
