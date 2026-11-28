@@ -27,6 +27,52 @@
       \field{journaltitle}{https://www.infineon.com/part/AIMW120R045M1}
       \field{title}{AIMW120R045M1 - Silicon carbide MOSFET discretes | Infineon Technologies}
     \endentry
+    \entry{8767596}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=5cec8a420d7c6f4c065c1e192ec0f80e}{%
+           family={Baek},
+           familyi={B\bibinitperiod},
+           given={Miran},
+           giveni={M\bibinitperiod}}}%
+        {{hash=25a149376bf42f50c6f714272a37847a}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Minsub},
+           giveni={M\bibinitperiod}}}%
+        {{hash=e0b54af4603400a558447400bafd9a9a}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Soohyuk},
+           giveni={S\bibinitperiod}}}%
+        {{hash=f75fc4080a29c8b6dbac8907ac1a4313}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Junbae},
+           giveni={J\bibinitperiod}}}%
+        {{hash=742bd03d75eb45a80e891ecc2c641ad5}{%
+           family={Chung},
+           familyi={C\bibinitperiod},
+           given={Daewoong},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{161c94b45d80284fc712fffe19544c4f}
+      \strng{fullhash}{686198dbbe423df1ddda714216550744}
+      \strng{fullhashraw}{686198dbbe423df1ddda714216550744}
+      \strng{bibnamehash}{161c94b45d80284fc712fffe19544c4f}
+      \strng{authorbibnamehash}{161c94b45d80284fc712fffe19544c4f}
+      \strng{authornamehash}{161c94b45d80284fc712fffe19544c4f}
+      \strng{authorfullhash}{686198dbbe423df1ddda714216550744}
+      \strng{authorfullhashraw}{686198dbbe423df1ddda714216550744}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{PCIM Europe 2019; International Exhibition and Conference for Power Electronics, Intelligent Motion, Renewable Energy and Energy Management}
+      \field{title}{New 1200 V SiC MOSFET Intelligent Power Module}
+      \field{year}{2019}
+      \field{pages}{1\bibrangedash 5}
+      \range{pages}{5}
+    \endentry
     \entry{Tecnologia_Electronica}{book}{}{}
       \name{author}{3}{}{%
         {{hash=0acf2a100583e5708ee3b665921e1ba1}{%
@@ -225,6 +271,56 @@
       \verb https://www.infineon.com/assets/row/public/documents/cross-divisions/42/infineon-coolsic-mosfet-1200v-sic-trench-power-device-applicationnotes-en.pdf
       \endverb
     \endentry
+    \entry{7104479}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=05ee7f75847b845c2083aeff4542e1a8}{%
+           family={Kampitsis},
+           familyi={K\bibinitperiod},
+           given={Georgios},
+           giveni={G\bibinitperiod}}}%
+        {{hash=7bba05f84a47123e5d4a48d7c6d8dfdc}{%
+           family={Antivachis},
+           familyi={A\bibinitperiod},
+           given={Michail},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4f1891c591e587185ab66a2060b330f7}{%
+           family={Kokosis},
+           familyi={K\bibinitperiod},
+           given={Sotirios},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3de93a614fcfa3d59df4fe5b810d24ba}{%
+           family={Papathanassiou},
+           familyi={P\bibinitperiod},
+           given={Stavros},
+           giveni={S\bibinitperiod}}}%
+        {{hash=d96ade5858970d82056753a64b8d9a4d}{%
+           family={Manias},
+           familyi={M\bibinitperiod},
+           given={Stefanos},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{ca8e61a2860e6951f77075998025eedc}
+      \strng{fullhash}{7b73f4b89ea7f61d209239a817d582ef}
+      \strng{fullhashraw}{7b73f4b89ea7f61d209239a817d582ef}
+      \strng{bibnamehash}{ca8e61a2860e6951f77075998025eedc}
+      \strng{authorbibnamehash}{ca8e61a2860e6951f77075998025eedc}
+      \strng{authornamehash}{ca8e61a2860e6951f77075998025eedc}
+      \strng{authorfullhash}{7b73f4b89ea7f61d209239a817d582ef}
+      \strng{authorfullhashraw}{7b73f4b89ea7f61d209239a817d582ef}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2015 IEEE Applied Power Electronics Conference and Exposition (APEC)}
+      \field{title}{An accurate Matlab/Simulink based SiC MOSFET model for power converter applications}
+      \field{year}{2015}
+      \field{pages}{1058\bibrangedash 1064}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/APEC.2015.7104479
+      \endverb
+      \keyw{Semiconductor device modeling;MOSFET;Silicon carbide;Mathematical model;Analytical models;Software packages;modeling;parameter extraction;power MOSFET;silicon carbide (SiC);simulation;Matlab/Simulink}
+    \endentry
     \entry{11269412}{inproceedings}{}{}
       \name{author}{5}{}{%
         {{hash=39758ac6113aa60ab5af397427ba8b1d}{%
@@ -321,6 +417,94 @@
       \endverb
       \keyw{Pins;Circuit faults;Gate drivers;Integrated circuits;Temperature measurement;Inverters;Space vector pulse width modulation;Infineon;CIPOS™;IPM;Three phase Motor drives;Inverter}
     \endentry
+    \entry{4454446}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=d435878ac13c4412609462fd99b13687}{%
+           family={Levi},
+           familyi={L\bibinitperiod},
+           given={Emil},
+           giveni={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{d435878ac13c4412609462fd99b13687}
+      \strng{fullhash}{d435878ac13c4412609462fd99b13687}
+      \strng{fullhashraw}{d435878ac13c4412609462fd99b13687}
+      \strng{bibnamehash}{d435878ac13c4412609462fd99b13687}
+      \strng{authorbibnamehash}{d435878ac13c4412609462fd99b13687}
+      \strng{authornamehash}{d435878ac13c4412609462fd99b13687}
+      \strng{authorfullhash}{d435878ac13c4412609462fd99b13687}
+      \strng{authorfullhashraw}{d435878ac13c4412609462fd99b13687}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Industrial Electronics}
+      \field{number}{5}
+      \field{title}{Multiphase Electric Machines for Variable-Speed Applications}
+      \field{volume}{55}
+      \field{year}{2008}
+      \field{pages}{1893\bibrangedash 1909}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1109/TIE.2008.918488
+      \endverb
+      \keyw{Electric machines;Pulse width modulation inverters;Frequency;Marine vehicles;Aircraft propulsion;Electric variables control;Voltage control;Variable speed drives;Torque;Switches;Multiphase electric machines;multiphase variable-speed drives;multiphase voltage-source inverters (VSIs);multiphase electric machines;multiphase voltage source inverters;multiphase variable speed drives}
+    \endentry
+    \entry{7512537}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{hash=56ba559f18e74cf681fe113aba3fa9af}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Gang},
+           giveni={G\bibinitperiod}}}%
+        {{hash=bcce09c2fde4a2f5ebb74b80e0ce4aaf}{%
+           family={Gao},
+           familyi={G\bibinitperiod},
+           given={Qiang},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=87af3cb9f5da82b0646433346d466b77}{%
+           family={Jin},
+           familyi={J\bibinitperiod},
+           given={Miaoxin},
+           giveni={M\bibinitperiod}}}%
+        {{hash=da08a06a0e85d54b0fa5e7ca800fb776}{%
+           family={Kou},
+           familyi={K\bibinitperiod},
+           given={Jiabao},
+           giveni={J\bibinitperiod}}}%
+        {{hash=247585aecce9046629bd4ef5b4db8af4}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Xiaolu},
+           giveni={X\bibinitperiod}}}%
+        {{hash=fdfab00ac0be6076622ae9c48c8981df}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Diaoguo},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{4bc5fe7e313cd37e7052af92d5b78ecd}
+      \strng{fullhash}{e1bc34e0e7b5bac2e2908e4d52dfc696}
+      \strng{fullhashraw}{e1bc34e0e7b5bac2e2908e4d52dfc696}
+      \strng{bibnamehash}{4bc5fe7e313cd37e7052af92d5b78ecd}
+      \strng{authorbibnamehash}{4bc5fe7e313cd37e7052af92d5b78ecd}
+      \strng{authornamehash}{4bc5fe7e313cd37e7052af92d5b78ecd}
+      \strng{authorfullhash}{e1bc34e0e7b5bac2e2908e4d52dfc696}
+      \strng{authorfullhashraw}{e1bc34e0e7b5bac2e2908e4d52dfc696}
+      \field{extraname}{1}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2016 IEEE 8th International Power Electronics and Motion Control Conference (IPEMC-ECCE Asia)}
+      \field{title}{An improved MATLAB/simulink model of SiC power MOSFETs}
+      \field{year}{2016}
+      \field{pages}{1628\bibrangedash 1633}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/IPEMC.2016.7512537
+      \endverb
+      \keyw{Silicon carbide;MOSFET;Mathematical model;Semiconductor device modeling;Integrated circuit modeling;Temperature;Logic gates;SiC MOSFETs;characterization and modeling;wide temperature range;static and dynamic characteristics}
+    \endentry
     \entry{11630585}{article}{}{}
       \name{author}{7}{}{%
         {{hash=86d8cd66cb62928ca1ec636d8cd2e11c}{%
@@ -367,6 +551,7 @@
       \strng{authornamehash}{284665cdb8fdaad5646c78846ea3b2ae}
       \strng{authorfullhash}{128b6ef1e81a160b58fea2d00131b9a8}
       \strng{authorfullhashraw}{128b6ef1e81a160b58fea2d00131b9a8}
+      \field{extraname}{2}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{labelnamesource}{author}
@@ -509,6 +694,48 @@
       \field{isbn}{978-0-471-14323-9}
       \field{title}{Physics of Semiconductor Devices}
       \field{year}{2007}
+    \endentry
+    \entry{9535421}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=bb9f683e1d05bdf16cc0e3f79d4dae3c}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Zhongting},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=b1b8aadb3c3527b8214719c4b35f8765}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yongheng},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=ef3a4a9ff466b76df8611ae446cf3ea3}{%
+           family={Blaabjerg},
+           familyi={B\bibinitperiod},
+           given={Frede},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{6be6d3b091b196105b2a104303649947}
+      \strng{fullhash}{6be6d3b091b196105b2a104303649947}
+      \strng{fullhashraw}{6be6d3b091b196105b2a104303649947}
+      \strng{bibnamehash}{6be6d3b091b196105b2a104303649947}
+      \strng{authorbibnamehash}{6be6d3b091b196105b2a104303649947}
+      \strng{authornamehash}{6be6d3b091b196105b2a104303649947}
+      \strng{authorfullhash}{6be6d3b091b196105b2a104303649947}
+      \strng{authorfullhashraw}{6be6d3b091b196105b2a104303649947}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{CSEE Journal of Power and Energy Systems}
+      \field{number}{1}
+      \field{title}{Power electronics: The enabling technology for renewable energy integration}
+      \field{volume}{8}
+      \field{year}{2022}
+      \field{pages}{39\bibrangedash 52}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.17775/CSEEJPES.2021.02850
+      \endverb
+      \keyw{Renewable energy sources;Voltage control;Wind power generation;Transformers;Power system stability;Wind turbines;Power system reliability;Advanced control;grid codes;grid integration;photovoltaic system;power electronics;reliability;wind turbine system}
     \endentry
     \entry{MathWorks_GraphDataExtractor}{misc}{}{}
       \name{author}{1}{}{%

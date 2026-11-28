@@ -15,15 +15,19 @@
         \includegraphics[width =  \textwidth]{Imagenes/car-sales.png}
         \caption{Ventas de vehículos nuevos por tipo de propulsión.}
     \end{subfigure}
-    \caption{Evoluación de la transición energética en la Unión Europea (2010-2025) \cite{Data2024}}
+    \caption{Evolución de la transición energética en la Unión Europea (2010-2025) \cite{Data2024}}
     \label{fig: Evolucion Union Europea}
 \end{figure}
 
-La transición hacia un modelo energético más sostenibles y a la descarbonicación de la economía son dos de los mayores retos a los que se enfrenta la sociedad actual. Como se observa en la figura \ref{fig: Evolucion Union Europea}, en la Unión Europea se ha producido un cambio visible en los últimos años tanto en la presencia de energías renovables en el mix energético como en la venta de vehículos eléctricos.
+La transición hacia un modelo energético más sostenible y la descarbonización de la economía son dos de los mayores retos a los que se enfrenta la sociedad actual. Ambos pasan por reducir el uso de combustibles fósiles, y dos de los sectores que más dependen de ellos son la generación de electricidad y el transporte. La figura~\ref{fig: Evolucion Union Europea} muestra cómo han evolucionado ambos sectores en la Unión Europea entre 2010 y 2025. Por un lado, las energías renovables han ido ganando peso frente a las formas de generación tradicionales. Por otro, las ventas de vehículos eléctricos han crecido de forma notable frente a las de los vehículos de combustión.
 
-Ente 2010 y 2025, las energías renovables han ido incrementando su importancia frente a las formas de generación de energía tradicionales, disminuyendo así la depencia de combustibles fósiles. Siguiendo esta tendencia, la venta de vehículos eléctricos en este tiempo ha aumentado considerablemente frente a la de los vehículos de combustión.
+Detrás de ambos cambios hay un elemento común: los avances en la electrónica de potencia y, más concretamente, en los inversores. En el caso de las energías renovables el inversor convierte la \ac{CC} que producen, por ejemplo, los paneles fotovoltaicos en \ac{CA} que se puede inyectar en la red. En el vehículo eléctrico, transforma la energía almacenada en la batería en la \acl{CA} que necesita el motor.
 
-El pilar fundamental que hace posible estos cambios son los avances en la electrónica de potencia, más concretamente, en los inversores. En el caso de la generación de energía, los inversores son esenciales para convertir la corrinte continua (CC) que genera por ejemplo los paneles fotovoltáicos, en energía inyectable a la red. Por otro lado, en los vehículos eléctricos, los inversores son los encargados de convertir la energía almacenada en las baterías en la corriente alterna (CA) que necesitan los motores eléctricos.
+Buena parte de estos avances se debe a los semiconductores con los que se construyen los inversores. En los últimos años, la llegada de los dispositivos de banda prohibida ancha ha supuesto una segunda revolución en la electrónica de potencia \cite{9535421}. Entre ellos, el \ac{MOSFET} de \ac{SiC} se está abriendo paso en las mismas aplicaciones que impulsan la transición energética, desde las instalaciones renovables hasta el vehículo eléctrico \cite{11648147}.
+
+Sin embargo, para aprovechar un dispositivo nuevo no basta con que tenga buenas prestaciones. El diseño y el control de un convertidor se apoyan en gran medida en la simulación, y para que sus resultados sean fiables, todos los elementos del circuito tienen que estar bien representados \cite{7512537}. En el caso del \acs{MOSFET} de \ac{SiC}, esto todavía no es sencillo, ya que los programas de simulación más habituales no tienen modelos precisos de muchos dispositivos comerciales \cite{7104479}.
+
+Esta necesidad es especialmente clara en los accionamientos con máquinas multifásicas, es decir, máquinas eléctricas de más de tres fases. Frente a las trifásicas convencionales, reparten la potencia entre un mayor número de ramas del inversor, de modo que cada una soporta menos corriente, y su control dispone de grados de libertad adicionales \cite{4454446}. Gracias a ellos, la máquina puede seguir funcionando aunque falle una de sus fases, lo que la hace especialmente interesante en aplicaciones en las que la fiabilidad es crítica, como la tracción eléctrica. Sacar partido de estas posibilidades exige que el modelo del inversor que las alimenta se acerque lo más posible a la realidad y, por tanto, conocer bien cómo se comportan sus componentes.
 
 \section{Objetivos del trabajo}
 

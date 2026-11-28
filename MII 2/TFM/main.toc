@@ -1,8 +1,8 @@
 \babel@toc {spanish}{}\relax 
 \contentsline {chapter}{\numberline {1}Introducción}{7}{}%
 \contentsline {section}{\numberline {1.1}Antecedentes y motivación}{7}{}%
-\contentsline {section}{\numberline {1.2}Objetivos del trabajo}{7}{}%
-\contentsline {section}{\numberline {1.3}Metodología y estructura de la memoria}{7}{}%
+\contentsline {section}{\numberline {1.2}Objetivos del trabajo}{8}{}%
+\contentsline {section}{\numberline {1.3}Metodología y estructura de la memoria}{8}{}%
 \contentsline {chapter}{\numberline {2}Estado del Arte}{9}{}%
 \contentsline {section}{\numberline {2.1}Evolución de los Inversores}{9}{}%
 \contentsline {section}{\numberline {2.2}Tecnologías de Semiconductores}{10}{}%
@@ -12,10 +12,10 @@
 \contentsline {subsubsection}{Región de saturación}{12}{}%
 \contentsline {section}{\numberline {2.3}El MOSFET de SiC}{13}{}%
 \contentsline {subsection}{\numberline {2.3.1}Propiedades del carburo de silicio}{13}{}%
-\contentsline {subsection}{\numberline {2.3.2}Ventajas e invonvenientes}{13}{}%
+\contentsline {subsection}{\numberline {2.3.2}Ventajas e inconvenientes}{13}{}%
 \contentsline {subsection}{\numberline {2.3.3}Estructura del dispositivo}{14}{}%
-\contentsline {subsection}{\numberline {2.3.4}Aplicaciones}{14}{}%
-\contentsline {section}{\numberline {2.4}Módulos Inteligentes de Potencia (IPM)}{15}{}%
+\contentsline {subsection}{\numberline {2.3.4}Aplicaciones}{15}{}%
+\contentsline {section}{\numberline {2.4}Módulos Inteligentes de Potencia (IPM)}{16}{}%
 \contentsline {chapter}{\numberline {3}Entorno de Simulación y Objeto de Estudio}{17}{}%
 \contentsline {section}{\numberline {3.1}1200 V CoolSiC MOSFET}{17}{}%
 \contentsline {section}{\numberline {3.2}Especificaciones y parámetros del Módulo IM828-XCC}{17}{}%
@@ -26,6 +26,7 @@
 \contentsline {section}{\numberline {4.3}SPICE NMOS}{25}{}%
 \contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{25}{}%
 \contentsline {chapter}{\numberline {5}Validación y Comparativa de Resultados}{27}{}%
+\contentsline {section}{\numberline {5.1}N-Channel MOSFET}{27}{}%
 \contentsline {chapter}{\numberline {6}Responsabilidad Profesional y Sostenibilidad}{29}{}%
 \contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{29}{}%
 \contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{29}{}%

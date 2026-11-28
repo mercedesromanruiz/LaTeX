@@ -19,6 +19,14 @@
 
 \refsection{0}
   \datalist[entry]{nty/global//global/global/global}
+    \entry{infineonAIMW120R045M1}{misc}{}{}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{labeltitlesource}{title}
+      \field{abstract}{AIMW120R045M1 is a Silicon carbide MOSFET discretes with VDS max: 1200 V, Technology: CoolSiC™ , RDS (on): 45 mOhm at Tj = 25°C, ID max: 52 A at25°C}
+      \field{journaltitle}{https://www.infineon.com/part/AIMW120R045M1}
+      \field{title}{AIMW120R045M1 - Silicon carbide MOSFET discretes | Infineon Technologies}
+    \endentry
     \entry{Tecnologia_Electronica}{book}{}{}
       \name{author}{3}{}{%
         {{hash=0acf2a100583e5708ee3b665921e1ba1}{%
@@ -58,6 +66,14 @@
       \field{isbn}{84-7496-951-4}
       \field{title}{Tecnología electrónica: materiales y técnicas de fabricación}
       \field{year}{2002}
+    \endentry
+    \entry{MathWorks_BlockParameterizationManager}{misc}{}{}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The Block Parameterization Manager tool contains a list of parts, which are components specific to a manufacturer, and their equivalent block parameter values.}
+      \field{journaltitle}{https://es.mathworks.com/help/simscape/ref/blockparameterizationmanager-app.html?s_tid=srchtitle_support_results_1_blockparameterizationmanager}
+      \field{title}{Block Parameterization Manager - Apply part parameterization to block - MATLAB}
     \endentry
     \entry{10089509}{article}{}{}
       \name{author}{2}{}{%
@@ -442,6 +458,22 @@
       \endverb
       \keyw{Inverters;Power system stability;Synchronous generators;Stability analysis;Impedance;Frequency control;Voltage control;Power grids;Grid forming;Droop control;grid disturbance;grid-forming inverters (GFMIs);small signal;stability analysis;strong grid;virtual synchronous generator (VSG);weak grid}
     \endentry
+    \entry{MathWorks_MOSFETIdealSwitching}{misc}{}{}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The MOSFET (Ideal, Switching) block models the ideal switching behavior of an n-channel metal-oxide-semiconductor field-effect transistor (MOSFET).}
+      \field{journaltitle}{https://es.mathworks.com/help/simscape-electrical/ref/mosfetidealswitching.html}
+      \field{title}{MOSFET (Ideal, Switching) - Ideal N-channel MOSFET for switching applications - MATLAB}
+    \endentry
+    \entry{MathWorks_PartCollection}{misc}{}{}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labeltitlesource}{title}
+      \field{abstract}{List of available parts in the Simscape Electrical part collection.}
+      \field{journaltitle}{https://es.mathworks.com/help/simscape-electrical/ug/device-manufacturer-part-collection.html}
+      \field{title}{Simscape Electrical Part Collection - MATLAB \& Simulink}
+    \endentry
     \entry{Sze_Physics}{book}{}{}
       \name{author}{2}{}{%
         {{hash=f349932f80e2a572d66ce8bc5d583f93}{%
@@ -501,7 +533,7 @@
       \field{note}{Accedido: 12 de octubre de 2026}
       \field{title}{{Graph Data Extractor}: Simscape Documentation}
     \endentry
-    \entry{MathWorks_NChannelMOSFET}{misc}{}{}
+    \entry{MathWorks_SimscapeHowItWorks}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
            family={{The MathWorks, Inc.}},
@@ -520,9 +552,125 @@
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.mathworks.com/help/simscape/ug/how-simscape-simulation-works.html}}
+      \field{note}{Accedido: 22 de noviembre de 2026}
+      \field{title}{How {Simscape} Simulation Works: Simscape Documentation}
+    \endentry
+    \entry{MathWorks_R2026a}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{3}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.businesswire.com/news/home/20260427271191/en/}}
+      \field{note}{Nota de prensa, 27 de abril de 2026. Accedido: 22 de noviembre de 2026}
+      \field{title}{{MathWorks} Brings Trusted {AI} to Embedded Systems Development in {MATLAB} and {Simulink} Release 2026a}
+      \field{year}{2026}
+    \endentry
+    \entry{MathWorks_NChannelMOSFET}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{4}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/help/sps/ref/nchannelmosfet.html}}
       \field{note}{Accedido: 12 de octubre de 2026}
       \field{title}{{N-Channel MOSFET}: Simscape Electrical Documentation}
+    \endentry
+    \entry{MathWorks_PowerElectronics}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{5}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.mathworks.com/solutions/power-electronics/circuit-design.html}}
+      \field{note}{Accedido: 22 de noviembre de 2026}
+      \field{title}{Power Electronics Circuit Design with {MATLAB} and {Simscape Electrical}}
+    \endentry
+    \entry{MathWorks_SimscapeElectrical}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{6}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.mathworks.com/help/sps/ug/product-description.html}}
+      \field{note}{Accedido: 22 de noviembre de 2026}
+      \field{title}{{Simscape Electrical} Product Description}
+    \endentry
+    \entry{MathWorks_Simulink}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{7}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.mathworks.com/products/simulink.html}}
+      \field{note}{Accedido: 22 de noviembre de 2026}
+      \field{title}{{Simulink}: Simulation and Model-Based Design}
     \endentry
     \entry{11648147}{article}{}{}
       \name{author}{3}{}{%
