@@ -1,6 +1,6 @@
 \chapter{Estado del Arte}
 
-En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el \ac{MOSFET}. Después se centra en el \ac{MOSFET} de \ac{SiC}, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los \ac{IPM}, ya que el \ac{MOSFET} que se modela en este proyecto forma parte de uno de ellos.
+En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el \ac{MOSFET}. Después se centra en el \acs{MOSFET} de \ac{SiC}, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los \acs{IPM}, ya que el \acs{MOSFET} que se modela en este proyecto forma parte de uno de ellos.
 
 \section{Evolución de los Inversores}
 
@@ -20,12 +20,12 @@ Cada uno de estos interruptores es un dispositivo semiconductor, y sus caracter�
 \begin{itemize}
     \item Tiristor. Entra en conducción al excitar su puerta, pero su apagado depende de la corriente que circula por él, lo que dificulta el control. Soporta tensiones y corrientes muy elevadas, por lo que se emplea en sistemas de muy alta potencia.
     \item \acs{MOSFET}. Se controla por tensión tanto en el encendido como en el apagado. Su conmutación es rápida y con pocas pérdidas, y tradicionalmente se ha utilizado en aplicaciones de baja y media potencia.
-    \item \acs{IGBT}. Combina el control por tensión del \ac{MOSFET} con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los $20 kHz$ y es el dispositivo más utilizado en los inversores de media y alta potencia.
+    \item \acs{IGBT}. Combina el control por tensión del \acs{MOSFET} con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los $20 kHz$ y es el dispositivo más utilizado en los inversores de media y alta potencia.
 \end{itemize}
 
-El último paso de esta evolución no ha sido un dispositivo nuevo, sino un material nuevo. Los rangos de potencia y frecuencia anteriores se encuentran en constante evolución gracias a los dispositivos basados en \acf{SiC} y \ac{GaN} \cite{Accionamientos_Electricos}, que conmutan más rápido, tienen menos pérdidas y soportan temperaturas más altas que los de silicio \cite{11648147}. De este modo, un \ac{MOSFET} de \ac{SiC} puede trabajar en las potencias que hasta ahora estaban reservadas al \ac{IGBT}.
+El último paso de esta evolución no ha sido un dispositivo nuevo, sino un material nuevo. Los rangos de potencia y frecuencia anteriores se encuentran en constante evolución gracias a los dispositivos basados en \acf{SiC} y \ac{GaN} \cite{Accionamientos_Electricos}, que conmutan más rápido, tienen menos pérdidas y soportan temperaturas más altas que los de silicio \cite{11648147}. De este modo, un \acs{MOSFET} de \ac{SiC} puede trabajar en las potencias que hasta ahora estaban reservadas al \ac{IGBT}.
 
-Este cambio llega, además, en un momento en el que al inversor se le exige cada vez más. En la red eléctrica, los inversores que conectan las fuentes renovables van sustituyendo a los generadores síncronos y empiezan a asumir sus funciones de soporte de tensión y frecuencia \cite{10457945}. En el vehículo eléctrico, la demanda de autonomías más largas y cargas más rápidas requiere convertidores más eficientes \cite{11648147}. Y en el control de motores en la industria se buscan equipos cada vez más compactos y fiables, lo que está llevando a sustituir los módulos del \ac{IGBT} por otros basados en \ac{MOSFET} de \ac{SiC} \cite{11269412}.
+Este cambio llega, además, en un momento en el que al inversor se le exige cada vez más. En la red eléctrica, los inversores que conectan las fuentes renovables van sustituyendo a los generadores síncronos y empiezan a asumir sus funciones de soporte de tensión y frecuencia \cite{10457945}. En el vehículo eléctrico, la demanda de autonomías más largas y cargas más rápidas requiere convertidores más eficientes \cite{11648147}. Y en el control de motores en la industria se buscan equipos cada vez más compactos y fiables, lo que está llevando a sustituir los módulos del \ac{IGBT} por otros basados en \acs{MOSFET} de \ac{SiC} \cite{11269412}.
 
 \section{Tecnologías de Semiconductores}
 
@@ -44,7 +44,7 @@ El verdadero interés de los semiconductores reside en que se puede modificar su
 
 \subsection{Transistor MOSFET}
 
-El \acs{MOSFET} pertenece a la familia de transistores de efecto de campo que completan el \acs{JFET} y el \acs{MESFET}. Otros términos con los que se conoce al \acs{MOSFET} son \acs{IGFET}, \acs{MISFET} o \acs{MOST}. La tecnología \acs{MOSFET} se divide en \acs{NMOS} y \acs{CMOS}, estando la tecnología \acs{PMOS} en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor \ac{MOSFET} se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
+El \ac{MOSFET} pertenece a la familia de transistores de efecto de campo que completan el \acs{JFET} y el \acs{MESFET}. Otros términos con los que se conoce al \acs{MOSFET} son \acs{IGFET}, \acs{MISFET} o \acs{MOST}. La tecnología \acs{MOSFET} se divide en \acs{NMOS} y \acs{CMOS}, estando la tecnología \acs{PMOS} en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor \ac{MOSFET} se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
 
 Los parámetros importantes del \ac{MOSFET} son:
 \begin{itemize}
@@ -60,7 +60,7 @@ El electrodo puerta será una capacidad \acs{MOS} que se supondrá en el resto d
 \begin{figure}  
     \centering
     \includegraphics[width = 0.5  \textwidth]{Imagenes/MOSFET Canal N Esquema.png}
-    \caption{Esquema de un transistor \ac{MOSFET} de canal N \cite{Tecnologia_Electronica}}
+    \caption{Esquema de un transistor \acs{MOSFET} de canal N \cite{Tecnologia_Electronica}}
     \label{fig: Esquema MOSFET}
 \end{figure}
 

@@ -4,17 +4,22 @@
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {2.1}{\ignorespaces Inversor trifásico de dos niveles.}}{10}{}%
 \contentsline {figure}{\numberline {2.2}{\ignorespaces Distribución de bandas de energía en los sólidos. \blx@tocontentsinit {0}\cite {Tecnologia_Electronica}}}{11}{}%
-\contentsline {figure}{\numberline {2.3}{\ignorespaces Esquema de un transistor \ac {MOSFET} de canal N \blx@tocontentsinit {0}\cite {Tecnologia_Electronica}}}{12}{}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Esquema de un transistor \acs {MOSFET} de canal N \blx@tocontentsinit {0}\cite {Tecnologia_Electronica}}}{12}{}%
 \contentsline {figure}{\numberline {2.4}{\ignorespaces Estructuras del MOSFET de SiC vertical}}{15}{}%
 \contentsline {figure}{\numberline {2.5}{\ignorespaces Ámbitos de aplicación del Si, el SiC y el GaN según la potencia y la frecuencia de conmutación. \blx@tocontentsinit {0}\cite {11648147}}}{15}{}%
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {3.1}{\ignorespaces Soluciones con MOSFET CoolSiC de 1200 V \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{17}{}%
-\contentsline {figure}{\numberline {3.2}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{18}{}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Celda del MOSFET CoolSiC de trinchera \blx@tocontentsinit {0}\cite {11269412}}}{18}{}%
+\contentsline {figure}{\numberline {3.3}{\ignorespaces Característica de salida típica \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{19}{}%
+\contentsline {figure}{\numberline {3.4}{\ignorespaces Característica de transferencia típica ($V_{DS} = 20$~V) \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{19}{}%
+\contentsline {figure}{\numberline {3.5}{\ignorespaces Capacidades típicas en función de la tensión drenador-fuente \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{20}{}%
+\contentsline {figure}{\numberline {3.6}{\ignorespaces Corriente inversa para varias tensiones de puerta \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{21}{}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{22}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del Bloque MOSFET (Ideal, Switching)}}{23}{}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del Bloque N-Channel MOSFET}}{26}{}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del Bloque MOSFET (Ideal, Switching)}}{27}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del Bloque N-Channel MOSFET}}{30}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces N-Channel MOSFET - Validación características estáticas}}{27}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces N-Channel MOSFET - Validación características estáticas}}{31}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

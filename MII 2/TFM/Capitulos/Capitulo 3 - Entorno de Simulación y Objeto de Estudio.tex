@@ -2,12 +2,74 @@
 
 \section{1200 V CoolSiC MOSFET}
 
+CoolSiC es el nombre comercial con el que Infineon agrupa sus dispositivos de \acl{SiC}, que se venden en varios formatos, desde el chip sin encapsular hasta componentes discretos y módulos de potencia (Figura \ref{fig: Soluciones CoolSiC MOSFET}). Dentro de esta familia, los \acp{MOSFET} de 1200 V emplean una estructura de trinchera, cuya celda se muestra en la figura \ref{fig: Estructura CoolSiC MOSFET} \cite{infineonAN2017-46}.
+
 \begin{figure}  
-    \label{figure: Soluciones MOSFET}
     \centering
     \includegraphics[width = 0.75  \textwidth]{Imagenes/Solutions using 1200 V CoolSiC MOSFET.png}
     \caption{Soluciones con MOSFET CoolSiC de 1200 V \cite{infineonAN2017-46}}
+    \label{fig: Soluciones CoolSiC MOSFET}
 \end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.3 \textwidth]{Imagenes/Infineon SiC MOSFET cell.png}
+    \caption{Celda del MOSFET CoolSiC de trinchera \cite{11269412}}
+    \label{fig: Estructura CoolSiC MOSFET}
+\end{figure}
+
+Esta celda presenta dos particularidades. La primera es que el canal se forma en una sola de las paredes de la trinchera, orientada según un plano de cristal en el que la unión con el óxido presenta pocos defectos, lo que facilita la conducción por el canal y permite emplear un óxido de puerta más grueso y, por tanto, más robusto. La segunda son las regiones p+ profundas conectadas a la fuente, que protegen el óxido de la trinchera cuando el dispositivo está en bloqueo. Entre ellas queda un estrecho paso de la región que deriva por el que debe circular la corriente, que se comporta como un \acs{JFET} integrado en la propia celda: cuando mayor es la tensión drenador-fuente, más se estrecha este paso y más se limita la corriente. Estas mismas regiones forman, además, el diodo de cuerpo del dispositivo \cite{infineonAN2017-46}. 
+
+Esta estructura se refleja directamente en las curvas características que publica el fabricante. La figura \ref{fig: Caracteristicas de Salida CoolSiC} recoge las características de salida para varias tensiones de puerta a $25$ y $175 ^\circ C$. Con tensiones drenador-fuente bajar, el dispositivo se comporta como una resistencia cuyo valor fija la tensión de puerta. Al aumentar la corriente, la pendiente de las curvas disminuye de forma progresiva, sin el codo marcado que separa la región lineal de la de saturación en el \ac{MOSFET} ideal descrito anteriormente. Este comportamiento se debe al \acs{JFET} integrado, que va estrangulando el paso de corriente conforme crece la tensión drenador-fuente, y tiene la ventaja de limitar la corriente en caso de cortocircuito \cite{infineonAN2017-46}. 
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Typical Output Characteristics.png}
+    \caption{Característica de salida típica \cite{infineonAN2017-46}}
+    \label{fig: Caracteristicas de Salida CoolSiC}
+\end{figure}
+
+
+La misma figura muestra que el efecto de la temperatura depende de la tensión de puerta. Con tensiones de puerta altas, la corriente disminuye al calentarse el dispositivo, mientras que con tensiones bajas ocurre lo contrario, por lo que no conviene mantenerlo encendido con una tensión de puerta reducida. En el punto de trabajo recomendado domina el primer efecto, y la resistencia en conducción $R_{DS} (on)$ aumenta con la temperatura en todo el rango de funcionamiento. Esto se debe a que $R_{DS} (on)$ es la suma de las resistencias del canal, del \acs{JFET} y de la región de deriva: la del canal disminuye con la temperatura, pero las otras dos aumentan y son las que pesan más. Gracias a ello, si varios dispositivos se conectan en paralelo, el que más se calienta conduce menos corriente y el reparto se equilibra por sí solo \cite{infineonAN2017-46}.
+
+En esta tecnología, la tensión umbral típica supera los 4 V \cite{11269412}. Este valor da un buen margen frente al ruido y permite apagar el dispositivo con 0 V en muchas aplicaciones, aunque en las conmutaciones más rápidas se recomienda una tensión de apagado negativa. La tensión umbral disminuye al aumentar la temperatura  también al aumentar la tensión drenador-fuente, un efecto propio de los canales cortos. Por su parte, la característica de transferencia de la figura \ref{fig: Caracteristicas de Transferencia CoolSiC} se mide con una tensión drenador-fuente fija de 20 V y presenta un punto de cruce en torno a $V_{GS} = 15 V$: por encima de esa tensión de puerta, la corriente disminuye con la temperatura \cite{infineonAN2017-46}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Typical Transfer Characteristics.png}
+    \caption{Característica de transferencia típica ($V_{DS} = 20$~V) \cite{infineonAN2017-46}}
+    \label{fig: Caracteristicas de Transferencia CoolSiC}
+\end{figure}
+
+El comportamiento en conmutación depende de las capacidades parásitas entre los tres terminales del dispositivo. Las hojas de datos no dan estas capacidades por separado, sino combinadas en tres valores medibles desde los terminales: la capacidad de entrada $Ciss = C_{GS} + C_{GD}$, la de salida $Coss = C_{GD} + C_{DS}$ y la capacidad inversa o de Miller $Crss = C_{GD}$. Como se observa en la figura \ref{fig: Capacidades CoolSiC}, la capacidad de entrada se mantiene casi constante, mientras que $Coss$ y $Ciss$ caen más de un orden de magnitud al aumentar la tensión drenador-fuente. El diseño de la celda busca que $Crss$ sea pequeña frente a $Ciss$. Así, durante una conmutación rápida de la rama, la corriente que se acopla a la puerta a través de $C_{GD}$ difícilmente basta para encender un dispositivo que debería estar apagado \cite{infineonAN2017-46}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Typical capacitance as a function of the drain-source voltage.png}
+    \caption{Capacidades típicas en función de la tensión drenador-fuente \cite{infineonAN2017-46}}
+    \label{fig: Capacidades CoolSiC}
+\end{figure}
+
+Como cualquier \ac{MOSFET}, el CoolSiC incluye un diodo de cuerpo formado por la unión entre las regiones p y la región de deriva n. Por la anchura de la banda prohibida del \ac{SiC}, su tensión directa es alta, del orden de 3 a 4 V, muy superior a la de un diodo de silicio. SIn embargo, a diferencia del \ac{IGBT}, el \ac{MOSFET} puede conducir corriente en sentido inverso, de fuente a drenador, a través del propio canal si se mantiene la puerta encendida. Este modo de funcionamiento se conoce como rectificación síncrona y reduce mucho la caída de tensión, como se aprecia en la figura \ref{fig: Corriente Inversa CoolSiC} al comparar la curva con $V_{GS}\ =\ 15\ V$ con las obtenidas con la puerta apagada. En un inversor, por tanto, el diodo de cuerpo solo conduce durante el tiempo muerto, mientras los dos \acp{MOSFET} de la rama están apagados, por lo que conviene que este intervalo sea lo más corto posible \cite{infineonAN2017-46}.
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width = \textwidth]{Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png}
+        \caption{$T_j = 25$~\textdegree C.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width = \textwidth]{Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png}
+        \caption{$T_j = 175$~\textdegree C.}
+    \end{subfigure}
+    \caption{Corriente inversa para varias tensiones de puerta \cite{infineonAN2017-46}}
+    \label{fig: Corriente Inversa CoolSiC}
+\end{figure}
+
+Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de recuperación inversa debida a los portadores minoritarios acumulados, que crece con la temperatura. Aun así, su valor es bajo y las pérdidas asociadas son casi despreciables. Lo mismo ocurre con el \ac{MOSFET} en su conjunto: al ser un dispositivo unipolar, el apagado no presenta corriente de cola, y sus pérdidas de apagado son unas cinco veces menores que las de un \acs{IGBT} de silicio de 1200 V a $25^\circ C$ y unas diez veces menor a $175^\circ C$. La velocidad de conmutación puede ajustarse con la resistencia de puerta externa. Una resistencia mayor reduce la pendiente de la tensión, las oscilaciones y las interferencias, a costa de aumentar las pérdidas de conmutación, y una resistencia menor hace lo contrario \cite{infineonAN2017-46}.
 
 \section{Especificaciones y parámetros del Módulo IM828-XCC}
 
@@ -18,7 +80,7 @@
     \caption{Esquema eléctrico del módulo IM828-XCC}
 \end{figure}
 
-El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un módulo de potencia inteligente trifásico (IPM por sus siglas en inglés) trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores.
+El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \ac{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores.
 
 \section{Software de simulación: Simulink}
 
@@ -30,4 +92,4 @@ Los bloques estándar de Simulink representan operaciones matemáticas, como sum
 
 Simscape se organiza en varias librerías, cada una dedicada a un campo de la física, como el eléctrico, el mecánico o el hidráulico. La que corresponde a los sistemas eléctricos es Simscape Electrical, que incluye componentes como semiconductores, máquinas eléctricas y convertidores \cite{MathWorks_SimscapeElectrical}. Simscape Electrical también facilita la parametrización de los dispositivos con datos del fabricante e incluye un catálogo de componentes comerciales ya parametrizados, entre ellos varios de Infineon \cite{MathWorks_PowerElectronics}.
 
-La elección de Simulink responde al fin último del trabajo. El modelo del MOSFET de SiC está destinado a integrarse en el simulador y en el control del accionamiento de máquinas multifásicas que emplea el grupo de investigación, desarrollados en este mismo entorno. Además, Simscape Electrical permite modelar un mismo dispositivo con distintos niveles de detalle y elegir en cada caso el equilibrio entre precisión y coste computacional.
+La elección de Simulink responde al fin último del trabajo. El modelo del \ac{MOSFET} de \ac{SiC} está destinado a integrarse en el simulador y en el control del accionamiento de máquinas multifásicas que emplea el grupo de investigación, desarrollados en este mismo entorno. Además, Simscape Electrical permite modelar un mismo dispositivo con distintos niveles de detalle y elegir en cada caso el equilibrio entre precisión y coste computacional.
