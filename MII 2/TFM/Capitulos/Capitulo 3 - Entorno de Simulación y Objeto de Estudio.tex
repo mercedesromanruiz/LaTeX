@@ -74,13 +74,19 @@ Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de
 \section{Especificaciones y parámetros del Módulo IM828-XCC}
 
 \begin{figure}
-    \label{figure: Esquema Electrico del Módulo IM828-XCC}
     \centering
     \includegraphics[width = 0.5  \textwidth]{Imagenes/IM828-XCC Internal Electrical Schematic.png}
     \caption{Esquema eléctrico del módulo IM828-XCC}
+    \label{fig: Esquema Electrico del Módulo IM828-XCC}
 \end{figure}
 
-El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \ac{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores.
+El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \acs{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores. En el caso de los accionamientos, el fabricante indica que el módulo puede alimentar motores de hasta $4.8\ kW$ con una frecuencia de conmutación de $10\ kHz$ \cite{infineonIM828-XCC}.
+
+El encapsulado, denominado DIP 36x23D, es de doble hilera de terminales: en un lado se sitúan los de control y en el opuesto los de potencia. En su interior, lo seis \acp{MOSFET} se montan sobre un sustrato cerámico de alúmina con una lámina de cobre en cada cara, que los aísla eléctricamente entre sí y del disipador y, al mismo tiempo, conduce hacia este el calor que generan. El circuito de disparo y el termistor, en cambio, van montados sobre una pequeña placa de circuito impreso dentro del mismo encapsulado. La cara de cobre del sustrato queda a la vista en la parte posterior del módulo, como se aprecia en la figura \ref{fig: Modulo IM828-XCC}, y el aislamiento soporta una tensión de $2500\ V$ eficaces durante un minuto \cite{} \cite{}.
+
+Como muestra el esquema eléctrico de la figura \ref{fig: Esquema Electrico del Módulo IM828-XCC}, el módulo contiene un inversor trifásico de dos niveles completo. Los seis \acp{MOSFET} CoolSiC forman tres ramas, cuyos puntos medios son las salidas $U$, $V$ y $W$ hacia el motor, y los drenadores de los tres interruptores superiores se unen en el terminal $P$, que corresponde al positivo del bus de continua. Las fuentes de los interruptores inferiores, sin embargo, no se unen dentro del módulo, sino que salen por separado ($NU$, $NV$ y $NW$), de modo que puede colocarse una resistencia de medida en cada rama para conocer la corriente de cada fase.
+
+El módulo no incorpora diodos de libre circulación independientes. Esta función la cumple el diodo de cuerpo de cada \ac{MOSFET}, y las pérdidas pueden reducirse aún más encendiendo el \ac{MOSFET} mientras conduce el diodo, es decir, mediante la rectificación síncrona \cite{}.
 
 \section{Software de simulación: Simulink}
 

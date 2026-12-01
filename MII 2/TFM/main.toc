@@ -19,22 +19,22 @@
 \contentsline {chapter}{\numberline {3}Entorno de Simulación y Objeto de Estudio}{17}{}%
 \contentsline {section}{\numberline {3.1}1200 V CoolSiC MOSFET}{17}{}%
 \contentsline {section}{\numberline {3.2}Especificaciones y parámetros del Módulo IM828-XCC}{21}{}%
-\contentsline {section}{\numberline {3.3}Software de simulación: Simulink}{21}{}%
-\contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{23}{}%
-\contentsline {section}{\numberline {4.1}MOSFET (Ideal, Switching) with Thermal Port}{25}{}%
-\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{27}{}%
-\contentsline {section}{\numberline {4.3}SPICE NMOS}{29}{}%
-\contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{29}{}%
-\contentsline {chapter}{\numberline {5}Validación y Comparativa de Resultados}{31}{}%
-\contentsline {section}{\numberline {5.1}MOSFET (Ideal, Switching)}{31}{}%
-\contentsline {section}{\numberline {5.2}N-Channel MOSFET}{31}{}%
-\contentsline {section}{\numberline {5.3}SPICE}{31}{}%
-\contentsline {chapter}{\numberline {6}Responsabilidad Profesional y Sostenibilidad}{33}{}%
-\contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{33}{}%
-\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{33}{}%
-\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{33}{}%
-\contentsline {chapter}{\numberline {7}Gestión del Proyecto}{35}{}%
-\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{35}{}%
-\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{35}{}%
-\contentsline {chapter}{\numberline {8}Conclusiones y Líneas Futuras}{37}{}%
-\contentsline {chapter}{Bibliografía}{38}{}%
+\contentsline {section}{\numberline {3.3}Software de simulación: Simulink}{22}{}%
+\contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{25}{}%
+\contentsline {section}{\numberline {4.1}MOSFET (Ideal, Switching) with Thermal Port}{27}{}%
+\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{29}{}%
+\contentsline {section}{\numberline {4.3}SPICE NMOS}{31}{}%
+\contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{31}{}%
+\contentsline {chapter}{\numberline {5}Validación y Comparativa de Resultados}{33}{}%
+\contentsline {section}{\numberline {5.1}MOSFET (Ideal, Switching)}{33}{}%
+\contentsline {section}{\numberline {5.2}N-Channel MOSFET}{33}{}%
+\contentsline {section}{\numberline {5.3}SPICE}{33}{}%
+\contentsline {chapter}{\numberline {6}Responsabilidad Profesional y Sostenibilidad}{35}{}%
+\contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{35}{}%
+\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{35}{}%
+\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{35}{}%
+\contentsline {chapter}{\numberline {7}Gestión del Proyecto}{37}{}%
+\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{37}{}%
+\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{37}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones y Líneas Futuras}{39}{}%
+\contentsline {chapter}{Bibliografía}{40}{}%
