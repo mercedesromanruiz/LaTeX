@@ -2373,21 +2373,23 @@
     <bcf:datasource type="file" datatype="bibtex" glob="false">bibliografia.bib</bcf:datasource>
   </bcf:bibdata>
   <bcf:section number="0">
-    <bcf:citekey order="18" intorder="1">Data2024</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">Data2024</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">9535421</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">11648147</bcf:citekey>
-    <bcf:citekey order="22" intorder="1">7512537</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">7104479</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">4454446</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">Data2024</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">Data2024</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">9535421</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">11648147</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">7512537</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">7104479</bcf:citekey>
+    <bcf:citekey order="22" intorder="1">4454446</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">Accionamientos_Electricos</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">Accionamientos_Electricos</bcf:citekey>
     <bcf:citekey order="25" intorder="1">Accionamientos_Electricos</bcf:citekey>
     <bcf:citekey order="26" intorder="1">Accionamientos_Electricos</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">Accionamientos_Electricos</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">Accionamientos_Electricos</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">11648147</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">10457945</bcf:citekey>
     <bcf:citekey order="29" intorder="1">11648147</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">10457945</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">11648147</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">11269412</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">11269412</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">Tecnologia_Electronica</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">Tecnologia_Electronica</bcf:citekey>
     <bcf:citekey order="33" intorder="1">Tecnologia_Electronica</bcf:citekey>
     <bcf:citekey order="34" intorder="1">Tecnologia_Electronica</bcf:citekey>
     <bcf:citekey order="35" intorder="1">Tecnologia_Electronica</bcf:citekey>
@@ -2455,17 +2457,16 @@
     <bcf:citekey order="96" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
     <bcf:citekey order="97" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
     <bcf:citekey order="98" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="99" intorder="1">mathworks_choose_semiconductor</bcf:citekey>
-    <bcf:citekey order="100" intorder="1">MathWorks_MOSFETIdealSwitching</bcf:citekey>
-    <bcf:citekey order="101" intorder="1">MathWorks_PartCollection</bcf:citekey>
-    <bcf:citekey order="102" intorder="1">infineonAIMW120R045M1</bcf:citekey>
-    <bcf:citekey order="103" intorder="1">8767596</bcf:citekey>
-    <bcf:citekey order="104" intorder="1">MathWorks_BlockParameterizationManager</bcf:citekey>
-    <bcf:citekey order="105" intorder="1">MathWorks_PartCollection</bcf:citekey>
+    <bcf:citekey order="99" intorder="1">MathWorks_MOSFETIdealSwitching</bcf:citekey>
+    <bcf:citekey order="100" intorder="1">MathWorks_PartCollection</bcf:citekey>
+    <bcf:citekey order="101" intorder="1">infineonAIMW120R045M1</bcf:citekey>
+    <bcf:citekey order="102" intorder="1">8767596</bcf:citekey>
+    <bcf:citekey order="103" intorder="1">MathWorks_BlockParameterizationManager</bcf:citekey>
+    <bcf:citekey order="104" intorder="1">MathWorks_PartCollection</bcf:citekey>
+    <bcf:citekey order="105" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
     <bcf:citekey order="106" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
-    <bcf:citekey order="107" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
-    <bcf:citekey order="108" intorder="1">infineonAN2017-46</bcf:citekey>
-    <bcf:citekey order="109" intorder="1">MathWorks_GraphDataExtractor</bcf:citekey>
+    <bcf:citekey order="107" intorder="1">infineonAN2017-46</bcf:citekey>
+    <bcf:citekey order="108" intorder="1">MathWorks_GraphDataExtractor</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

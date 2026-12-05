@@ -1,16 +1,16 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
 [0] Config.pm:331> INFO - Logfile is 'main.blg'
-[132] biber-MSWIN64:342> INFO - === 
-[177] Biber.pm:421> INFO - Reading 'main.bcf'
-[297] Biber.pm:1002> INFO - Found 32 citekeys in bib section 0
-[310] Biber.pm:4487> INFO - Processing section 0
-[321] Biber.pm:4678> INFO - Looking for bibtex file 'bibliografia.bib' for section 0
-[387] bibtex.pm:1713> INFO - LaTeX decoding ...
-[435] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliografia.bib'
-[626] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
-[626] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[626] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'es-ES'
-[654] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
-[669] bbl.pm:779> INFO - Output to main.bbl
-[670] Biber.pm:132> WARN - I didn't find a database entry for '15' (section 0)
-[670] Biber.pm:134> INFO - WARNINGS: 1
+[133] biber-MSWIN64:342> INFO - === 
+[176] Biber.pm:421> INFO - Reading 'main.bcf'
+[406] Biber.pm:1002> INFO - Found 32 citekeys in bib section 0
+[434] Biber.pm:4487> INFO - Processing section 0
+[450] Biber.pm:4678> INFO - Looking for bibtex file 'bibliografia.bib' for section 0
+[539] bibtex.pm:1713> INFO - LaTeX decoding ...
+[677] bibtex.pm:1519> INFO - Found BibTeX data source 'bibliografia.bib'
+[1007] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1008] UCollate.pm:68> INFO - Overriding locale 'es-ES' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1010] Biber.pm:4307> INFO - Sorting list 'nty/global//global/global/global' of type 'entry' with template 'nty' and locale 'es-ES'
+[1046] bbl.pm:676> INFO - Writing 'main.bbl' with encoding 'UTF-8'
+[1066] bbl.pm:779> INFO - Output to main.bbl
+[1067] Biber.pm:132> WARN - I didn't find a database entry for '15' (section 0)
+[1067] Biber.pm:134> INFO - WARNINGS: 1

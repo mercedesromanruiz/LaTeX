@@ -1,96 +1,29 @@
 \chapter{Modelado del MOSFET de SiC en Simulink}
 
-Simscape Electrical incluye varios bloques que pueden modelar el mismo tipo de dispositivo semiconductor. Por ejemplo, los bloques MOSFET (Ideal, Switching) y N-Channel MOSFET modelan un transistor de efecto de campo de metal-óxido semiconductor (MOSFET) de canal N. Es importante elegir el bloque con un nivel de detalle suficiente para la aplicación del modelo sin usar más detalle del necesario, ya que los modelos de mayor fidelidad ralentizan la simulación y son más complejos de parametrizar.
+Simscape Electrical ofrece varios bloques para representar un mismo dispositivo semiconductor, que se diferencian en el detalle con el que describen su comportamiento. Cuanto más detallado es el modelo, más se acerca al dispositivo real, pero también necesita más datos para parametrizarse y hace más lenta la simulación. Por eso conviene elegir en cada caso el modelo más sencillo que permita estudiar lo que interesa.
 
-Se pueden elegir entre bloques que pueden modelar el mismo tipo de dispositivo semiconductor, pero que implementan modelos matemáticos con diferentes niveles de complejidad.
+MathWorks agrupa estos modelos en tres niveles, que se resumen en la tabla~\ref{tab: Niveles de modelado}. En el primero, el \ac{MOSFET} es un interruptor ideal sin pérdidas de conmutación ni temperatura, suficiente para diseñar el control o estudiar los armónicos del inversor. El segundo mantiene la conmutación instantánea, pero añade la curva de conducción, las energías de conmutación y un modelo térmico, de modo que permite calcular las pérdidas y la temperatura del dispositivo. El tercero describe la corriente en función de las tensiones del dispositivo e incluye sus capacidades, por lo que reproduce las formas de onda durante la conmutación \cite{mathworks_choose_semiconductor}.
 
-Para el dispositivo estudiado en este proyecto, el MOSFET de SiC, se pueden elegir entre tres niveles de modelado:
+\begin{table}
+    \centering
+    \caption{Niveles de detalle de los modelos de \acs{MOSFET} en Simscape Electrical \cite{mathworks_choose_semiconductor}}
+    \label{tab: Niveles de modelado}
+    \begin{tabular}{| >{\centering\arraybackslash}m{0.06\textwidth} | >{\raggedright\arraybackslash}m{0.28\textwidth} | >{\raggedright\arraybackslash}m{0.28\textwidth} | >{\raggedright\arraybackslash}m{0.24\textwidth} |}
+        \hline
+        \textbf{Nivel} & \textbf{Representación del \acs{MOSFET}} & \textbf{Usos habituales} & \textbf{Bloques} \\
+        \hline
+        1 & Interruptor ideal con curva de conducción lineal por tramos, sin pérdidas de conmutación ni modelo térmico & Diseño del control y de la modulación, estudio de armónicos, simulación del sistema completo & \textit{MOSFET (Ideal, Switching)} sin puerto térmico; \textit{Ideal Semiconductor Switch} \\
+        \hline
+        2 & Interruptor ideal con curva de conducción y energías de conmutación tabuladas y modelo térmico & Cálculo de pérdidas y rendimiento, diseño de la refrigeración, comprobación de que el dispositivo trabaja dentro de sus límites & \textit{MOSFET (Ideal, Switching)} con puerto térmico; \textit{Half-Bridge (Ideal, Switching)} \\
+        \hline
+        3 & Corriente en función de las tensiones, mediante ecuaciones o tablas, con capacidades y modelo térmico & Diseño del circuito de disparo, transitorios de conmutación, ajuste de los tiempos muertos & \textit{N-Channel MOSFET}; \textit{P-Channel MOSFET}; \textit{N-Channel} y \textit{P-Channel LDMOS FET} \\
+        \hline
+    \end{tabular}
+\end{table}
 
-\begin{itemize}
-    \item Modelos de nivel 1: modelos de dispositivos de conmutación ideales sin modelo térmico.
-    \item Modelos de nivel 2: modelos ideales de dispositivos de conmutación con pérdidas de conmutación tabuladas y un modelo térmico.
-    \item Modelos de nivel 3: modelos electrotérmicos basados en la física.
-\end{itemize}
+En este trabajo se estudian modelos de los niveles 2 y 3, que son los que interesan para la aplicación final.
 
-\begin{longtable}{|l|p{5.8cm}|p{5.8cm}|}
-    \caption{Objetivos de diseño y suposiciones de modelado correspondientes a los tres niveles de fidelidad. \cite{mathworks_choose_semiconductor}}
-    \label{tab:niveles_fidelidad} \\
-
-    \hline
-    \textbf{Nivel de fidelidad} & \textbf{Objetivos} & \textbf{Supuestos de modelado} \\
-    \hline
-    \endhead % Todo lo anterior se repite al inicio de cada nueva página
-
-    Nivel 1 & 
-    \begin{itemize}
-        \item Diseñar controladores de corriente de bucle interno como patrones PWM o controladores de realimentación.
-        \item Validar el comportamiento del sistema incluyendo otras partes, como el motor, la carga mecánica o una carga eléctrica.
-        \item Evaluar el impacto del patrón PWM de conmutación en los armónicos eléctricos y mecánicos.
-        \item Optimizar sistemas en los que se implementa electrónica de potencia.
-    \end{itemize} & 
-    \begin{itemize}
-        \item Curva I-V en estado encendido lineal por tramos con un número limitado de puntos.
-        \item Sin modelo de carga.
-        \item Promedio de corriente (supuesto opcional pero útil para optimizar sistemas con electrónica de potencia).
-        \item Sin modelo térmico.
-    \end{itemize} \\
-    \hline
-    Nivel 2 & 
-    \begin{itemize}
-        \item Determinar las pérdidas de los dispositivos semiconductores como parte del cálculo de eficiencia general.
-        \item Minimizar las pérdidas de los semiconductores ajustando el patrón PWM.
-        \item Calcular las pérdidas térmicas para la gestión térmica o el diseño del sistema de refrigeración.
-        \item Seleccionar componentes de dispositivos semiconductores fabricados.
-        \item Confirmar que los dispositivos semiconductores operan dentro de su envolvente segura.
-    \end{itemize} & 
-    \begin{itemize}
-        \item Curva I-V en estado encendido tabulada.
-        \item Sin modelo de carga.
-        \item Pérdidas de conmutación tabuladas.
-        \item Modelo térmico de unión y cápsula.
-    \end{itemize} \\
-    \hline
-    Nivel 3 & 
-    \begin{itemize}
-        \item Diseñar circuitos de puerta (\textit{gate drives}).
-        \item Analizar los transitorios del circuito hasta las restricciones temporales del dispositivo (ej. confirmar un tiempo muerto adecuado para evitar la conducción cruzada).
-        \item Diseñar circuitos que utilicen un semiconductor en diversos puntos de operación en estado encendido (ej. amplificadores de RF o convertidores resonantes).
-    \end{itemize} & 
-    \begin{itemize}
-        \item Curva I-V tabulada o modelo no lineal basado en física.
-        \item Modelo de carga tabulado o basado en física.
-        \item Modelo térmico de unión y cápsula.
-    \end{itemize} \\
-    \hline
-\end{longtable}
-
-\begin{longtable}{|p{2.2cm}|p{4.2cm}|p{4.2cm}|p{4.2cm}|}
-    \caption{Bloques que se pueden utilizar en cada nivel de detalle. \cite{mathworks_choose_semiconductor}}
-    \label{tab:mosfet_fidelity} \\ 
-    \hline
-    \textbf{Dispositivo} & \textbf{Nivel 1} & \textbf{Nivel 2} & \textbf{Nivel 3} \\
-    \hline
-    \endhead 
-
-    MOSFET & 
-    \begin{itemize}
-        \item MOSFET (Ideal, Switching) -- Establecer el parámetro \textbf{Modeling option} en \textbf{No thermal port}.
-        \item Ideal Semiconductor Switch.
-    \end{itemize} & 
-    \begin{itemize}
-        \item MOSFET (Ideal, Switching) -- Establecer el parámetro \textbf{Modeling option} en \textbf{Show thermal port}.
-        \item Half-Bridge (Ideal, Switching).
-    \end{itemize} & 
-    \begin{itemize}
-        \item N-Channel MOSFET.
-        \item P-Channel MOSFET.
-        \item N-Channel LDMOS FET.
-        \item P-Channel LDMOS FET.
-    \end{itemize} \\
-    \hline
-\end{longtable}
-
-\section{MOSFET (Ideal, Switching) with Thermal Port}
+\section{Bloque MOSFET (Ideal, Switching) con puerto térmico}
 
 El segundo modelo estudiado se basa en el bloque \textit{MOSFET (Ideal, Switching)} de Simscape Electrical, en su variante con puerto térmico~\cite{MathWorks_MOSFETIdealSwitching}. A diferencia del modelo anterior, en este caso no se ha parametrizado el bloque a partir de las curvas del fabricante. Se ha optado por estudiar una parametrización ya incluida en MATLAB. Simscape Electrical dispone de la \textit{Simscape Electrical Part Collection}, un catálogo de componentes preparametrizados a partir de los datos de los fabricantes~\cite{MathWorks_PartCollection}. Entre las piezas disponibles para este bloque se encuentra el AIMW120R045M1 de Infineon~\cite{infineonAIMW120R045M1}, un \ac{MOSFET} de \ac{SiC} discreto de la misma tecnología, tensión y resistencia en conducción nominales que los interruptores del \ac{IPM} IM828-XCC: CoolSiC de trinchera, 1200~V y 45~m$\Omega$~\cite{8767596}. Por ello, su parametrización se ha tomado como una aproximación razonable del \ac{MOSFET} integrado en este módulo.
 
@@ -98,7 +31,7 @@ Las piezas del catálogo se aplican al bloque mediante la aplicación \textit{Bl
 
 Las piezas del catálogo se construyen con los datos disponibles del fabricante. Cuando falta algún dato, se completan con valores basados en criterio de ingeniería e hipótesis simplificadoras. Por este motivo, MathWorks advierte de que el comportamiento simulado puede desviarse del real y recomienda validar el modelo frente a datos experimentales~\cite{MathWorks_PartCollection}.
 
-Este bloque representa el MOSFET como un interruptor ideal controlado por la tensión puerta-fuente. Cuando $V_{GS}$ supera la tensión umbral, el dispositivo pasa a conducción. En caso contrario, se comporta como una conductancia muy pequeña. Las transiciones entre ambos estados son instantáneas, por lo que el bloque no modela las capacidades del dispositivo ni los transitorios de tensión y corriente durante la conmutación. Las pérdidas de conmutación no aparecen, por tanto, en las formas de onda eléctricas. Se calculan a partir de tablas de energía y se transfieren como calor al puerto térmico en cada conmutación. Este planteamiento reduce mucho el coste computacional, lo que hace que el modelo sea adecuado para simulaciones a nivel de sistema, como la del convertidor completo y su control, en las que interesan las pérdidas y la temperatura del dispositivo más que el detalle de cada conmutación.
+Este bloque representa el \ac{MOSFET} como un interruptor ideal controlado por la tensión puerta-fuente. Cuando $V_{GS}$ supera la tensión umbral, el dispositivo pasa a conducción. En caso contrario, se comporta como una conductancia muy pequeña. Las transiciones entre ambos estados son instantáneas, por lo que el bloque no modela las capacidades del dispositivo ni los transitorios de tensión y corriente durante la conmutación. Las pérdidas de conmutación no aparecen, por tanto, en las formas de onda eléctricas. Se calculan a partir de tablas de energía y se transfieren como calor al puerto térmico en cada conmutación. Este planteamiento reduce mucho el coste computacional, lo que hace que el modelo sea adecuado para simulaciones a nivel de sistema, como la del convertidor completo y su control, en las que interesan las pérdidas y la temperatura del dispositivo más que el detalle de cada conmutación.
 
 La parametrización del AIMW120R045M1 define los siguientes aspectos del bloque:
 
@@ -110,20 +43,20 @@ La parametrización del AIMW120R045M1 define los siguientes aspectos del bloque:
     \item \textbf{Modelo térmico.} La red térmica es externa, de modo que el bloque solo incluye la capacidad térmica de la unión y la resistencia térmica hasta la carcasa debe conectarse al puerto térmico desde fuera.
 \end{itemize}
 
-La Figura \ref{figure: Block Parameters: MOSFET Ideal Switching} muestra el bloque parametrizado con el componente \mbox{AIMW120R045M1}.
+La figura~\ref{fig: Block Parameters: MOSFET Ideal Switching} muestra el bloque parametrizado con el componente \mbox{AIMW120R045M1}.
 
 Al ser un modelo de conmutación ideal, este bloque no permite reproducir las características estáticas del dispositivo de forma completa, ya que la conducción se describe con una única curva, independiente de la tensión de puerta. Tampoco reproduce los tiempos de conmutación ni las sobretensiones debidas a las inductancias parásitas de la malla de conmutación. Su interés está en la estimación de las pérdidas y del comportamiento térmico del dispositivo con un coste computacional reducido, que permitiría integrarlo en el simulador y el control del accionamiento.
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.5 \textwidth]{Imagenes/Block Parameters MOSFET (Ideal, Switching).png}
-    \caption{Parámetros del Bloque MOSFET (Ideal, Switching)}
-    \label{figure: Block Parameters: MOSFET Ideal Switching}
+    \caption{Parámetros del bloque MOSFET (Ideal, Switching)}
+    \label{fig: Block Parameters: MOSFET Ideal Switching}
 \end{figure}
 
 \section{N-Channel MOSFET}
 
-Uno de los modelos desarrollados para el MOSFET de SiC se basa en el bloque \textit{N-Channel MOSFET} de la librería \textit{Semiconductors \& Converters} de Simscape Electrical~\cite{MathWorks_NChannelMOSFET}. Este bloque ofrece dos opciones principales de modelado. La primera emplea la ecuación de Shichman-Hodges para representar el dispositivo. Este enfoque, basado en la tensión umbral, presenta la ventaja de una parametrización y unas expresiones corriente-tensión sencillas, aunque tiene dificultades para reproducir con precisión las transiciones en torno a la tensión umbral y no incluye algunos efectos importantes, como la saturación de velocidad. La segunda emplea la ecuación del potencial de superficie para representar el dispositivo, a cambio de requerir la extracción de un mayor número de parámetros. Ambas opciones pueden combinarse con un puerto térmico, que permite simular los efectos del calor generado y de la temperatura del dispositivo, por lo que el bloque ofrece cuatro variantes de modelado.
+Uno de los modelos desarrollados para el \ac{MOSFET} de \ac{SiC} se basa en el bloque \textit{N-Channel MOSFET} de la librería \textit{Semiconductors \& Converters} de Simscape Electrical~\cite{MathWorks_NChannelMOSFET}. Este bloque ofrece dos opciones principales de modelado. La primera emplea la ecuación de Shichman-Hodges para representar el dispositivo. Este enfoque, basado en la tensión umbral, presenta la ventaja de una parametrización y unas expresiones corriente-tensión sencillas, aunque tiene dificultades para reproducir con precisión las transiciones en torno a la tensión umbral y no incluye algunos efectos importantes, como la saturación de velocidad. La segunda emplea la ecuación del potencial de superficie para representar el dispositivo, a cambio de requerir la extracción de un mayor número de parámetros. Ambas opciones pueden combinarse con un puerto térmico, que permite simular los efectos del calor generado y de la temperatura del dispositivo, por lo que el bloque ofrece cuatro variantes de modelado.
 
 El modelo basado en la tensión umbral admite cuatro formas de parametrización: a partir de los datos de la hoja de datos, mediante los parámetros de sus ecuaciones, mediante una tabla de búsqueda bidimensional, en la que la corriente de drenador se tabula en función de las tensiones puerta-fuente y drenador-fuente, o mediante una tabla de búsqueda tridimensional, que incluye además la temperatura.
 
@@ -135,13 +68,13 @@ Las capacidades del dispositivo se definen mediante un modelo de carga, en el qu
 
 Por último, el bloque modela el diodo de cuerpo como un diodo exponencial ideal o como un diodo tabulado. En la opción tabulada, el diodo se define mediante su curva tensión-corriente en polarización directa. El bloque calcula la corriente interpolando entre los puntos de la tabla y, fuera del rango de esta, la prolonga linealmente a partir del último punto. Además, permite especificar una conductancia en estado de bloqueo, aunque no modela la ruptura inversa~\cite{MathWorks_NChannelMOSFET}.
 
-Los datos necesarios para parametrizar el bloque se han obtenido de las curvas características que proporciona el fabricante en la nota de aplicación \cite{infineonAN2017-46}. Las características de salida definen la corriente de drenador, las curvas de capacidad el modelo de carga y las curvas de corriente inversa el diodo de cuerpo. Las características de salida solo abarcan tensiones drenador-fuente de hasta 10~V, por lo que se han completado con la característica de transferencia, obtenida a $V_{DS} = 20$~V, que proporciona la corriente de drenador en la zona de saturación. Para el diodo de cuerpo se ha empleado la curva de corriente inversa correspondiente a $V_{GS} = 0$~V, ya que el diodo de cuerpo solo conduce con el MOSFET apagado y esta es la tensión de apagado del dispositivo.
+Los datos necesarios para parametrizar el bloque se han obtenido de las curvas características que proporciona el fabricante en la nota de aplicación \cite{infineonAN2017-46}. Las características de salida definen la corriente de drenador, las curvas de capacidad el modelo de carga y las curvas de corriente inversa el diodo de cuerpo. Las características de salida solo abarcan tensiones drenador-fuente de hasta 10~V, por lo que se han completado con la característica de transferencia, obtenida a $V_{DS} = 20$~V, que proporciona la corriente de drenador en la zona de saturación. Para el diodo de cuerpo se ha empleado la curva de corriente inversa correspondiente a $V_{GS} = 0$~V, ya que el diodo de cuerpo solo conduce con el \ac{MOSFET} apagado y esta es la tensión de apagado del dispositivo.
 
 La extracción de los datos se ha realizado con la aplicación \textit{Graph Data Extractor}, introducida en Simscape en la versión R2024a~\cite{MathWorks_GraphDataExtractor}. Esta herramienta permite calibrar los ejes de una gráfica de la hoja de datos, seleccionar y editar los puntos de cada curva y exportarlos como archivos de datos de MATLAB. Los puntos se han exportado en formato \textit{Scattered}, en el que cada curva conserva sus propios pares de valores de abscisa y ordenada, sin interpolarlos sobre una malla común.
 
 Un primer modelo de prueba, parametrizado directamente con los datos extraídos, puso de manifiesto la importancia de la calidad de estos datos. Al simular las características estáticas del dispositivo, el modelo reproducía las curvas del fabricante con una precisión suficiente. Sin embargo, en las simulaciones dinámicas no convergía. El origen del problema estaba en la zona próxima al eje de abscisas. Al seleccionar manualmente los puntos de las curvas, algunos quedaban ligeramente por debajo del eje, de modo que para tensiones nulas el modelo contenía corrientes negativas. Este comportamiento no tiene sentido físico, ya que implica que el dispositivo conduce corriente sin tensión aplicada. Durante las conmutaciones, cuando la tensión pasa por cero, el modelo se volvía inconsistente y la simulación no convergía.
 
-Por ello, antes de introducir los datos en el bloque, se ha realizado un tratamiento de los datos en MATLAB, cuyo código completo se recoge en el Anexo~\ref{anexo: tratamiento datos}. A cada curva se le aplican los siguientes pasos:
+Por ello, antes de introducir los datos en el bloque, se ha realizado un tratamiento de los datos en MATLAB, cuyo código completo se recoge en el anexo~\ref{anexo: tratamiento datos}. A cada curva se le aplican los siguientes pasos:
 
 \begin{itemize}
     \item \textbf{Limpieza y ordenación.} Se eliminan las filas incompletas, se ordena cada curva según su variable independiente y los puntos que comparten abscisa se sustituyen por su valor medio.
@@ -152,13 +85,13 @@ Por ello, antes de introducir los datos en el bloque, se ha realizado un tratami
     \item \textbf{Coherencia entre curvas.} Se eliminan los puntos que contradicen la relación esperada entre curvas de una misma gráfica. Las capacidades deben cumplir $C_{rss} < C_{oss} < C_{iss}$ para cada $V_{DS}$, y la corriente inversa debe crecer con $V_{GS}$ para una misma $V_{SD}$.
 \end{itemize}
 
-Por último, los datos depurados se han remuestreado sobre las rejillas comunes que requiere el formato tabulado del bloque, para las temperaturas de unión de 25 y 175~\textdegree C. La corriente de drenador se ha completado hasta altas tensiones con el valor de saturación de la característica de transferencia, y se ha considerado nula para las tensiones de puerta de apagado. La curva del diodo de cuerpo se ha extrapolado linealmente más allá del último punto disponible, y las capacidades se han interpolado en escala doble logarítmica. En todos los casos se ha empleado una interpolación que conserva la monotonía de los datos y no introduce oscilaciones entre puntos. La Figura~\ref{figure: Block Parameters: N-Channel MOSFET} muestra los parámetros del bloque una vez introducidos los datos tratados.
+Por último, los datos depurados se han remuestreado sobre las rejillas comunes que requiere el formato tabulado del bloque, para las temperaturas de unión de 25 y 175~\textdegree C. La corriente de drenador se ha completado hasta altas tensiones con el valor de saturación de la característica de transferencia, y se ha considerado nula para las tensiones de puerta de apagado. La curva del diodo de cuerpo se ha extrapolado linealmente más allá del último punto disponible, y las capacidades se han interpolado en escala doble logarítmica. En todos los casos se ha empleado una interpolación que conserva la monotonía de los datos y no introduce oscilaciones entre puntos. La figura~\ref{fig: Block Parameters: N-Channel MOSFET} muestra los parámetros del bloque una vez introducidos los datos tratados.
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.5 \textwidth]{Imagenes/Block Parameters N-Channel MOSFET.png}
-    \label{figure: Block Parameters: N-Channel MOSFET}
-    \caption{Parámetros del Bloque N-Channel MOSFET}
+    \caption{Parámetros del bloque N-Channel MOSFET}
+    \label{fig: Block Parameters: N-Channel MOSFET}
 \end{figure}
 
 \section{SPICE NMOS}

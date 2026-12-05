@@ -1,17 +1,15 @@
-\chapter{Estado del Arte}
+\chapter{Estado del arte}
 
-En este capítulo se recoge el contexto tecnológico del proyecto. En primer lugar se presenta el inversor y su evolución, que ha ido siempre ligada a la de los dispositivos semiconductores. A continuación se explica qué es un semiconductor y cómo funciona en particular el \ac{MOSFET}. Después se centra en el \acs{MOSFET} de \ac{SiC}, que es el dispositivo que se modela en este trabajo. Por último, se describe cómo se encapsulan estos dispositivos en los \acs{IPM}, ya que el \acs{MOSFET} que se modela en este proyecto forma parte de uno de ellos.
-
-\section{Evolución de los Inversores}
+\section{Evolución de los inversores}
 
 Un inversor es un convertidor electrónico de potencia que transforma \ac{CC} en \ac{CA} de amplitud y frecuencia variables \cite{Accionamientos_Electricos}. Como se ha visto en la introducción, es el elemento que permite inyectar en la red la energía que generan los paneles fotovoltaicos o alimentar el motor de un vehículo eléctrico a partir de su batería.
 
-La topología más extendida es el inversor trifásico en puente (Figura~\ref{fig: Inversor Trifasico de dos niveles}), también conocido como inversor trifásico de dos niveles porque cada una de sus salidas solo puede conectarse al positivo o al negativo de la tensión continua. Está formado por seis interruptores dispuestos en serie dos a dos, de manera que cada pareja forma una rama. La tensión de salida se obtiene abriendo y cerrando estos interruptores mediante técnicas como la \ac{PWM}, que determina el ancho de los pulsos para conseguir una señal lo más parecida posible a una senoide de la amplitud y frecuencia deseadas. \cite{Accionamientos_Electricos}.
+La topología más extendida es el inversor trifásico en puente (figura~\ref{fig: Inversor Trifasico de dos niveles}), también conocido como inversor trifásico de dos niveles porque cada una de sus salidas solo puede conectarse al positivo o al negativo de la tensión continua. Está formado por seis interruptores dispuestos en serie dos a dos, de manera que cada pareja forma una rama. La tensión de salida se obtiene abriendo y cerrando estos interruptores mediante técnicas como la \ac{PWM}, que determina el ancho de los pulsos para conseguir una señal lo más parecida posible a una senoide de la amplitud y frecuencia deseadas \cite{Accionamientos_Electricos}.
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.75 \textwidth]{Imagenes/inversor_trifasico.png}
-    \caption{Inversor trifásico de dos niveles.}
+    \caption{Inversor trifásico de dos niveles}
     \label{fig: Inversor Trifasico de dos niveles}
 \end{figure}
 
@@ -20,87 +18,62 @@ Cada uno de estos interruptores es un dispositivo semiconductor, y sus caracter�
 \begin{itemize}
     \item Tiristor. Entra en conducción al excitar su puerta, pero su apagado depende de la corriente que circula por él, lo que dificulta el control. Soporta tensiones y corrientes muy elevadas, por lo que se emplea en sistemas de muy alta potencia.
     \item \acs{MOSFET}. Se controla por tensión tanto en el encendido como en el apagado. Su conmutación es rápida y con pocas pérdidas, y tradicionalmente se ha utilizado en aplicaciones de baja y media potencia.
-    \item \acs{IGBT}. Combina el control por tensión del \acs{MOSFET} con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los $20 kHz$ y es el dispositivo más utilizado en los inversores de media y alta potencia.
+    \item \acs{IGBT}. Combina el control por tensión del \acs{MOSFET} con la capacidad del transistor bipolar para conducir corrientes elevadas. Conmuta en torno a los 20~kHz y es el dispositivo más utilizado en los inversores de media y alta potencia.
 \end{itemize}
 
 El último paso de esta evolución no ha sido un dispositivo nuevo, sino un material nuevo. Los rangos de potencia y frecuencia anteriores se encuentran en constante evolución gracias a los dispositivos basados en \acf{SiC} y \ac{GaN} \cite{Accionamientos_Electricos}, que conmutan más rápido, tienen menos pérdidas y soportan temperaturas más altas que los de silicio \cite{11648147}. De este modo, un \acs{MOSFET} de \ac{SiC} puede trabajar en las potencias que hasta ahora estaban reservadas al \ac{IGBT}.
 
 Este cambio llega, además, en un momento en el que al inversor se le exige cada vez más. En la red eléctrica, los inversores que conectan las fuentes renovables van sustituyendo a los generadores síncronos y empiezan a asumir sus funciones de soporte de tensión y frecuencia \cite{10457945}. En el vehículo eléctrico, la demanda de autonomías más largas y cargas más rápidas requiere convertidores más eficientes \cite{11648147}. Y en el control de motores en la industria se buscan equipos cada vez más compactos y fiables, lo que está llevando a sustituir los módulos del \ac{IGBT} por otros basados en \acs{MOSFET} de \ac{SiC} \cite{11269412}.
 
-\section{Tecnologías de Semiconductores}
+\section{Tecnologías de semiconductores}
 
-Según la teoría de las bandas de energía de los sólidos, los materiales pueden clasificarse en aislantes, semiconductores y conductores en función de la cantidad de energía que debe recibir un electrón para saltar el intervalo entre la banda de valencia y la de conducción, conocido como banda prohibida. En los aislantes, este intervalo es grande, mientras que en los semiconductores es relativamente estrecho. En conductores como el cobre, las bandas de conducción y de valencia se solapan. (Figura~\ref{fig: Distribucion de bandas de energia en los solidos.})
-
-Desde el punto de vista eléctrico, el parámetro que determina tal clasificación es la conductividad, que indica el grado o la facilidad con la que los materiales permiten el paso de un flujo de portadores bajo un campo eléctrico externo. La inversa de la conductividad es la resistividad, una propiedad intrínseca de los materiales e independiente de factores como su geometría externa.
-
-El verdadero interés de los semiconductores reside en que se puede modificar su resistividad de manera controlada entre márgenes muy amplios. Esta característica depende de la estructura y del enlace atómico. El germanio y el silicio son dos de los materiales semiconductores más importantes, los cuales poseen cuatro electrones de valencia en su última capa.
+Los materiales sólidos se clasifican en conductores, semiconductores y aislantes según la energía que necesita un electrón para pasar de la banda de valencia a la de conducción. El intervalo de energía que separa ambas bandas se conoce como banda prohibida. En los aislantes es ancho, en los semiconductores es relativamente estrecho y en los conductores, como el cobre, las dos bandas se solapan (figura~\ref{fig: Distribucion de bandas de energia en los solidos.}).
 
 \begin{figure}
     \centering
-    \includegraphics[width = 0.5  \textwidth]{Imagenes/Distribucion de bandas de energia en los solidos.png}
-    \caption{Distribución de bandas de energía en los sólidos. \cite{Tecnologia_Electronica}}
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Distribucion de bandas de energia en los solidos.png}
+    \caption{Distribución de bandas de energía en los sólidos \cite{Tecnologia_Electronica}}
     \label{fig: Distribucion de bandas de energia en los solidos.}
 \end{figure}
 
+Lo que hace útiles a los semiconductores es que su conductividad puede modificarse de forma controlada en un margen muy amplio. Una forma de hacerlo es añadir impurezas al material, lo que se conoce como dopado: según la impureza, el semiconductor queda con un exceso de electrones (tipo n) o de huecos (tipo p). La otra es aplicar un campo eléctrico, que es el mecanismo en el que se basa el \ac{MOSFET}. El silicio, con cuatro electrones de valencia, es el semiconductor más empleado en electrónica \cite{Tecnologia_Electronica}.
+
 \subsection{Transistor MOSFET}
 
-El \ac{MOSFET} pertenece a la familia de transistores de efecto de campo que completan el \acs{JFET} y el \acs{MESFET}. Otros términos con los que se conoce al \acs{MOSFET} son \acs{IGFET}, \acs{MISFET} o \acs{MOST}. La tecnología \acs{MOSFET} se divide en \acs{NMOS} y \acs{CMOS}, estando la tecnología \acs{PMOS} en desuso dada la escasa movilidad de los semiconductores tipo p. El transistor \ac{MOSFET} se basa en la conducción de portadores mayoritarios por un canal, controlada por un electrodo aislado llamado puerta. 
+El \ac{MOSFET} es un transistor de efecto de campo en el que la corriente circula por un canal entre dos terminales, la fuente y el drenador, y se controla con la tensión aplicada a un tercero, la puerta. La puerta está separada del semiconductor por una fina capa de óxido, de modo que en régimen estacionario apenas absorbe corriente. La conducción se debe a los portadores mayoritarios del canal, que en el \ac{MOSFET} de canal N son electrones; este es el más empleado, ya que los electrones tienen mayor movilidad que los huecos.
 
-Los parámetros importantes del \ac{MOSFET} son:
-\begin{itemize}
-    \item Longitud del canal (L)
-    \item Ancho del canal (Z)
-    \item Espesor de óxido (d)
-    \item Profundidad de la unión ($r_j$)
-    \item Dopaje del semiconductor (ND)
-\end{itemize}
-
-El electrodo puerta será una capacidad \acs{MOS} que se supondrá en el resto del apartado como ideal. La estructura del dispositivo se puede ver en la figura~\ref{fig: Esquema MOSFET}.
-
-\begin{figure}  
+\begin{figure}
     \centering
-    \includegraphics[width = 0.5  \textwidth]{Imagenes/MOSFET Canal N Esquema.png}
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/MOSFET Canal N Esquema.png}
     \caption{Esquema de un transistor \acs{MOSFET} de canal N \cite{Tecnologia_Electronica}}
     \label{fig: Esquema MOSFET}
 \end{figure}
 
-A continuación se analiza el comportamiento del \ac{MOSFET} en diferentes regiones de funcionamiento. La tensión de la fuente se toma como referencia, al drenador se le aplica una tensión positiva y la de la puerta se varía según convenga.
+La figura~\ref{fig: Esquema MOSFET} muestra su estructura. Sobre un sustrato de tipo p se forman dos regiones n$^+$ muy dopadas, la fuente y el drenador, y entre ellas, sobre el óxido, se sitúa la puerta. La corriente circula en paralelo a la superficie, por lo que se dice que es un \ac{MOSFET} lateral. Su comportamiento depende sobre todo de la longitud $L$ y la anchura $Z$ del canal, del espesor del óxido y del dopado del sustrato.
 
-\subsubsection{Región de corte}
-
-En esta región, la tensión de puerta es menor que la tensión umbral. No se crea canal, y la corriente que circula entre drenador y fuente, $I_D$, se puede estudiar como la de un transistor bipolar lateral (n+ - p - n+)
+Tomando la fuente como referencia y con el drenador a una tensión positiva, el funcionamiento del dispositivo depende de la tensión de puerta $V_G$ respecto a la tensión umbral $V_T$, que es la necesaria para formar el canal. Si $V_G$ es menor que $V_T$, no hay canal y el dispositivo está en corte. Entre drenador y fuente solo circula una pequeña corriente, que crece de forma exponencial con la tensión de puerta:
 
 \begin{equation}
     I_D = e ^ {\frac{q (V_G - V_T)}{K \cdot T}}
 \end{equation}
 
-donde $q$ es la carga del electrón, $K$ es la constante de Boltzmann, $T$ es la temperatura en grados Kelvin, $V_G$ la tensión de puerta y $V_T$ la tensión umbral. 
+donde $q$ es la carga del electrón, $K$ la constante de Boltzmann y $T$ la temperatura en kelvin.
 
-\subsubsection{Región lineal}
-
-Cuando la tensión de puerta es mayor al umbral, se crea un canal tipo n entre fuente y drenador. Por este canal puede ahora circular la corriente $I_D$ de mayoritarios (electrones). Mientras que la tensión en drenador, $V_D$, sea mucho menor que ($V_G - V_T$), o sea, la tensión en drenador tenga un valor pequeño, se cumplirá que:
+Cuando $V_G$ supera $V_T$, bajo la puerta se forma un canal de tipo n que une la fuente con el drenador. Mientras la tensión de drenador $V_D$ sea pequeña frente a $V_G - V_T$, el canal actúa como una resistencia controlada por la tensión de puerta, y la corriente crece de forma lineal con $V_D$. Es la región lineal:
 
 \begin{equation}
     I_D \approx \frac{Z}{L} \mu_n C_O (V_G - V_T) V_D
 \end{equation}
 
-Conforme aumenta $V_D$, el campo eléctrico se hace más fuerte cerca del drenador, y el estrechamiento del canal también es más intenso en esta zona. Llega un momento en el que el canal se estrangula ($V_D = V_{Dsat}$), y entonces se dice que el drenador se ha saturado. En esta situación $I_D$ alcanza un valor de saturación, $I_{DSS}$, prácticamente constante aunque se varíe $V_D$.
+donde $\mu_n$ es la movilidad de los electrones y $C_O$ la capacidad del óxido por unidad de superficie.
 
-\subsubsection{Región de saturación}
-
-Si, una vez estrangulado el canal, se sigue aumentando $V_D$, la corriente de drenador alcanzada con $V_D$ será:
+Al aumentar $V_D$, el canal se estrecha junto al drenador hasta que, cuando $V_D$ alcanza $V_G - V_T$, queda estrangulado. A partir de ese punto el dispositivo entra en la región de saturación: la corriente apenas varía con $V_D$ y queda fijada por la tensión de puerta:
 
 \begin{equation}
     I_{Dsat} = \frac{Z}{L} \mu_n C_O (V_G - V_T)^2 / 2
 \end{equation}
 
-que se mantendrá prácticamente constante, pese al aumento de $V_D$.
-
-La frecuencia de transición se define como aquella para la cual se cumple que $i_D (out) / i_G (in)$ es igual a uno en pequeña señal. Para valores de $v_D$ menores de $v_{Dsat}$ será:
-
-\begin{equation}
-    f_T = \frac{\mu_n V_D}{2 \pi L^2}
-\end{equation}
+En las curvas de salida, el paso de una región a otra forma un codo bien definido, que separa la zona en la que el \ac{MOSFET} conduce como una resistencia de aquella en la que limita la corriente \cite{Tecnologia_Electronica}.
 
 \section{El MOSFET de SiC}
 
@@ -111,16 +84,16 @@ El \ac{SiC} pertenece, junto con el \ac{GaN}, a los semiconductores de \ac{WBG}.
 
 \begin{table}
     \centering
-    \caption{Comparativa de materiales semiconductores para aplicaciones de potencia. \cite{15}}
+    \caption{Comparativa de materiales semiconductores para aplicaciones de potencia \cite{15}}
     \begin{tabular}{l c c c}
         \hline
         \textbf{Propiedad} & \textbf{Si} & \textbf{SiC} & \textbf{GaN} \\
         \hline
-        Banda prohibida ($eV$) & $1.12$ & $3.0$ & $3.4$ \\
-        Campo eléctrico de ruptura ($V/cm$) & $\approx 3 \cdot 10^5$ & $\approx 4 \cdot 10^6$ & $\approx 4 \cdot 10^6$ \\
-        Velocidad de saturación ($cm/s$) & $ 1 \cdot 10^7$ & $2 \cdot 10^7$ & $ 1.5 \cdot 10^7$ \\
-        Movilidad de electrones ($cm^2/Vs$) & $ 1350$ & $ 800$ & $ 1000$ \\
-        Conductividad térmica ($W /cm \cdot K$) & $ 1.5$ & $ 4.9$ & $ 1.3$ \\
+        Banda prohibida (eV) & 1,12 & 3,0 & 3,4 \\
+        Campo eléctrico de ruptura (V/cm) & $\approx 3 \cdot 10^5$ & $\approx 4 \cdot 10^6$ & $\approx 4 \cdot 10^6$ \\
+        Velocidad de saturación (cm/s) & $1 \cdot 10^7$ & $2 \cdot 10^7$ & $1{,}5 \cdot 10^7$ \\
+        Movilidad de electrones (cm$^2$/(V$\cdot$s)) & 1350 & 800 & 1000 \\
+        Conductividad térmica (W/(cm$\cdot$K)) & 1,5 & 4,9 & 1,3 \\
         \hline
     \end{tabular}
     \label{tab: propiedades SiC}
@@ -130,13 +103,13 @@ Respecto al silicio, en el \ac{SiC} destacan tres diferencias: un campo eléctri
 
 \subsection{Ventajas e inconvenientes}
 
-La primera ventaja es la reducción de las pérdidas de conducción. Al soportar campos eléctricos más intensos, el dispositivo puede bloquear la misma tensión con una capa de material más fina, lo que reduce su resistencia en conducción. La segunda es la velocidad de conmutación. Al ser un dispositivo unipolar, no presenta la corriente de cola que aparece en el apagado de los IGBT de silicio. Esto le permite conmutar a frecuencias mucho más altas, con lo que disminuye el tamaño de los componentes pasivos. La tercera es el comportamiento térmico, ya que el SiC conduce el calor mejor que el silicio, lo que facilita su evacuación y permite reducir el sistema de refrigeración \cite{11648147}.
+La primera ventaja es la reducción de las pérdidas de conducción. Al soportar campos eléctricos más intensos, el dispositivo puede bloquear la misma tensión con una capa de material más fina, lo que reduce su resistencia en conducción. La segunda es la velocidad de conmutación. Al ser un dispositivo unipolar, no presenta la corriente de cola que aparece en el apagado de los \acp{IGBT} de silicio. Esto le permite conmutar a frecuencias mucho más altas, con lo que disminuye el tamaño de los componentes pasivos. La tercera es el comportamiento térmico, ya que el \ac{SiC} conduce el calor mejor que el silicio, lo que facilita su evacuación y permite reducir el sistema de refrigeración \cite{11648147}.
 
-Por otro lado, el MOSFET de SiC no está exento de inconvenientes. El coste de los dispositivos es superior al de sus equivalentes de silicio, aunque puede compensarse a nivel de sistema con el ahorro en componentes pasivos y en refrigeración. Además, la misma rapidez de conmutación que constituye su principal ventaja genera interferencias electromagnéticas y sobretensiones, y exige un diseño más cuidadoso del circuito de disparo. Por último, su fiabilidad a largo plazo todavía es objeto de estudio \cite{11648147}. En la tabla~\ref{tab: ventajas y desventajas SiC} se resumen las ventajas y desventajas de esta tecnología.
+Por otro lado, el \ac{MOSFET} de \ac{SiC} no está exento de inconvenientes. El coste de los dispositivos es superior al de sus equivalentes de silicio, aunque puede compensarse a nivel de sistema con el ahorro en componentes pasivos y en refrigeración. Además, la misma rapidez de conmutación que constituye su principal ventaja genera interferencias electromagnéticas y sobretensiones, y exige un diseño más cuidadoso del circuito de disparo. Por último, su fiabilidad a largo plazo todavía es objeto de estudio \cite{11648147}. En la tabla~\ref{tab: ventajas y desventajas SiC} se resumen las ventajas y desventajas de esta tecnología.
 
 \begin{table}
     \centering
-    \caption{Ventajas y desventajas del MOSFET de SiC frente a los dispositivos de silicio.}
+    \caption{Ventajas y desventajas del \acs{MOSFET} de \acs{SiC} frente a los dispositivos de silicio}
     \begin{tabular}{p{0.45\textwidth}p{0.45\textwidth}}
         \hline
         \textbf{Ventajas} & \textbf{Desventajas} \\
@@ -152,39 +125,39 @@ Por otro lado, el MOSFET de SiC no está exento de inconvenientes. El coste de l
 
 \subsection{Estructura del dispositivo}
 
-Para aprovechar estas propiedades, los MOSFET de potencia no se construyen como el MOSFET lateral descrito en el apartado anterior. En general emplean óxidos más gruesos, uniones más profundas y canales más largos, y suelen tener una estructura vertical en la que el drenador se sitúa en el sustrato. A continuación del canal se encuentra una región de deriva poco dopada, que es la que permite soportar tensiones elevadas \cite{Sze_Physics}. Esta región es precisamente la capa que se puede hacer más fina al utilizar SiC \cite{11648147}.
+Para aprovechar estas propiedades, los \acp{MOSFET} de potencia no se construyen como el \ac{MOSFET} lateral descrito en el apartado anterior. En general emplean óxidos más gruesos, uniones más profundas y canales más largos, y suelen tener una estructura vertical en la que el drenador se sitúa en el sustrato. A continuación del canal se encuentra una región de deriva poco dopada, que es la que permite soportar tensiones elevadas \cite{Sze_Physics}. Esta región es precisamente la capa que se puede hacer más fina al utilizar \ac{SiC} \cite{11648147}.
 
 \begin{figure}
     \centering
     \begin{subfigure}[c]{0.45\textwidth}
         \centering
         \includegraphics[width = \textwidth]{Imagenes/MOSFET SiC planar.png}
-        \caption{MOSFET planar.}
+        \caption{\acs{MOSFET} planar.}
     \end{subfigure}
     \hfill
     \begin{subfigure}[c]{0.45\textwidth}
         \centering
         \includegraphics[width = \textwidth]{Imagenes/MOSFET SiC trinchera.png}
-        \caption{MOSFET de trinchera.}
+        \caption{\acs{MOSFET} de trinchera.}
     \end{subfigure}
-    \caption{Estructuras del MOSFET de SiC vertical}
+    \caption{Estructuras del \acs{MOSFET} de \acs{SiC} vertical}
     \label{fig: Estructura MOSFET SiC}
 \end{figure}
 
-Dentro de esta estructura vertical, en el mercado encontramos MOSFET de SiC planares y de trinchera (\textit{trench}), cuyas celdas se comparan en la figura~\ref{fig: Estructuras MOSFET}. En los planares, la puerta se sitúa sobre la superficie del semiconductor y el canal se forma en horizontal, en la parte superior de la región p, antes de que la corriente descienda hacia el drenador. En estos últimos el canal también se forma en vertical, lo que aumenta la densidad de corriente y reduce la resistencia en conducción por unidad de área \cite{11269412}. Concretamente, el dispositivo estudiado es un MOSFET de SiC de 1200 V con estructura de trinchera \cite{infineonAN2017-46}, que se describe con más detalle en el Capítulo 3.
+Dentro de esta estructura vertical, en el mercado encontramos \acp{MOSFET} de \ac{SiC} planares y de trinchera (\textit{trench}), cuyas celdas se comparan en la figura~\ref{fig: Estructura MOSFET SiC}. En los planares, la puerta se sitúa sobre la superficie del semiconductor y el canal se forma en horizontal, en la parte superior de la región p, antes de que la corriente descienda hacia el drenador. En estos últimos el canal también se forma en vertical, lo que aumenta la densidad de corriente y reduce la resistencia en conducción por unidad de área \cite{11269412}. Concretamente, el dispositivo estudiado es un \acs{MOSFET} de \acs{SiC} de 1200~V con estructura de trinchera \cite{infineonAN2017-46}, que se describe con más detalle en el capítulo 3.
 
 \subsection{Aplicaciones}
 
-Las ventajas e inconvenientes anteriores determinan dónde se utiliza cada tecnología. La figura~\ref{fig: Aplicaciones WBG} muestra su ámbito de aplicación en función de la potencia y la frecuencia. El silicio sigue siendo la opción más económica en alta potencia y baja frecuencia, mientras que el GaN domina en frecuencias muy altas y potencias bajas. El SiC ocupa la zona de alta potencia que exige más eficiencia y velocidad de conmutación de las que ofrece el silicio. Aquí encontramos los inversores fotovoltaicos, los cargadores de vehículos eléctricos, los convertidores \ac{CC}-\ac{CC} de alta potencia y, gracias a sus tensiones nominales de 1200 V o superiores, los inversores de tracción y las fuentes de alimentación industriales \cite{11648147}.
+Las ventajas e inconvenientes anteriores determinan dónde se utiliza cada tecnología. La figura~\ref{fig: Aplicaciones WBG} muestra su ámbito de aplicación en función de la potencia y la frecuencia. El silicio sigue siendo la opción más económica en alta potencia y baja frecuencia, mientras que el \ac{GaN} domina en frecuencias muy altas y potencias bajas. El \acs{SiC} ocupa la zona de alta potencia que exige más eficiencia y velocidad de conmutación de las que ofrece el silicio. Aquí encontramos los inversores fotovoltaicos, los cargadores de vehículos eléctricos, los convertidores \ac{CC}-\ac{CC} de alta potencia y, gracias a sus tensiones nominales de 1200~V o superiores, los inversores de tracción y las fuentes de alimentación industriales \cite{11648147}.
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.6 \textwidth]{Imagenes/WBG semiconductor applications.jpg}
-    \caption{Ámbitos de aplicación del Si, el SiC y el GaN según la potencia y la frecuencia de conmutación. \cite{11648147}}
+    \caption{Ámbitos de aplicación del \acs{Si}, el \acs{SiC} y el \acs{GaN} según la potencia y la frecuencia de conmutación \cite{11648147}}
     \label{fig: Aplicaciones WBG}
 \end{figure}
 
-\section{Módulos Inteligentes de Potencia (IPM)}
+\section{Módulos inteligentes de potencia (IPM)}
 
 Los módulos de potencia agrupan varios dispositivos semiconductores en un único encapsulado, ya conectados según las topologías más habituales, lo que simplifica el diseño de convertidores de alta potencia. El encapsulado, sin embargo, también influye en el comportamiento del dispositivo. Al pasar del \ac{IGBT} al \ac{MOSFET} de \ac{SiC}, muchos fabricantes han mantenido las mismas técnicas de encapsulado, cuya inductancia parásita resulta relativamente elevada. Esta inductancia entra en conflicto con la rapidez de conmutación del \ac{SiC}, ya que provoca sobretensiones y obliga a conmutar más despacio de lo que el dispositivo permitiría. Por ello, el empaquetado ha evolucionado en dos direcciones: reducir la inductancia de los lazos de corriente y aumentar el nivel de integración del módulo \cite{10089509}.
 
@@ -194,6 +167,6 @@ Esta integración aporta ventajas tanto para el usuario como para el propio func
 
 Aunque los \acp{IPM} se desarrollaron inicialmente con \ac{IGBT} de silicio, hoy existen versiones basadas en \ac{MOSFET} de \ac{SiC} que permiten trabajar a frecuencias y temperaturas más altas con menores pérdidas \cite{11269412}. La investigación actual va un paso más allá y se orienta a aumentar aún más el grado de integración y a extender el concepto a tensiones más elevadas, por ejemplo mediante la conexión en serie de varios dispositivos \cite{11630585, 10567643}.
 
-El módulo utilizado en este trabajo, el IM828-XCC de Infineon, es un ejemplo de esta evolución. Emplea el mismo encapsulado que un \ac{IPM} diseñado para \ac{IGBT} \cite{8507961}, pero con \ac{MOSFET} de \ac{SiC} de 1200 V y un circuito de disparo optimizado para reducir las oscilaciones en la conmutación \cite{8767596}.
+El módulo utilizado en este trabajo, el IM828-XCC de Infineon, es un ejemplo de esta evolución. Emplea el mismo encapsulado que un \ac{IPM} diseñado para \ac{IGBT} \cite{8507961}, pero con \ac{MOSFET} de \ac{SiC} de 1200~V y un circuito de disparo optimizado para reducir las oscilaciones en la conmutación \cite{8767596}.
 
 

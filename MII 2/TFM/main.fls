@@ -224,16 +224,28 @@ INPUT ./main.bbl
 INPUT ./main.bbl
 INPUT ./main.bbl
 INPUT main.bbl
-INPUT ./Documentos/DeclaracionOriginalidad.tex
-INPUT ./Documentos/DeclaracionOriginalidad.tex
-INPUT Documentos/DeclaracionOriginalidad.tex
-INPUT ./Documentos/Resumen.tex
-INPUT ./Documentos/Resumen.tex
-INPUT Documentos/Resumen.tex
-INPUT ./Documentos/Agradecimientos.tex
-INPUT ./Documentos/Agradecimientos.tex
-INPUT Documentos/Agradecimientos.tex
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+OUTPUT main.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Portada.pdf
+INPUT ./Documentos/Terminos.tex
+INPUT ./Documentos/Terminos.tex
+INPUT Documentos/Terminos.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbxti10.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti12.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmcsc10.tfm
+INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr6.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm
@@ -245,16 +257,6 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy6.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmex10.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm
-OUTPUT main.pdf
-INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr17.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
-INPUT ./Documentos/Terminos.tex
-INPUT ./Documentos/Terminos.tex
-INPUT Documentos/Terminos.tex
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbxti10.tfm
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmcsc10.tfm
 INPUT ./Documentos/Acronimos.tex
 INPUT ./Documentos/Acronimos.tex
 INPUT Documentos/Acronimos.tex
@@ -277,7 +279,9 @@ OUTPUT main.lof
 INPUT ./main.lot
 INPUT ./main.lot
 INPUT main.lot
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm
 OUTPUT main.lot
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT ./Documentos/Cuerpo.tex
 INPUT ./Documentos/Cuerpo.tex
 INPUT Documentos/Cuerpo.tex
@@ -384,11 +388,9 @@ INPUT ./Imagenes/IM828-XCC Internal Electrical Schematic.png
 INPUT ./Imagenes/IM828-XCC Internal Electrical Schematic.png
 INPUT ./Imagenes/IM828-XCC Internal Electrical Schematic.png
 INPUT ./Imagenes/IM828-XCC Internal Electrical Schematic.png
-INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT ./Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex
 INPUT ./Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex
 INPUT Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png

@@ -773,7 +773,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/help/simscape/ref/graphdataextractor.html}}
-      \field{note}{Accedido: 12 de octubre de 2026}
       \field{title}{{Graph Data Extractor}: Simscape Documentation}
     \endentry
     \entry{MathWorks_SimscapeHowItWorks}{misc}{}{}
@@ -796,7 +795,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/help/simscape/ug/how-simscape-simulation-works.html}}
-      \field{note}{Accedido: 22 de noviembre de 2026}
       \field{title}{How {Simscape} Simulation Works: Simscape Documentation}
     \endentry
     \entry{MathWorks_R2026a}{misc}{}{}
@@ -819,7 +817,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.businesswire.com/news/home/20260427271191/en/}}
-      \field{note}{Nota de prensa, 27 de abril de 2026. Accedido: 22 de noviembre de 2026}
       \field{title}{{MathWorks} Brings Trusted {AI} to Embedded Systems Development in {MATLAB} and {Simulink} Release 2026a}
       \field{year}{2026}
     \endentry
@@ -843,7 +840,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/help/sps/ref/nchannelmosfet.html}}
-      \field{note}{Accedido: 12 de octubre de 2026}
       \field{title}{{N-Channel MOSFET}: Simscape Electrical Documentation}
     \endentry
     \entry{MathWorks_PowerElectronics}{misc}{}{}
@@ -866,7 +862,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/solutions/power-electronics/circuit-design.html}}
-      \field{note}{Accedido: 22 de noviembre de 2026}
       \field{title}{Power Electronics Circuit Design with {MATLAB} and {Simscape Electrical}}
     \endentry
     \entry{MathWorks_SimscapeElectrical}{misc}{}{}
@@ -889,7 +884,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/help/sps/ug/product-description.html}}
-      \field{note}{Accedido: 22 de noviembre de 2026}
       \field{title}{{Simscape Electrical} Product Description}
     \endentry
     \entry{MathWorks_Simulink}{misc}{}{}
@@ -912,7 +906,6 @@
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{howpublished}{\url{https://www.mathworks.com/products/simulink.html}}
-      \field{note}{Accedido: 22 de noviembre de 2026}
       \field{title}{{Simulink}: Simulation and Model-Based Design}
     \endentry
     \entry{11648147}{article}{}{}

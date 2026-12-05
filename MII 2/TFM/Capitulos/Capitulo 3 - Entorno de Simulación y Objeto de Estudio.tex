@@ -1,26 +1,26 @@
-\chapter{Entorno de Simulación y Objeto de Estudio}
+\chapter{Entorno de simulación y objeto de estudio}
 
-\section{1200 V CoolSiC MOSFET}
+\section{MOSFET CoolSiC de 1200~V}
 
-CoolSiC es el nombre comercial con el que Infineon agrupa sus dispositivos de \acl{SiC}, que se venden en varios formatos, desde el chip sin encapsular hasta componentes discretos y módulos de potencia (Figura \ref{fig: Soluciones CoolSiC MOSFET}). Dentro de esta familia, los \acp{MOSFET} de 1200 V emplean una estructura de trinchera, cuya celda se muestra en la figura \ref{fig: Estructura CoolSiC MOSFET} \cite{infineonAN2017-46}.
+CoolSiC es el nombre comercial con el que Infineon agrupa sus dispositivos de \acl{SiC}, que se venden en varios formatos, desde el chip sin encapsular hasta componentes discretos y módulos de potencia (figura~\ref{fig: Soluciones CoolSiC MOSFET}). Dentro de esta familia, los \acp{MOSFET} de 1200~V emplean una estructura de trinchera, cuya celda se muestra en la figura~\ref{fig: Estructura CoolSiC MOSFET} \cite{infineonAN2017-46}.
 
 \begin{figure}  
     \centering
     \includegraphics[width = 0.75  \textwidth]{Imagenes/Solutions using 1200 V CoolSiC MOSFET.png}
-    \caption{Soluciones con MOSFET CoolSiC de 1200 V \cite{infineonAN2017-46}}
+    \caption{Soluciones con \acs{MOSFET} CoolSiC de 1200~V \cite{infineonAN2017-46}}
     \label{fig: Soluciones CoolSiC MOSFET}
 \end{figure}
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.3 \textwidth]{Imagenes/Infineon SiC MOSFET cell.png}
-    \caption{Celda del MOSFET CoolSiC de trinchera \cite{11269412}}
+    \caption{Celda del \acs{MOSFET} CoolSiC de trinchera \cite{11269412}}
     \label{fig: Estructura CoolSiC MOSFET}
 \end{figure}
 
 Esta celda presenta dos particularidades. La primera es que el canal se forma en una sola de las paredes de la trinchera, orientada según un plano de cristal en el que la unión con el óxido presenta pocos defectos, lo que facilita la conducción por el canal y permite emplear un óxido de puerta más grueso y, por tanto, más robusto. La segunda son las regiones p+ profundas conectadas a la fuente, que protegen el óxido de la trinchera cuando el dispositivo está en bloqueo. Entre ellas queda un estrecho paso de la región que deriva por el que debe circular la corriente, que se comporta como un \acs{JFET} integrado en la propia celda: cuando mayor es la tensión drenador-fuente, más se estrecha este paso y más se limita la corriente. Estas mismas regiones forman, además, el diodo de cuerpo del dispositivo \cite{infineonAN2017-46}. 
 
-Esta estructura se refleja directamente en las curvas características que publica el fabricante. La figura \ref{fig: Caracteristicas de Salida CoolSiC} recoge las características de salida para varias tensiones de puerta a $25$ y $175 ^\circ C$. Con tensiones drenador-fuente bajar, el dispositivo se comporta como una resistencia cuyo valor fija la tensión de puerta. Al aumentar la corriente, la pendiente de las curvas disminuye de forma progresiva, sin el codo marcado que separa la región lineal de la de saturación en el \ac{MOSFET} ideal descrito anteriormente. Este comportamiento se debe al \acs{JFET} integrado, que va estrangulando el paso de corriente conforme crece la tensión drenador-fuente, y tiene la ventaja de limitar la corriente en caso de cortocircuito \cite{infineonAN2017-46}. 
+Esta estructura se refleja directamente en las curvas características que publica el fabricante. La figura~\ref{fig: Caracteristicas de Salida CoolSiC} recoge las características de salida para varias tensiones de puerta a 25 y 175~\textdegree C. Con tensiones drenador-fuente bajar, el dispositivo se comporta como una resistencia cuyo valor fija la tensión de puerta. Al aumentar la corriente, la pendiente de las curvas disminuye de forma progresiva, sin el codo marcado que separa la región lineal de la de saturación en el \ac{MOSFET} ideal descrito anteriormente. Este comportamiento se debe al \acs{JFET} integrado, que va estrangulando el paso de corriente conforme crece la tensión drenador-fuente, y tiene la ventaja de limitar la corriente en caso de cortocircuito \cite{infineonAN2017-46}. 
 
 \begin{figure}
     \centering
@@ -30,9 +30,9 @@ Esta estructura se refleja directamente en las curvas características que publi
 \end{figure}
 
 
-La misma figura muestra que el efecto de la temperatura depende de la tensión de puerta. Con tensiones de puerta altas, la corriente disminuye al calentarse el dispositivo, mientras que con tensiones bajas ocurre lo contrario, por lo que no conviene mantenerlo encendido con una tensión de puerta reducida. En el punto de trabajo recomendado domina el primer efecto, y la resistencia en conducción $R_{DS} (on)$ aumenta con la temperatura en todo el rango de funcionamiento. Esto se debe a que $R_{DS} (on)$ es la suma de las resistencias del canal, del \acs{JFET} y de la región de deriva: la del canal disminuye con la temperatura, pero las otras dos aumentan y son las que pesan más. Gracias a ello, si varios dispositivos se conectan en paralelo, el que más se calienta conduce menos corriente y el reparto se equilibra por sí solo \cite{infineonAN2017-46}.
+La misma figura muestra que el efecto de la temperatura depende de la tensión de puerta. Con tensiones de puerta altas, la corriente disminuye al calentarse el dispositivo, mientras que con tensiones bajas ocurre lo contrario, por lo que no conviene mantenerlo encendido con una tensión de puerta reducida. En el punto de trabajo recomendado domina el primer efecto, y la resistencia en conducción $R_{DS(on)}$ aumenta con la temperatura en todo el rango de funcionamiento. Esto se debe a que $R_{DS(on)}$ es la suma de las resistencias del canal, del \acs{JFET} y de la región de deriva: la del canal disminuye con la temperatura, pero las otras dos aumentan y son las que pesan más. Gracias a ello, si varios dispositivos se conectan en paralelo, el que más se calienta conduce menos corriente y el reparto se equilibra por sí solo \cite{infineonAN2017-46}.
 
-En esta tecnología, la tensión umbral típica supera los 4 V \cite{11269412}. Este valor da un buen margen frente al ruido y permite apagar el dispositivo con 0 V en muchas aplicaciones, aunque en las conmutaciones más rápidas se recomienda una tensión de apagado negativa. La tensión umbral disminuye al aumentar la temperatura  también al aumentar la tensión drenador-fuente, un efecto propio de los canales cortos. Por su parte, la característica de transferencia de la figura \ref{fig: Caracteristicas de Transferencia CoolSiC} se mide con una tensión drenador-fuente fija de 20 V y presenta un punto de cruce en torno a $V_{GS} = 15 V$: por encima de esa tensión de puerta, la corriente disminuye con la temperatura \cite{infineonAN2017-46}.
+En esta tecnología, la tensión umbral típica supera los 4~V \cite{11269412}. Este valor da un buen margen frente al ruido y permite apagar el dispositivo con 0~V en muchas aplicaciones, aunque en las conmutaciones más rápidas se recomienda una tensión de apagado negativa. La tensión umbral disminuye al aumentar la temperatura  también al aumentar la tensión drenador-fuente, un efecto propio de los canales cortos. Por su parte, la característica de transferencia de la figura~\ref{fig: Caracteristicas de Transferencia CoolSiC} se mide con una tensión drenador-fuente fija de 20~V y presenta un punto de cruce en torno a $V_{GS} = 15$~V: por encima de esa tensión de puerta, la corriente disminuye con la temperatura \cite{infineonAN2017-46}.
 
 \begin{figure}
     \centering
@@ -41,7 +41,7 @@ En esta tecnología, la tensión umbral típica supera los 4 V \cite{11269412}. 
     \label{fig: Caracteristicas de Transferencia CoolSiC}
 \end{figure}
 
-El comportamiento en conmutación depende de las capacidades parásitas entre los tres terminales del dispositivo. Las hojas de datos no dan estas capacidades por separado, sino combinadas en tres valores medibles desde los terminales: la capacidad de entrada $Ciss = C_{GS} + C_{GD}$, la de salida $Coss = C_{GD} + C_{DS}$ y la capacidad inversa o de Miller $Crss = C_{GD}$. Como se observa en la figura \ref{fig: Capacidades CoolSiC}, la capacidad de entrada se mantiene casi constante, mientras que $Coss$ y $Ciss$ caen más de un orden de magnitud al aumentar la tensión drenador-fuente. El diseño de la celda busca que $Crss$ sea pequeña frente a $Ciss$. Así, durante una conmutación rápida de la rama, la corriente que se acopla a la puerta a través de $C_{GD}$ difícilmente basta para encender un dispositivo que debería estar apagado \cite{infineonAN2017-46}.
+El comportamiento en conmutación depende de las capacidades parásitas entre los tres terminales del dispositivo. Las hojas de datos no dan estas capacidades por separado, sino combinadas en tres valores medibles desde los terminales: la capacidad de entrada $C_{iss} = C_{GS} + C_{GD}$, la de salida $C_{oss} = C_{GD} + C_{DS}$ y la capacidad inversa o de Miller $C_{rss} = C_{GD}$. Como se observa en la figura~\ref{fig: Capacidades CoolSiC}, la capacidad de entrada se mantiene casi constante, mientras que $C_{oss}$ y $C_{rss}$ caen más de un orden de magnitud al aumentar la tensión drenador-fuente. El diseño de la celda busca que $C_{rss}$ sea pequeña frente a $C_{iss}$. Así, durante una conmutación rápida de la rama, la corriente que se acopla a la puerta a través de $C_{GD}$ difícilmente basta para encender un dispositivo que debería estar apagado \cite{infineonAN2017-46}.
 
 \begin{figure}
     \centering
@@ -50,7 +50,7 @@ El comportamiento en conmutación depende de las capacidades parásitas entre lo
     \label{fig: Capacidades CoolSiC}
 \end{figure}
 
-Como cualquier \ac{MOSFET}, el CoolSiC incluye un diodo de cuerpo formado por la unión entre las regiones p y la región de deriva n. Por la anchura de la banda prohibida del \ac{SiC}, su tensión directa es alta, del orden de 3 a 4 V, muy superior a la de un diodo de silicio. SIn embargo, a diferencia del \ac{IGBT}, el \ac{MOSFET} puede conducir corriente en sentido inverso, de fuente a drenador, a través del propio canal si se mantiene la puerta encendida. Este modo de funcionamiento se conoce como rectificación síncrona y reduce mucho la caída de tensión, como se aprecia en la figura \ref{fig: Corriente Inversa CoolSiC} al comparar la curva con $V_{GS}\ =\ 15\ V$ con las obtenidas con la puerta apagada. En un inversor, por tanto, el diodo de cuerpo solo conduce durante el tiempo muerto, mientras los dos \acp{MOSFET} de la rama están apagados, por lo que conviene que este intervalo sea lo más corto posible \cite{infineonAN2017-46}.
+Como cualquier \ac{MOSFET}, el CoolSiC incluye un diodo de cuerpo formado por la unión entre las regiones p y la región de deriva n. Por la anchura de la banda prohibida del \ac{SiC}, su tensión directa es alta, del orden de 3 a 4~V, muy superior a la de un diodo de silicio. SIn embargo, a diferencia del \ac{IGBT}, el \ac{MOSFET} puede conducir corriente en sentido inverso, de fuente a drenador, a través del propio canal si se mantiene la puerta encendida. Este modo de funcionamiento se conoce como rectificación síncrona y reduce mucho la caída de tensión, como se aprecia en la figura~\ref{fig: Corriente Inversa CoolSiC} al comparar la curva con $V_{GS} = 15$~V con las obtenidas con la puerta apagada. En un inversor, por tanto, el diodo de cuerpo solo conduce durante el tiempo muerto, mientras los dos \acp{MOSFET} de la rama están apagados, por lo que conviene que este intervalo sea lo más corto posible \cite{infineonAN2017-46}.
 
 \begin{figure}
     \centering
@@ -69,11 +69,11 @@ Como cualquier \ac{MOSFET}, el CoolSiC incluye un diodo de cuerpo formado por la
     \label{fig: Corriente Inversa CoolSiC}
 \end{figure}
 
-Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de recuperación inversa debida a los portadores minoritarios acumulados, que crece con la temperatura. Aun así, su valor es bajo y las pérdidas asociadas son casi despreciables. Lo mismo ocurre con el \ac{MOSFET} en su conjunto: al ser un dispositivo unipolar, el apagado no presenta corriente de cola, y sus pérdidas de apagado son unas cinco veces menores que las de un \acs{IGBT} de silicio de 1200 V a $25^\circ C$ y unas diez veces menor a $175^\circ C$. La velocidad de conmutación puede ajustarse con la resistencia de puerta externa. Una resistencia mayor reduce la pendiente de la tensión, las oscilaciones y las interferencias, a costa de aumentar las pérdidas de conmutación, y una resistencia menor hace lo contrario \cite{infineonAN2017-46}.
+Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de recuperación inversa debida a los portadores minoritarios acumulados, que crece con la temperatura. Aun así, su valor es bajo y las pérdidas asociadas son casi despreciables. Lo mismo ocurre con el \ac{MOSFET} en su conjunto: al ser un dispositivo unipolar, el apagado no presenta corriente de cola, y sus pérdidas de apagado son unas cinco veces menores que las de un \acs{IGBT} de silicio de 1200~V a 25~\textdegree C y unas diez veces menor a 175~\textdegree C. La velocidad de conmutación puede ajustarse con la resistencia de puerta externa. Una resistencia mayor reduce la pendiente de la tensión, las oscilaciones y las interferencias, a costa de aumentar las pérdidas de conmutación, y una resistencia menor hace lo contrario \cite{infineonAN2017-46}.
 
-\section{Especificaciones y parámetros del Módulo IM828-XCC}
+\section{Especificaciones y parámetros del módulo IM828-XCC}
 
-El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \acs{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores. En el caso de los accionamientos, el fabricante indica que el módulo puede alimentar motores de hasta $4.8\ kW$ con una frecuencia de conmutación de $10\ kHz$ \cite{infineonIM828-XCC}.
+El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \acs{IPM} trifásico de 1200~V y 20~A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores. En el caso de los accionamientos, el fabricante indica que el módulo puede alimentar motores de hasta 4,8~kW con una frecuencia de conmutación de 10~kHz \cite{infineonIM828-XCC}.
 
 \begin{figure}
     \centering
@@ -82,28 +82,28 @@ El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon.
     \label{fig: Modulo IM828-XCC}
 \end{figure}
 
-El encapsulado, que se muestra en la figura~\ref{fig: Modulo IM828-XCC}, se denomina DIP 36x23D. Es un módulo moldeado de doble hilera de terminales y completamente aislado: en un lado se sitúan los terminales de control y en el opuesto los de potencia. Se fija al disipador con tornillos M3 y su aislamiento soporta una tensión de $2500\ V$ eficaces durante un minuto \cite{infineonIM828-XCC}.
+El encapsulado, que se muestra en la figura~\ref{fig: Modulo IM828-XCC}, se denomina DIP 36x23D. Es un módulo moldeado de doble hilera de terminales y completamente aislado: en un lado se sitúan los terminales de control y en el opuesto los de potencia. Se fija al disipador con tornillos M3 y su aislamiento soporta una tensión de 2500~V eficaces durante un minuto \cite{infineonIM828-XCC}.
 
 \begin{figure}
     \centering
     \includegraphics[width = 0.5  \textwidth]{Imagenes/IM828-XCC Internal Electrical Schematic.png}
     \caption{Esquema eléctrico del módulo IM828-XCC}
-    \label{fig: Esquema Electrico del Módulo IM828-XCC}
+    \label{fig: Esquema Electrico del módulo IM828-XCC}
 \end{figure}
 
-Como muestra el esquema eléctrico de la figura~\ref{fig: Esquema Electrico del Módulo IM828-XCC}, el módulo contiene un inversor trifásico de dos niveles completo. Los seis \acp{MOSFET} CoolSiC forman tres ramas, cuyos puntos medios son las salidas $U$, $V$ y $W$ hacia el motor, y los drenadores de los tres interruptores superiores se unen en el terminal $P$, que corresponde al positivo del bus de continua. Las fuentes de los interruptores inferiores, sin embargo, no se unen dentro del módulo, sino que salen por separado ($NU$, $NV$ y $NW$), de modo que puede colocarse una resistencia de medida en cada rama para conocer la corriente de cada fase.
+Como muestra el esquema eléctrico de la figura~\ref{fig: Esquema Electrico del módulo IM828-XCC}, el módulo contiene un inversor trifásico de dos niveles completo. Los seis \acp{MOSFET} CoolSiC forman tres ramas, cuyos puntos medios son las salidas $U$, $V$ y $W$ hacia el motor, y los drenadores de los tres interruptores superiores se unen en el terminal $P$, que corresponde al positivo del bus de continua. Las fuentes de los interruptores inferiores, sin embargo, no se unen dentro del módulo, sino que salen por separado ($NU$, $NV$ y $NW$), de modo que puede colocarse una resistencia de medida en cada rama para conocer la corriente de cada fase.
 
 El módulo no incorpora diodos de libre circulación independientes. Esta función la cumple el diodo de cuerpo de cada \ac{MOSFET}, y las pérdidas pueden reducirse aún más encendiendo el \ac{MOSFET} mientras conduce el diodo, es decir, mediante la rectificación síncrona \cite{infineonIM828-XCC}.
 
-Los seis \acp{MOSFET} se gobiernan con un único circuito integrado de disparo de seis canales y 1200 V, fabricado en tecnología de \ac{SOI}, que lo hace robusto frente a tensiones transitorias y negativas. Las entradas de control (HIN para los interruptores superiores y LIN para los inferiores) admiten directamente las salidas de un microcontrolador de $3.3\ V$ o $5\ V$ \cite{infineonIM828-XCC}.
+Los seis \acp{MOSFET} se gobiernan con un único circuito integrado de disparo de seis canales y 1200~V, fabricado en tecnología de \ac{SOI}, que lo hace robusto frente a tensiones transitorias y negativas. Las entradas de control (HIN para los interruptores superiores y LIN para los inferiores) admiten directamente las salidas de un microcontrolador de 3,3~V o 5~V \cite{infineonIM828-XCC}.
 
-Todo el circuito de disparo se alimenta con una única tensión, $V_{DD}$, de $15\ V$ típicos. Esta tensión alimenta tanto la lógica de entrada como la etapa de salida que actúa sobre las puertas, por lo que es la que fija la tensión de encendido de los \acp{MOSFET}. Los interruptores superiores, cuya fuente sigue la tensión de la salida, se alimentan mediante el circuito de \textit{bootstrap}, cuyos diodos y resistencias ($R_{BS}$ en la figura~\ref{fig: Esquema Electrico del Módulo IM828-XCC}) están integrados en el módulo, de modo que basta con añadir un condensador externo por fase.
+Todo el circuito de disparo se alimenta con una única tensión, $V_{DD}$, de 15~V típicos. Esta tensión alimenta tanto la lógica de entrada como la etapa de salida que actúa sobre las puertas, por lo que es la que fija la tensión de encendido de los \acp{MOSFET}. Los interruptores superiores, cuya fuente sigue la tensión de la salida, se alimentan mediante el circuito de \textit{bootstrap}, cuyos diodos y resistencias ($R_{BS}$ en la figura~\ref{fig: Esquema Electrico del módulo IM828-XCC}) están integrados en el módulo, de modo que basta con añadir un condensador externo por fase.
 
-El propio circuito de disparo incorpora las protecciones del módulo. Inserta un tiempo muerto mínimo de unos $300\ ns$ entre los dos interruptores de una rama y, si ambas entradas se activan a la vez, mantiene encendido solo el que se activó primero, aunque el fabricante recomienda aplicar desde el control un tiempo muerto de al menos $0.5\ \mu s$. Además, un filtro elimina los pulsos de entrada de menos de unos $350\ ns$, por lo que no se aconsejan pulsos inferiores a $1\ \mu s$.
+El propio circuito de disparo incorpora las protecciones del módulo. Inserta un tiempo muerto mínimo de unos 300~ns entre los dos interruptores de una rama y, si ambas entradas se activan a la vez, mantiene encendido solo el que se activó primero, aunque el fabricante recomienda aplicar desde el control un tiempo muerto de al menos 0,5~\textmu s. Además, un filtro elimina los pulsos de entrada de menos de unos 350~ns, por lo que no se aconsejan pulsos inferiores a 1~\textmu s.
 
-Si la tensión $V_{DD}$ baja de $11.2\ V$, el circuito apaga todas las salidas y no vuelve a habilitarlas hasta que supera los $12.2\ V$; los interruptores superiores tienen una protección equivalente para su alimentación de \textit{bootstrap}. La protección frente a sobrecorriente compara con un umbral de $0.5\ V$ la tensión de la entrada ITRIP, que se conecta a las resistencias de medida, y si lo supera durante más de unos $500\ ns$ apaga los seis \acp{MOSFET} en torno a $1\ \mu s$. El fallo se indica a través del terminal RFE, que reúne tres funciones: señala el fallo al control, permite al microcontrolador deshabilitar el módulo y fija, mediante una red RC externa, el tiempo que el módulo permanece bloqueado tras el fallo, de unos $1.1\ ms$ con $1\ M\Omega$ y $2\ nF$. Por último, el termistor \acs{NTC}, de $85\ k\Omega$ a $25^\circ C$, se conecta entre los terminales VTH y VSS para vigilar la temperatura del módulo \cite{infineonIM828-XCC}.
+Si la tensión $V_{DD}$ baja de 11,2~V, el circuito apaga todas las salidas y no vuelve a habilitarlas hasta que supera los 12,2~V; los interruptores superiores tienen una protección equivalente para su alimentación de \textit{bootstrap}. La protección frente a sobrecorriente compara con un umbral de 0,5~V la tensión de la entrada ITRIP, que se conecta a las resistencias de medida, y si lo supera durante más de unos 500~ns apaga los seis \acp{MOSFET} en torno a 1~\textmu s. El fallo se indica a través del terminal RFE, que reúne tres funciones: señala el fallo al control, permite al microcontrolador deshabilitar el módulo y fija, mediante una red RC externa, el tiempo que el módulo permanece bloqueado tras el fallo, de unos 1,1~ms con 1~M$\Omega$ y 2~nF. Por último, el termistor \acs{NTC}, de 85~k$\Omega$ a 25~\textdegree C, se conecta entre los terminales VTH y VSS para vigilar la temperatura del módulo \cite{infineonIM828-XCC}.
 
-La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las condiciones de funcionamiento recomendadas. Aunque los \acp{MOSFET} bloquean $1200\ V$, la tensión del bus no debe superar los $900\ V$, y el fabricante recomienda trabajar entre $350$ y $800\ V$, con $600\ V$ como valor típico. La temperatura de unión máxima del módulo es de $150^\circ C$.
+La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las condiciones de funcionamiento recomendadas. Aunque los \acp{MOSFET} bloquean 1200~V, la tensión del bus no debe superar los 900~V, y el fabricante recomienda trabajar entre 350 y 800~V, con 600~V como valor típico. La temperatura de unión máxima del módulo es de 150~\textdegree C.
 
 \begin{table}
     \centering
@@ -113,48 +113,48 @@ La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las 
         \hline
         \textbf{Parámetro} & \textbf{Símbolo} & \textbf{Valor} \\
         \hline
-        Tensión de bloqueo & $V_{DSS}$ & $1200\ V$ \\
-        Tensión del bus de continua (máxima~/~transitoria) & $V_{PN}$ & $900\ V$ / $1000\ V$ \\
-        Tensión del bus recomendada & $V_{PN}$ & $350$ -- $800\ V$ ($600\ V$ típ.) \\
-        Corriente continua de drenador ($T_C = 25^\circ C$~/~$80^\circ C$) & $I_D$ & $\pm 35\ A$ / $\pm 20\ A$ \\
-        Corriente de pulso & $I_{DP}$ & $\pm 60\ A$ \\
-        Potencia disipada por \ac{MOSFET} & $P_{tot}$ & $86\ W$ \\
-        Tiempo máximo de cortocircuito ($V_{DC} \leq 800\ V$) & $t_{SC}$ & $3\ \mu s$ \\
-        Temperatura de unión & $T_J$ & $-40$ a $150^\circ C$ \\
-        Resistencia térmica unión-carcasa por \ac{MOSFET} & $R_{thJC}$ & $1.45\ K/W$ \\
-        Tensión de alimentación del circuito de disparo & $V_{DD}$ & $13.5$ -- $18.5\ V$ ($15\ V$ típ.) \\
-        Frecuencia de conmutación máxima ($V_{DD} = 15\ V$) & $f_{PWM}$ & $80\ kHz$ \\
-        Tensión de aislamiento (1 min, eficaz) & $V_{ISO}$ & $2500\ V$ \\
+        Tensión de bloqueo & $V_{DSS}$ & 1200~V \\
+        Tensión del bus de continua (máxima~/~transitoria) & $V_{PN}$ & 900~V / 1000~V \\
+        Tensión del bus recomendada & $V_{PN}$ & 350 -- 800~V (600~V típ.) \\
+        Corriente continua de drenador ($T_C = 25$~/~80~\textdegree C) & $I_D$ & $\pm$35~A / $\pm$20~A \\
+        Corriente de pulso & $I_{DP}$ & $\pm$60~A \\
+        Potencia disipada por \ac{MOSFET} & $P_{tot}$ & 86~W \\
+        Tiempo máximo de cortocircuito ($V_{DC} \leq 800$~V) & $t_{SC}$ & 3~\textmu s \\
+        Temperatura de unión & $T_J$ & $-40$ a 150~\textdegree C \\
+        Resistencia térmica unión-carcasa por \ac{MOSFET} & $R_{thJC}$ & 1,45~K/W \\
+        Tensión de alimentación del circuito de disparo & $V_{DD}$ & 13,5 -- 18,5~V (15~V típ.) \\
+        Frecuencia de conmutación máxima ($V_{DD} = 15$~V) & $f_{PWM}$ & 80~kHz \\
+        Tensión de aislamiento (1 min, eficaz) & $V_{ISO}$ & 2500~V \\
         \hline
     \end{tabular}
 \end{table}
 
-La hoja de datos del módulo apenas incluye curvas características; en su lugar, da una serie de valores medidos en el propio módulo, con su circuito de disparo y $V_{DD} = 15\ V$. En conducción, con una corriente de $20\ A$, la resistencia $R_{DS(on)}$ es de $55\ m\Omega$ a $25^\circ C$ ($87\ m\Omega$ como máximo) y de $70\ m\Omega$ a $150^\circ C$, mientras que la caída de tensión del diodo de cuerpo es de $3.9\ V$ a $25^\circ C$ y $3.8\ V$ a $150^\circ C$ \cite{infineonIM828-XCC}.
+La hoja de datos del módulo apenas incluye curvas características; en su lugar, da una serie de valores medidos en el propio módulo, con su circuito de disparo y $V_{DD} = 15$~V. En conducción, con una corriente de 20~A, la resistencia $R_{DS(on)}$ es de 55~m$\Omega$ a 25~\textdegree C (87~m$\Omega$ como máximo) y de 70~m$\Omega$ a 150~\textdegree C, mientras que la caída de tensión del diodo de cuerpo es de 3,9~V a 25~\textdegree C y 3,8~V a 150~\textdegree C \cite{infineonIM828-XCC}.
 
-Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM828-XCC}, se miden con $600\ V$ y $20\ A$ y se dan por separado para los interruptores superiores e inferiores, ya que los valores difieren de unos a otros. En ambos casos, el retardo de propagación, de unos $900\ ns$, es varias veces mayor que la propia conmutación, que dura entre $50$ y $230\ ns$. Las energías se dan a $25$ y $150^\circ C$.
+Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM828-XCC}, se miden con 600~V y 20~A y se dan por separado para los interruptores superiores e inferiores, ya que los valores difieren de unos a otros. En ambos casos, el retardo de propagación, de unos 900~ns, es varias veces mayor que la propia conmutación, que dura entre 50 y 230~ns. Las energías se dan a 25 y 150~\textdegree C.
 
 \begin{table}
     \centering
-    \caption{Parámetros de conmutación del IM828-XCC ($V_{DC} = 600\ V$, $I_D = 20\ A$, $T_J = 25^\circ C$ salvo indicación) \cite{infineonIM828-XCC}}
+    \caption{Parámetros de conmutación del IM828-XCC ($V_{DC} = 600$~V, $I_D = 20$~A, $T_J = 25$~\textdegree C salvo indicación) \cite{infineonIM828-XCC}}
     \label{tab: Conmutacion IM828-XCC}
     \begin{tabular}{| m{0.4\textwidth} | c | >{\centering\arraybackslash}m{0.16\textwidth} | >{\centering\arraybackslash}m{0.16\textwidth} |}
         \hline
         \textbf{Parámetro} & \textbf{Símbolo} & \textbf{Superior} & \textbf{Inferior} \\
         \hline
-        Retardo de propagación en el encendido & $t_{on}$ & $870\ ns$ & $960\ ns$ \\
-        Tiempo de subida & $t_r$ & $45\ ns$ & $85\ ns$ \\
-        Tiempo de conmutación en el encendido & $t_{c(on)}$ & $140\ ns$ & $230\ ns$ \\
-        Tiempo de recuperación inversa & $t_{rr}$ & $60\ ns$ & $90\ ns$ \\
-        Retardo de propagación en el apagado & $t_{off}$ & $960\ ns$ & $880\ ns$ \\
-        Tiempo de bajada & $t_f$ & $70\ ns$ & $50\ ns$ \\
-        Tiempo de conmutación en el apagado & $t_{c(off)}$ & $100\ ns$ & $60\ ns$ \\
-        Energía de encendido ($25^\circ C$ / $150^\circ C$) & $E_{on}$ & $0.90$ / $1.04\ mJ$ & $1.51$ / $1.62\ mJ$ \\
-        Energía de apagado ($25^\circ C$ / $150^\circ C$) & $E_{off}$ & $0.48$ / $0.66\ mJ$ & $0.25$ / $0.34\ mJ$ \\
-        Energía de recuperación del diodo ($25^\circ C$ / $150^\circ C$) & $E_{rec}$ & $0.08$ / $0.10\ mJ$ & $0.07$ / $0.07\ mJ$ \\
+        Retardo de propagación en el encendido & $t_{on}$ & 870~ns & 960~ns \\
+        Tiempo de subida & $t_r$ & 45~ns & 85~ns \\
+        Tiempo de conmutación en el encendido & $t_{c(on)}$ & 140~ns & 230~ns \\
+        Tiempo de recuperación inversa & $t_{rr}$ & 60~ns & 90~ns \\
+        Retardo de propagación en el apagado & $t_{off}$ & 960~ns & 880~ns \\
+        Tiempo de bajada & $t_f$ & 70~ns & 50~ns \\
+        Tiempo de conmutación en el apagado & $t_{c(off)}$ & 100~ns & 60~ns \\
+        Energía de encendido (25~\textdegree C / 150~\textdegree C) & $E_{on}$ & 0,90 / 1,04~mJ & 1,51 / 1,62~mJ \\
+        Energía de apagado (25~\textdegree C / 150~\textdegree C) & $E_{off}$ & 0,48 / 0,66~mJ & 0,25 / 0,34~mJ \\
+        Energía de recuperación del diodo (25~\textdegree C / 150~\textdegree C) & $E_{rec}$ & 0,08 / 0,10~mJ & 0,07 / 0,07~mJ \\
         \hline
     \end{tabular}
 \end{table}
-Para facilitar el diseño con el IM828-XCC, Infineon ofrece además la placa de evaluación EVAL-M1-IM828-A, que forma parte de su plataforma modular iMOTION MADK para control de motores. La placa incorpora el módulo junto con el filtro de interferencias, el rectificador de entrada, los condensadores del bus de continua y una resistencia de medida de corriente, y se conecta a una placa de control a través de un conector de 20 terminales (M1). Está pensada para alimentarse directamente de la red trifásica de $380\ V$ \cite{infineonEVAL-M1-IM828-A}.
+Para facilitar el diseño con el IM828-XCC, Infineon ofrece además la placa de evaluación EVAL-M1-IM828-A, que forma parte de su plataforma modular iMOTION MADK para control de motores. La placa incorpora el módulo junto con el filtro de interferencias, el rectificador de entrada, los condensadores del bus de continua y una resistencia de medida de corriente, y se conecta a una placa de control a través de un conector de 20 terminales (M1). Está pensada para alimentarse directamente de la red trifásica de 380~V \cite{infineonEVAL-M1-IM828-A}.
 
 \section{Software de simulación: Simulink}
 
