@@ -14,12 +14,13 @@
 \contentsline {figure}{\numberline {3.4}{\ignorespaces Característica de transferencia típica ($V_{DS} = 20$~V) \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{19}{}%
 \contentsline {figure}{\numberline {3.5}{\ignorespaces Capacidades típicas en función de la tensión drenador-fuente \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{20}{}%
 \contentsline {figure}{\numberline {3.6}{\ignorespaces Corriente inversa para varias tensiones de puerta \blx@tocontentsinit {0}\cite {infineonAN2017-46}}}{21}{}%
-\contentsline {figure}{\numberline {3.7}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{22}{}%
+\contentsline {figure}{\numberline {3.7}{\ignorespaces Módulo IM828-XCC \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{21}{}%
+\contentsline {figure}{\numberline {3.8}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{22}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del Bloque MOSFET (Ideal, Switching)}}{29}{}%
-\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del Bloque N-Channel MOSFET}}{32}{}%
+\contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del Bloque MOSFET (Ideal, Switching)}}{31}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del Bloque N-Channel MOSFET}}{34}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces N-Channel MOSFET - Validación características estáticas}}{33}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces N-Channel MOSFET - Validación características estáticas}}{35}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }

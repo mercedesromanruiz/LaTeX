@@ -185,6 +185,14 @@
       \field{title}{OWID Homepage}
       \field{year}{2024}
     \endentry
+    \entry{infineonEVAL-M1-IM828-A}{misc}{}{}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{labeltitlesource}{title}
+      \field{abstract}{EVAL-M1-IM828-A - Evaluation Boards | Infineon Technologies}
+      \field{journaltitle}{https://www.infineon.com/evaluation-board/EVAL-M1-IM828-A}
+      \field{title}{EVAL-M1-IM828-A - Evaluation Boards | Infineon Technologies}
+    \endentry
     \entry{Accionamientos_Electricos}{book}{}{}
       \name{author}{4}{}{%
         {{hash=bb74bf529b0b5d68b75efb1b7a12937d}{%
@@ -234,6 +242,14 @@
       \field{title}{Accionamientos eléctricos : Fundamentos, control y aplicaciones}
       \field{year}{2022}
       \keyw{Accionamiento eléctrico}
+    \endentry
+    \entry{infineonIM828-XCC}{misc}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{abstract}{IM828-XCC - Intelligent power modules (IPM) | Infineon Technologies}
+      \field{journaltitle}{https://www.infineon.com/part/IM828-XCC}
+      \field{title}{IM828-XCC - Intelligent power modules (IPM) | Infineon Technologies}
     \endentry
     \entry{infineonAN2017-46}{report}{}{}
       \name{author}{1}{}{%
@@ -1002,7 +1018,6 @@
     \endentry
   \enddatalist
   \missing{15}
-  \missing{infineonIM828-XCC}
 \endrefsection
 \endinput
 

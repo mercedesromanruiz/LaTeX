@@ -73,6 +73,17 @@ Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de
 
 \section{Especificaciones y parámetros del Módulo IM828-XCC}
 
+El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \acs{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores. En el caso de los accionamientos, el fabricante indica que el módulo puede alimentar motores de hasta $4.8\ kW$ con una frecuencia de conmutación de $10\ kHz$ \cite{infineonIM828-XCC}.
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5  \textwidth]{Imagenes/IM828-XCC.png}
+    \caption{Módulo IM828-XCC \cite{infineonIM828-XCC}}
+    \label{fig: Modulo IM828-XCC}
+\end{figure}
+
+El encapsulado, que se muestra en la figura~\ref{fig: Modulo IM828-XCC}, se denomina DIP 36x23D. Es un módulo moldeado de doble hilera de terminales y completamente aislado: en un lado se sitúan los terminales de control y en el opuesto los de potencia. Se fija al disipador con tornillos M3 y su aislamiento soporta una tensión de $2500\ V$ eficaces durante un minuto \cite{infineonIM828-XCC}.
+
 \begin{figure}
     \centering
     \includegraphics[width = 0.5  \textwidth]{Imagenes/IM828-XCC Internal Electrical Schematic.png}
@@ -80,13 +91,70 @@ Al tratarse de un diodo de unión, en el paso a bloqueo aparece una corriente de
     \label{fig: Esquema Electrico del Módulo IM828-XCC}
 \end{figure}
 
-El módulo IM828-XCC pertenece a la familia de productos CIPOS Maxi de Infineon. Se trata de un \acs{IPM} trifásico de 1200 V y 20 A. Ofrece una solución de inversor compacta con excelente conducción térmica para usos industriales como accionamientos, climatización, filtros activos y control de motores. En el caso de los accionamientos, el fabricante indica que el módulo puede alimentar motores de hasta $4.8\ kW$ con una frecuencia de conmutación de $10\ kHz$ \cite{infineonIM828-XCC}.
+Como muestra el esquema eléctrico de la figura~\ref{fig: Esquema Electrico del Módulo IM828-XCC}, el módulo contiene un inversor trifásico de dos niveles completo. Los seis \acp{MOSFET} CoolSiC forman tres ramas, cuyos puntos medios son las salidas $U$, $V$ y $W$ hacia el motor, y los drenadores de los tres interruptores superiores se unen en el terminal $P$, que corresponde al positivo del bus de continua. Las fuentes de los interruptores inferiores, sin embargo, no se unen dentro del módulo, sino que salen por separado ($NU$, $NV$ y $NW$), de modo que puede colocarse una resistencia de medida en cada rama para conocer la corriente de cada fase.
 
-El encapsulado, denominado DIP 36x23D, es de doble hilera de terminales: en un lado se sitúan los de control y en el opuesto los de potencia. En su interior, lo seis \acp{MOSFET} se montan sobre un sustrato cerámico de alúmina con una lámina de cobre en cada cara, que los aísla eléctricamente entre sí y del disipador y, al mismo tiempo, conduce hacia este el calor que generan. El circuito de disparo y el termistor, en cambio, van montados sobre una pequeña placa de circuito impreso dentro del mismo encapsulado. La cara de cobre del sustrato queda a la vista en la parte posterior del módulo, como se aprecia en la figura \ref{fig: Modulo IM828-XCC}, y el aislamiento soporta una tensión de $2500\ V$ eficaces durante un minuto \cite{} \cite{}.
+El módulo no incorpora diodos de libre circulación independientes. Esta función la cumple el diodo de cuerpo de cada \ac{MOSFET}, y las pérdidas pueden reducirse aún más encendiendo el \ac{MOSFET} mientras conduce el diodo, es decir, mediante la rectificación síncrona \cite{infineonIM828-XCC}.
 
-Como muestra el esquema eléctrico de la figura \ref{fig: Esquema Electrico del Módulo IM828-XCC}, el módulo contiene un inversor trifásico de dos niveles completo. Los seis \acp{MOSFET} CoolSiC forman tres ramas, cuyos puntos medios son las salidas $U$, $V$ y $W$ hacia el motor, y los drenadores de los tres interruptores superiores se unen en el terminal $P$, que corresponde al positivo del bus de continua. Las fuentes de los interruptores inferiores, sin embargo, no se unen dentro del módulo, sino que salen por separado ($NU$, $NV$ y $NW$), de modo que puede colocarse una resistencia de medida en cada rama para conocer la corriente de cada fase.
+Los seis \acp{MOSFET} se gobiernan con un único circuito integrado de disparo de seis canales y 1200 V, fabricado en tecnología de \ac{SOI}, que lo hace robusto frente a tensiones transitorias y negativas. Las entradas de control (HIN para los interruptores superiores y LIN para los inferiores) admiten directamente las salidas de un microcontrolador de $3.3\ V$ o $5\ V$ \cite{infineonIM828-XCC}.
 
-El módulo no incorpora diodos de libre circulación independientes. Esta función la cumple el diodo de cuerpo de cada \ac{MOSFET}, y las pérdidas pueden reducirse aún más encendiendo el \ac{MOSFET} mientras conduce el diodo, es decir, mediante la rectificación síncrona \cite{}.
+Todo el circuito de disparo se alimenta con una única tensión, $V_{DD}$, de $15\ V$ típicos. Esta tensión alimenta tanto la lógica de entrada como la etapa de salida que actúa sobre las puertas, por lo que es la que fija la tensión de encendido de los \acp{MOSFET}. Los interruptores superiores, cuya fuente sigue la tensión de la salida, se alimentan mediante el circuito de \textit{bootstrap}, cuyos diodos y resistencias ($R_{BS}$ en la figura~\ref{fig: Esquema Electrico del Módulo IM828-XCC}) están integrados en el módulo, de modo que basta con añadir un condensador externo por fase.
+
+El propio circuito de disparo incorpora las protecciones del módulo. Inserta un tiempo muerto mínimo de unos $300\ ns$ entre los dos interruptores de una rama y, si ambas entradas se activan a la vez, mantiene encendido solo el que se activó primero, aunque el fabricante recomienda aplicar desde el control un tiempo muerto de al menos $0.5\ \mu s$. Además, un filtro elimina los pulsos de entrada de menos de unos $350\ ns$, por lo que no se aconsejan pulsos inferiores a $1\ \mu s$.
+
+Si la tensión $V_{DD}$ baja de $11.2\ V$, el circuito apaga todas las salidas y no vuelve a habilitarlas hasta que supera los $12.2\ V$; los interruptores superiores tienen una protección equivalente para su alimentación de \textit{bootstrap}. La protección frente a sobrecorriente compara con un umbral de $0.5\ V$ la tensión de la entrada ITRIP, que se conecta a las resistencias de medida, y si lo supera durante más de unos $500\ ns$ apaga los seis \acp{MOSFET} en torno a $1\ \mu s$. El fallo se indica a través del terminal RFE, que reúne tres funciones: señala el fallo al control, permite al microcontrolador deshabilitar el módulo y fija, mediante una red RC externa, el tiempo que el módulo permanece bloqueado tras el fallo, de unos $1.1\ ms$ con $1\ M\Omega$ y $2\ nF$. Por último, el termistor \acs{NTC}, de $85\ k\Omega$ a $25^\circ C$, se conecta entre los terminales VTH y VSS para vigilar la temperatura del módulo \cite{infineonIM828-XCC}.
+
+La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las condiciones de funcionamiento recomendadas. Aunque los \acp{MOSFET} bloquean $1200\ V$, la tensión del bus no debe superar los $900\ V$, y el fabricante recomienda trabajar entre $350$ y $800\ V$, con $600\ V$ como valor típico. La temperatura de unión máxima del módulo es de $150^\circ C$.
+
+\begin{table}
+    \centering
+    \caption{Valores máximos y condiciones de funcionamiento recomendadas del IM828-XCC \cite{infineonIM828-XCC}}
+    \label{tab: Valores maximos IM828-XCC}
+    \begin{tabular}{| >{\raggedright\arraybackslash}m{0.5\textwidth} | c | >{\centering\arraybackslash}m{0.22\textwidth} |}
+        \hline
+        \textbf{Parámetro} & \textbf{Símbolo} & \textbf{Valor} \\
+        \hline
+        Tensión de bloqueo & $V_{DSS}$ & $1200\ V$ \\
+        Tensión del bus de continua (máxima~/~transitoria) & $V_{PN}$ & $900\ V$ / $1000\ V$ \\
+        Tensión del bus recomendada & $V_{PN}$ & $350$ -- $800\ V$ ($600\ V$ típ.) \\
+        Corriente continua de drenador ($T_C = 25^\circ C$~/~$80^\circ C$) & $I_D$ & $\pm 35\ A$ / $\pm 20\ A$ \\
+        Corriente de pulso & $I_{DP}$ & $\pm 60\ A$ \\
+        Potencia disipada por \ac{MOSFET} & $P_{tot}$ & $86\ W$ \\
+        Tiempo máximo de cortocircuito ($V_{DC} \leq 800\ V$) & $t_{SC}$ & $3\ \mu s$ \\
+        Temperatura de unión & $T_J$ & $-40$ a $150^\circ C$ \\
+        Resistencia térmica unión-carcasa por \ac{MOSFET} & $R_{thJC}$ & $1.45\ K/W$ \\
+        Tensión de alimentación del circuito de disparo & $V_{DD}$ & $13.5$ -- $18.5\ V$ ($15\ V$ típ.) \\
+        Frecuencia de conmutación máxima ($V_{DD} = 15\ V$) & $f_{PWM}$ & $80\ kHz$ \\
+        Tensión de aislamiento (1 min, eficaz) & $V_{ISO}$ & $2500\ V$ \\
+        \hline
+    \end{tabular}
+\end{table}
+
+La hoja de datos del módulo apenas incluye curvas características; en su lugar, da una serie de valores medidos en el propio módulo, con su circuito de disparo y $V_{DD} = 15\ V$. En conducción, con una corriente de $20\ A$, la resistencia $R_{DS(on)}$ es de $55\ m\Omega$ a $25^\circ C$ ($87\ m\Omega$ como máximo) y de $70\ m\Omega$ a $150^\circ C$, mientras que la caída de tensión del diodo de cuerpo es de $3.9\ V$ a $25^\circ C$ y $3.8\ V$ a $150^\circ C$ \cite{infineonIM828-XCC}.
+
+Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM828-XCC}, se miden con $600\ V$ y $20\ A$ y se dan por separado para los interruptores superiores e inferiores, ya que los valores difieren de unos a otros. En ambos casos, el retardo de propagación, de unos $900\ ns$, es varias veces mayor que la propia conmutación, que dura entre $50$ y $230\ ns$. Las energías se dan a $25$ y $150^\circ C$.
+
+\begin{table}
+    \centering
+    \caption{Parámetros de conmutación del IM828-XCC ($V_{DC} = 600\ V$, $I_D = 20\ A$, $T_J = 25^\circ C$ salvo indicación) \cite{infineonIM828-XCC}}
+    \label{tab: Conmutacion IM828-XCC}
+    \begin{tabular}{| m{0.4\textwidth} | c | >{\centering\arraybackslash}m{0.16\textwidth} | >{\centering\arraybackslash}m{0.16\textwidth} |}
+        \hline
+        \textbf{Parámetro} & \textbf{Símbolo} & \textbf{Superior} & \textbf{Inferior} \\
+        \hline
+        Retardo de propagación en el encendido & $t_{on}$ & $870\ ns$ & $960\ ns$ \\
+        Tiempo de subida & $t_r$ & $45\ ns$ & $85\ ns$ \\
+        Tiempo de conmutación en el encendido & $t_{c(on)}$ & $140\ ns$ & $230\ ns$ \\
+        Tiempo de recuperación inversa & $t_{rr}$ & $60\ ns$ & $90\ ns$ \\
+        Retardo de propagación en el apagado & $t_{off}$ & $960\ ns$ & $880\ ns$ \\
+        Tiempo de bajada & $t_f$ & $70\ ns$ & $50\ ns$ \\
+        Tiempo de conmutación en el apagado & $t_{c(off)}$ & $100\ ns$ & $60\ ns$ \\
+        Energía de encendido ($25^\circ C$ / $150^\circ C$) & $E_{on}$ & $0.90$ / $1.04\ mJ$ & $1.51$ / $1.62\ mJ$ \\
+        Energía de apagado ($25^\circ C$ / $150^\circ C$) & $E_{off}$ & $0.48$ / $0.66\ mJ$ & $0.25$ / $0.34\ mJ$ \\
+        Energía de recuperación del diodo ($25^\circ C$ / $150^\circ C$) & $E_{rec}$ & $0.08$ / $0.10\ mJ$ & $0.07$ / $0.07\ mJ$ \\
+        \hline
+    \end{tabular}
+\end{table}
+Para facilitar el diseño con el IM828-XCC, Infineon ofrece además la placa de evaluación EVAL-M1-IM828-A, que forma parte de su plataforma modular iMOTION MADK para control de motores. La placa incorpora el módulo junto con el filtro de interferencias, el rectificador de entrada, los condensadores del bus de continua y una resistencia de medida de corriente, y se conecta a una placa de control a través de un conector de 20 terminales (M1). Está pensada para alimentarse directamente de la red trifásica de $380\ V$ \cite{infineonEVAL-M1-IM828-A}.
 
 \section{Software de simulación: Simulink}
 

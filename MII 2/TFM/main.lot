@@ -4,10 +4,12 @@
 \contentsline {table}{\numberline {2.1}{\ignorespaces Comparativa de materiales semiconductores para aplicaciones de potencia. \blx@tocontentsinit {0}\cite {15}}}{13}{}%
 \contentsline {table}{\numberline {2.2}{\ignorespaces Ventajas y desventajas del MOSFET de SiC frente a los dispositivos de silicio.}}{14}{}%
 \addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Valores máximos y condiciones de funcionamiento recomendadas del IM828-XCC \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{23}{}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Parámetros de conmutación del IM828-XCC ($V_{DC} = 600\ V$, $I_D = 20\ A$, $T_J = 25^\circ C$ salvo indicación) \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{24}{}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Objetivos de diseño y suposiciones de modelado correspondientes a los tres niveles de fidelidad. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{26}{}%
-\contentsline {table}{\numberline {4.1}{\ignorespaces Objetivos de diseño y suposiciones de modelado correspondientes a los tres niveles de fidelidad. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{27}{}%
-\contentsline {table}{\numberline {4.2}{\ignorespaces Bloques que se pueden utilizar en cada nivel de detalle. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{27}{}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Objetivos de diseño y suposiciones de modelado correspondientes a los tres niveles de fidelidad. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{28}{}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Objetivos de diseño y suposiciones de modelado correspondientes a los tres niveles de fidelidad. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{29}{}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Bloques que se pueden utilizar en cada nivel de detalle. \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{29}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
