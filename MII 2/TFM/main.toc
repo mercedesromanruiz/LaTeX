@@ -27,11 +27,11 @@
 \contentsline {section}{\numberline {5.2}N-Channel MOSFET}{33}{}%
 \contentsline {section}{\numberline {5.3}SPICE}{33}{}%
 \contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{35}{}%
-\contentsline {section}{\numberline {6.1}Evolución de impactos (social, económico y medioambiental)}{35}{}%
-\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{35}{}%
-\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{35}{}%
-\contentsline {chapter}{\numberline {7}Gestión del proyecto}{37}{}%
-\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{37}{}%
-\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{37}{}%
-\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{39}{}%
-\contentsline {chapter}{Bibliografía}{40}{}%
+\contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{35}{}%
+\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{36}{}%
+\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{36}{}%
+\contentsline {chapter}{\numberline {7}Gestión del proyecto}{39}{}%
+\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{39}{}%
+\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{41}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{45}{}%
+\contentsline {chapter}{Bibliografía}{46}{}%

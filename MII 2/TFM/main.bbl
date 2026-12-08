@@ -667,6 +667,27 @@
       \field{journaltitle}{https://es.mathworks.com/help/simscape-electrical/ref/mosfetidealswitching.html}
       \field{title}{MOSFET (Ideal, Switching) - Ideal N-channel MOSFET for switching applications - MATLAB}
     \endentry
+    \entry{ONU_ODS}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=289d6d295de5d9f9e01197fab2b80b67}{%
+           family={{Naciones Unidas}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{fullhash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{fullhashraw}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{bibnamehash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{authorbibnamehash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{authornamehash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{authorfullhash}{289d6d295de5d9f9e01197fab2b80b67}
+      \strng{authorfullhashraw}{289d6d295de5d9f9e01197fab2b80b67}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.un.org/sustainabledevelopment/news/communications-material/}}
+      \field{title}{Objetivos de Desarrollo Sostenible: materiales de comunicación}
+    \endentry
     \entry{MathWorks_PartCollection}{misc}{}{}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}

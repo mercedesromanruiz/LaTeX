@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  5 DEC 2026 21:14
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  8 DEC 2026 11:57
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -640,19 +640,268 @@ Package: lipsum 2021-09-20 v2.7 150 paragraphs of Lorem Ipsum dummy text
 \g__lipsum_par_int=\count463
 \l__lipsum_a_int=\count464
 \l__lipsum_b_int=\count465
- (c:/texlive/2026/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex))) (./Paquetes y Variables/Variables.tex)
+ (c:/texlive/2026/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex)) (c:/texlive/2026/texmf-dist/tex/latex/pgfgantt/pgfgantt.sty
+Package: pgfgantt 2024/06/19 v5.0a Draw Gantt diagrams with TikZ
+ (c:/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty (c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty (c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+\pgfutil@everybye=\toks40
+\pgfutil@tempdima=\dimen268
+\pgfutil@tempdimb=\dimen269
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+\pgfutil@abb=\box71
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex (c:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty (c:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+\pgfkeys@pathtoks=\toks41
+\pgfkeys@temptoks=\toks42
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks43
+))
+\pgf@x=\dimen270
+\pgf@y=\dimen271
+\pgf@xa=\dimen272
+\pgf@ya=\dimen273
+\pgf@xb=\dimen274
+\pgf@yb=\dimen275
+\pgf@xc=\dimen276
+\pgf@yc=\dimen277
+\pgf@xd=\dimen278
+\pgf@yd=\dimen279
+\w@pgf@writea=\write4
+\r@pgf@reada=\read4
+\c@pgf@counta=\count466
+\c@pgf@countb=\count467
+\c@pgf@countc=\count468
+\c@pgf@countd=\count469
+\t@pgf@toka=\toks44
+\t@pgf@tokb=\toks45
+\t@pgf@tokc=\toks46
+\pgf@sys@id@count=\count470
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-pdftex.def
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+))) (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count471
+\pgfsyssoftpath@bigbuffer@items=\count472
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+\pgfmath@dimen=\dimen280
+\pgfmath@count=\count473
+\pgfmath@box=\box72
+\pgfmath@toks=\toks47
+\pgfmath@stack@operand=\toks48
+\pgfmath@stack@operation=\toks49
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+\c@pgfmathroundto@lastzeros=\count474
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen281
+\pgf@picmaxx=\dimen282
+\pgf@picminy=\dimen283
+\pgf@picmaxy=\dimen284
+\pgf@pathminx=\dimen285
+\pgf@pathmaxx=\dimen286
+\pgf@pathminy=\dimen287
+\pgf@pathmaxy=\dimen288
+\pgf@xx=\dimen289
+\pgf@xy=\dimen290
+\pgf@yx=\dimen291
+\pgf@yy=\dimen292
+\pgf@zx=\dimen293
+\pgf@zy=\dimen294
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen295
+\pgf@path@lasty=\dimen296
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen297
+\pgf@shorten@start@additional=\dimen298
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box73
+\pgf@hbox=\box74
+\pgf@layerbox@main=\box75
+\pgf@picture@serial@count=\count475
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen299
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen300
+\pgf@pt@y=\dimen301
+\pgf@pt@temp=\dimen302
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen303
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen304
+\pgf@sys@shading@range@num=\count476
+\pgf@shadingcount=\count477
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box76
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box77
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen305
+\pgf@nodesepend=\dimen306
+) (c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+)) (c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty (c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex)) (c:/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty (c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen307
+\pgffor@skip=\dimen308
+\pgffor@stack=\toks50
+\pgffor@toks=\toks51
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count478
+\pgfplotmarksize=\dimen309
+)
+\tikz@lastx=\dimen310
+\tikz@lasty=\dimen311
+\tikz@lastxsaved=\dimen312
+\tikz@lastysaved=\dimen313
+\tikz@lastmovetox=\dimen314
+\tikz@lastmovetoy=\dimen315
+\tikzleveldistance=\dimen316
+\tikzsiblingdistance=\dimen317
+\tikz@figbox=\box78
+\tikz@figbox@bg=\box79
+\tikz@tempbox=\box80
+\tikz@tempbox@bg=\box81
+\tikztreelevel=\count479
+\tikznumberofchildren=\count480
+\tikznumberofcurrentchild=\count481
+\tikz@fig@count=\count482
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count483
+\pgfmatrixcurrentcolumn=\count484
+\pgf@matrix@numberofcolumns=\count485
+)
+\tikz@expandcount=\count486
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryarrows.code.tex
+File: tikzlibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.tex
+File: pgflibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\arrowsize=\dimen318
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarybackgrounds.code.tex
+File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@layerbox@background=\box82
+\pgf@layerboxsaved@background=\box83
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypatterns.code.tex
+File: tikzlibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibrarypatterns.code.tex
+File: pgflibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+) (c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+ (c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)) (c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfcalendar.sty (c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfcalendar.code.tex
+File: pgfcalendar.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfcalendarcurrentjulian=\count487
+\pgf@cal@easter@Y=\count488
+\pgf@cal@easter@G=\count489
+\pgf@cal@easter@C=\count490
+\pgf@cal@easter@X=\count491
+\pgf@cal@easter@Z=\count492
+\pgf@cal@easter@D=\count493
+\pgf@cal@easter@E=\count494
+\pgf@cal@easter@N=\count495
+\pgf@cal@easter@M=\count496
+\pgf@cal@easter@julianday=\count497
+))
+\gtt@currentline=\count498
+\gtt@lasttitleline=\count499
+\gtt@currgrid=\count500
+\gtt@chartwidth=\count501
+\gtt@lasttitleslot=\count502
+\gtt@elementid=\count503
+\gtt@today@slot=\count504
+\gtt@startjulian=\count505
+\gtt@endjulian=\count506
+\gtt@chartid=\count507
+\gtt@vrule@slot=\count508
+\gtt@calendar@slots=\count509
+\gtt@calendar@weeknumber=\count510
+\gtt@calendar@startofweek=\count511
+\gtt@left@slot=\count512
+\gtt@right@slot=\count513
+)) (./Paquetes y Variables/Variables.tex)
 
 Package biblatex Warning: 'babel/polyglossia' detected but 'csquotes' missing.
 (biblatex)                Loading 'csquotes' recommended.
 
-\@quotelevel=\count466
-\@quotereset=\count467
+\@quotelevel=\count514
+\@quotereset=\count515
 (./main.aux
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
 Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 11.
- (./Documentos/Indices.aux))
+ (./Documentos/Indices.aux)
+
+LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
+
+
+LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
+
+
+LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
+
+
+LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
+
+)
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 6.
@@ -671,17 +920,17 @@ LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 6.
 LaTeX Font Info:    ... okay on input line 6.
  (c:/texlive/2026/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count468
-\scratchdimen=\dimen268
-\scratchbox=\box71
-\nofMPsegments=\count469
-\nofMParguments=\count470
-\everyMPshowfont=\toks40
-\MPscratchCnt=\count471
-\MPscratchDim=\dimen269
-\MPnumerator=\count472
-\makeMPintoPDFobject=\count473
-\everyMPtoPDFconversion=\toks41
+\scratchcounter=\count516
+\scratchdimen=\dimen319
+\scratchbox=\box84
+\nofMPsegments=\count517
+\nofMParguments=\count518
+\everyMPshowfont=\toks52
+\MPscratchCnt=\count519
+\MPscratchDim=\dimen320
+\MPnumerator=\count520
+\makeMPintoPDFobject=\count521
+\everyMPtoPDFconversion=\toks53
 ) (c:/texlive/2026/texmf-dist/tex/latex/epstopdf-pkg/epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
@@ -759,39 +1008,9 @@ Package biblatex Warning: The following entry could not be found
 )
 Package biblatex Info: Reference section=0 on input line 6.
 Package biblatex Info: Reference segment=0 on input line 6.
-\c@lstlisting=\count474
+\c@lstlisting=\count522
 Package babel Info: Main language set to 'spanish'.
-<Documentos/Portada.pdf, id=1, 1232.5648pt x 844.11362pt>
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf>
-Package pdftex.def Info: Documentos/Portada.pdf  used on input line 9.
-(pdftex.def)             Requested size: 1232.5618pt x 844.11156pt.
-<Documentos/Portada.pdf, id=3, page=1, 1232.5648pt x 844.11362pt>
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf, page 1>
-Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
-(pdftex.def)             Requested size: 1232.5618pt x 844.11156pt.
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf, page 1>
-Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
-(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf, page 1>
-Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
-(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf, page 1>
-Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
-(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
-File: Documentos/Portada.pdf Graphic file (type pdf)
-<use Documentos/Portada.pdf, page 1>
-Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
-(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
- [1
-
-
-
- <./Documentos/Portada.pdf>] (./Documentos/Terminos.tex
+ (./Documentos/Terminos.tex
 
 LaTeX Font Warning: Font shape `OT1/cmr/m/n' in size <20> not available
 (Font)              size <20.74> substituted on input line 2.
@@ -807,7 +1026,10 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[2{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}]
+[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}
+
+
+]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -815,7 +1037,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[3]
+[2]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -823,7 +1045,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[4]) (./Documentos/Acronimos.tex
+[3]) (./Documentos/Acronimos.tex
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -831,7 +1053,17 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[5]
+[4])
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[5
+
+]
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -840,24 +1072,6 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [6
-
-])
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[7]
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[8
 
 ]
 \openout2 = `Documentos/Indices.aux'.
@@ -878,8 +1092,8 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 
 ])
-\tf@toc=\write4
-\openout4 = `main.toc'.
+\tf@toc=\write5
+\openout5 = `main.toc'.
 
 LaTeX Info: Redefining \. on input line 3.
 LaTeX Info: Redefining \% on input line 3.
@@ -910,8 +1124,8 @@ although it is yet undefined on input line 9.
 Package acronym Info: Label `acro:MOSFET' overridden on input line 11.
 Package acronym Info: Label `acro:MOSFET' overridden on input line 12.
 )
-\tf@lof=\write5
-\openout5 = `main.lof'.
+\tf@lof=\write6
+\openout6 = `main.lof'.
 
 
 
@@ -951,8 +1165,8 @@ Overfull \hbox (0.83455pt too wide) in paragraph at lines 7--7
 
 Package acronym Info: Label `acro:MOSFET' overridden on input line 10.
 )
-\tf@lot=\write6
-\openout6 = `main.lot'.
+\tf@lot=\write7
+\openout7 = `main.lot'.
 
 )
 
@@ -979,12 +1193,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 ]
 Cap\'{\i }tulo 1.
-<Imagenes/electricity-mix.png, id=80, 3412.75pt x 2959.055pt>
+<Imagenes/electricity-mix.png, id=52, 3412.75pt x 2959.055pt>
 File: Imagenes/electricity-mix.png Graphic file (type png)
 <use Imagenes/electricity-mix.png>
 Package pdftex.def Info: Imagenes/electricity-mix.png  used on input line 9.
 (pdftex.def)             Requested size: 204.85846pt x 177.5808pt.
-<Imagenes/car-sales.png, id=82, 3412.75pt x 2409.0pt>
+<Imagenes/car-sales.png, id=54, 3412.75pt x 2409.0pt>
 File: Imagenes/car-sales.png Graphic file (type png)
 <use Imagenes/car-sales.png>
 Package pdftex.def Info: Imagenes/car-sales.png  used on input line 15.
@@ -1026,7 +1240,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 Cap\'{\i }tulo 2.
 Package acronym Info: Label `acro:PWM' newly defined as it shall be overridden
 although it is yet undefined on input line 7.
-<Imagenes/inversor_trifasico.png, id=92, 346.1733pt x 150.68295pt>
+<Imagenes/inversor_trifasico.png, id=65, 346.1733pt x 150.68295pt>
 File: Imagenes/inversor_trifasico.png Graphic file (type png)
 <use Imagenes/inversor_trifasico.png>
 Package pdftex.def Info: Imagenes/inversor_trifasico.png  used on input line 11.
@@ -1049,7 +1263,7 @@ Package acronym Info: Label `acro:IGBT' newly defined as it shall be overridden
 although it is yet undefined on input line 21.
 Package acronym Info: Label `acro:GaN' overridden on input line 24.
 Package acronym Info: Label `acro:IGBT' overridden on input line 24.
-<Imagenes/Distribucion de bandas de energia en los solidos.png, id=96, 708.39656pt x 350.81062pt>
+<Imagenes/Distribucion de bandas de energia en los solidos.png, id=69, 708.39656pt x 350.81062pt>
 File: Imagenes/Distribucion de bandas de energia en los solidos.png Graphic file (type png)
 <use Imagenes/Distribucion de bandas de energia en los solidos.png>
 Package pdftex.def Info: Imagenes/Distribucion de bandas de energia en los solidos.png  used on input line 34.
@@ -1065,7 +1279,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [10]
-<Imagenes/MOSFET Canal N Esquema.png, id=100, 548.0475pt x 436.63126pt>
+<Imagenes/MOSFET Canal N Esquema.png, id=73, 548.0475pt x 436.63126pt>
 File: Imagenes/MOSFET Canal N Esquema.png Graphic file (type png)
 <use Imagenes/MOSFET Canal N Esquema.png>
 Package pdftex.def Info: Imagenes/MOSFET Canal N Esquema.png  used on input line 47.
@@ -1105,12 +1319,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [12]
-<Imagenes/MOSFET SiC planar.png, id=114, 225.0006pt x 152.2488pt>
+<Imagenes/MOSFET SiC planar.png, id=86, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC planar.png Graphic file (type png)
 <use Imagenes/MOSFET SiC planar.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC planar.png  used on input line 134.
 (pdftex.def)             Requested size: 204.85846pt x 138.61862pt.
-<Imagenes/MOSFET SiC trinchera.png, id=115, 225.0006pt x 152.2488pt>
+<Imagenes/MOSFET SiC trinchera.png, id=87, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC trinchera.png Graphic file (type png)
 <use Imagenes/MOSFET SiC trinchera.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC trinchera.png  used on input line 140.
@@ -1124,7 +1338,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [13]
-<Imagenes/WBG semiconductor applications.jpg, id=119, 2330.7075pt x 1830.84pt>
+<Imagenes/WBG semiconductor applications.jpg, id=92, 2330.7075pt x 1830.84pt>
 File: Imagenes/WBG semiconductor applications.jpg Graphic file (type jpg)
 <use Imagenes/WBG semiconductor applications.jpg>
 Package pdftex.def Info: Imagenes/WBG semiconductor applications.jpg  used on input line 155.
@@ -1165,12 +1379,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 ]
 Cap\'{\i }tulo 3.
-<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=129, 946.28531pt x 220.57407pt>
+<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=102, 946.28531pt x 220.57407pt>
 File: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png Graphic file (type png)
 <use Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>
 Package pdftex.def Info: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png  used on input line 9.
 (pdftex.def)             Requested size: 341.43307pt x 79.58498pt.
-<Imagenes/Infineon SiC MOSFET cell.png, id=130, 134.00063pt x 258.21469pt>
+<Imagenes/Infineon SiC MOSFET cell.png, id=103, 134.00063pt x 258.21469pt>
 File: Imagenes/Infineon SiC MOSFET cell.png Graphic file (type png)
 <use Imagenes/Infineon SiC MOSFET cell.png>
 Package pdftex.def Info: Imagenes/Infineon SiC MOSFET cell.png  used on input line 16.
@@ -1186,13 +1400,13 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [17 <./Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>]
-<Imagenes/Typical Output Characteristics.png, id=136, 376.40625pt x 381.67593pt>
+<Imagenes/Typical Output Characteristics.png, id=108, 376.40625pt x 381.67593pt>
 File: Imagenes/Typical Output Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Output Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Output Characteristics.png  used on input line 27.
 (pdftex.def)             Requested size: 227.62206pt x 230.81273pt.
 Package acronym Info: Label `acro:JFET' overridden on input line 33.
-<Imagenes/Typical Transfer Characteristics.png, id=137, 355.3275pt x 352.31625pt>
+<Imagenes/Typical Transfer Characteristics.png, id=109, 355.3275pt x 352.31625pt>
 File: Imagenes/Typical Transfer Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Transfer Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Transfer Characteristics.png  used on input line 39.
@@ -1216,17 +1430,17 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [19 <./Imagenes/Typical Output Characteristics.png> <./Imagenes/Typical Transfer Characteristics.png>]
-<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=147, 409.53pt x 375.65344pt>
+<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=120, 409.53pt x 375.65344pt>
 File: Imagenes/Typical capacitance as a function of the drain-source voltage.png Graphic file (type png)
 <use Imagenes/Typical capacitance as a function of the drain-source voltage.png>
 Package pdftex.def Info: Imagenes/Typical capacitance as a function of the drain-source voltage.png  used on input line 48.
 (pdftex.def)             Requested size: 227.62206pt x 208.79965pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=148, 381.67593pt x 395.22656pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=121, 381.67593pt x 395.22656pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png  used on input line 59.
 (pdftex.def)             Requested size: 218.51521pt x 226.2705pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=149, 391.4625pt x 392.96812pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=122, 391.4625pt x 392.96812pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png  used on input line 65.
@@ -1250,12 +1464,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [20 <./Imagenes/Typical capacitance as a function of the drain-source voltage.png>]
-<Imagenes/IM828-XCC.png, id=154, 504.38437pt x 237.13594pt>
+<Imagenes/IM828-XCC.png, id=127, 504.38437pt x 237.13594pt>
 File: Imagenes/IM828-XCC.png Graphic file (type png)
 <use Imagenes/IM828-XCC.png>
 Package pdftex.def Info: Imagenes/IM828-XCC.png  used on input line 80.
 (pdftex.def)             Requested size: 227.62206pt x 107.01773pt.
-<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=155, 496.85625pt x 529.22719pt>
+<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=128, 496.85625pt x 529.22719pt>
 File: Imagenes/IM828-XCC Internal Electrical Schematic.png Graphic file (type png)
 <use Imagenes/IM828-XCC Internal Electrical Schematic.png>
 Package pdftex.def Info: Imagenes/IM828-XCC Internal Electrical Schematic.png  used on input line 89.
@@ -1363,7 +1577,7 @@ Overfull \hbox (2.68758pt too wide) in paragraph at lines 46--47
 []\OT1/cmr/m/n/12 La fi-gu-ra 4.1[] mues-tra el blo-que pa-ra-me-tri-za-do con el com-po-nen-te []. 
  []
 
-<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=187, 712.91344pt x 776.9025pt>
+<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=160, 712.91344pt x 776.9025pt>
 File: Imagenes/Block Parameters MOSFET (Ideal, Switching).png Graphic file (type png)
 <use Imagenes/Block Parameters MOSFET (Ideal, Switching).png>
 Package pdftex.def Info: Imagenes/Block Parameters MOSFET (Ideal, Switching).png  used on input line 52.
@@ -1398,7 +1612,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
 [31]
-<Imagenes/Block Parameters N-Channel MOSFET.png, id=200, 709.90219pt x 774.64406pt>
+<Imagenes/Block Parameters N-Channel MOSFET.png, id=173, 709.90219pt x 774.64406pt>
 File: Imagenes/Block Parameters N-Channel MOSFET.png Graphic file (type png)
 <use Imagenes/Block Parameters N-Channel MOSFET.png>
 Package pdftex.def Info: Imagenes/Block Parameters N-Channel MOSFET.png  used on input line 92.
@@ -1416,16 +1630,36 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [32 <./Imagenes/Block Parameters N-Channel MOSFET.png>]
 Cap\'{\i }tulo 5.
-<Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png, id=205, 677.4108pt x 442.2924pt>
+<Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png, id=178, 860.4948pt x 604.1772pt>
 File: Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png Graphic file (type png)
 <use Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png>
 Package pdftex.def Info: Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png  used on input line 11.
-(pdftex.def)             Requested size: 218.51521pt x 142.67026pt.
-<Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png, id=206, 669.2202pt x 439.4016pt>
+(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
+<Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png, id=179, 860.4948pt x 604.1772pt>
 File: Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png Graphic file (type png)
 <use Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png>
 Package pdftex.def Info: Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png  used on input line 18.
-(pdftex.def)             Requested size: 218.51521pt x 143.47429pt.
+(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
+<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=180, 860.4948pt x 604.1772pt>
+File: Imagenes/N-Channel MOSFET Turn On Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET Turn On Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 30.
+(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
+<Imagenes/AN2017-46 Turn On Waveform.png, id=181, 422.32782pt x 316.93407pt>
+File: Imagenes/AN2017-46 Turn On Waveform.png Graphic file (type png)
+<use Imagenes/AN2017-46 Turn On Waveform.png>
+Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 37.
+(pdftex.def)             Requested size: 218.51521pt x 163.98453pt.
+<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=182, 860.4948pt x 604.1772pt>
+File: Imagenes/N-Channel MOSFET Turn Off Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET Turn Off Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 44.
+(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
+<Imagenes/AN2017-46 Turn Off Waveform.png, id=183, 816.80156pt x 608.2725pt>
+File: Imagenes/AN2017-46 Turn Off Waveform.png Graphic file (type png)
+<use Imagenes/AN2017-46 Turn Off Waveform.png>
+Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 51.
+(pdftex.def)             Requested size: 218.51521pt x 162.72289pt.
 ) (./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1436,7 +1670,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 [33
 
- <./Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png (PNG copy)> <./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png (PNG copy)>]
+]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
@@ -1447,10 +1681,53 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[34
+[34 <./Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png (PNG copy)> <./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn On Waveform.png (PNG copy)> <./Imagenes/AN2017-46 Turn On Waveform.png> <./Imagenes/N-Channel MOSFET Turn Off Waveform.png (PNG copy)> <./Imagenes/AN2017-46 Turn Off Waveform.png>]
+Cap\'{\i }tulo 6.
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[35
 
 ]
-Cap\'{\i }tulo 6.
+Package acronym Info: Label `acro:IEC' newly defined as it shall be overridden
+although it is yet undefined on input line 26.
+Package acronym Info: Label `acro:ODS' newly defined as it shall be overridden
+although it is yet undefined on input line 34.
+LaTeX Info: Redefining \. on input line 38.
+LaTeX Info: Redefining \% on input line 38.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[36]
+<Imagenes/ODS 7.png, id=198, 722.7pt x 722.7pt>
+File: Imagenes/ODS 7.png Graphic file (type png)
+<use Imagenes/ODS 7.png>
+Package pdftex.def Info: Imagenes/ODS 7.png  used on input line 45.
+(pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
+<Imagenes/ODS 9.png, id=199, 722.7pt x 722.7pt>
+File: Imagenes/ODS 9.png Graphic file (type png)
+<use Imagenes/ODS 9.png>
+Package pdftex.def Info: Imagenes/ODS 9.png  used on input line 47.
+(pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
+<Imagenes/ODS 11.png, id=200, 722.7pt x 722.7pt>
+File: Imagenes/ODS 11.png Graphic file (type png)
+<use Imagenes/ODS 11.png>
+Package pdftex.def Info: Imagenes/ODS 11.png  used on input line 49.
+(pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
+<Imagenes/ODS 13.png, id=201, 722.7pt x 722.7pt>
+File: Imagenes/ODS 13.png Graphic file (type png)
+<use Imagenes/ODS 13.png>
+Package pdftex.def Info: Imagenes/ODS 13.png  used on input line 51.
+(pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
 ) (./Capitulos/Capitulo 7 - Gestión del Proyecto.tex
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
@@ -1459,30 +1736,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[35]
-LaTeX Info: Redefining \. on input line 1.
-LaTeX Info: Redefining \% on input line 1.
-
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[36
-
-]
-Cap\'{\i }tulo 7.
-) (./Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[37]
+[37 <./Imagenes/ODS 7.png> <./Imagenes/ODS 9.png> <./Imagenes/ODS 11.png> <./Imagenes/ODS 13.png>]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
@@ -1496,6 +1750,84 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 [38
 
 ]
+Cap\'{\i }tulo 7.
+Package acronym Info: Label `acro:EDT' newly defined as it shall be overridden
+although it is yet undefined on input line 5.
+
+Overfull \hbox (0.41533pt too wide) in paragraph at lines 11--12
+[]\OT1/cmr/bx/n/12 Recopilaci^^Son de da-tos del fa-bri-can-te. \OT1/cmr/m/n/12 B^^Susque-da de la do-cu-men-ta-ci^^Son del IM828-
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[39]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 118.
+LaTeX Info: Redefining \% on input line 118.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[40]
+Package acronym Info: Label `acro:IEEE' newly defined as it shall be overridden
+although it is yet undefined on input line 119.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[41]
+Package acronym Info: Label `acro:ECTS' newly defined as it shall be overridden
+although it is yet undefined on input line 152.
+) (./Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[42]
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[43]
+LaTeX Info: Redefining \. on input line 1.
+LaTeX Info: Redefining \% on input line 1.
+
+
+Package fancyhdr Warning: \headheight is too small (12.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+
+[44
+
+]
 Cap\'{\i }tulo 8.
 ))
 
@@ -1505,7 +1837,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[39] (./Documentos/Bibliografia.tex)
+[45] (./Documentos/Bibliografia.tex)
 
 Package fancyhdr Warning: \headheight is too small (12.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1513,7 +1845,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[40
+[46
 
 ]
 
@@ -1523,9 +1855,14 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[41]
+[47]
 Overfull \hbox (13.23245pt too wide) in paragraph at lines 22--22
 []\OT1/cmr/m/n/12 MathWorks. \OT1/cmr/m/it/12 Choo-se Blocks to Mo-del Se-mi-con-duc-tor De-vi-ces\OT1/cmr/m/n/12 . $\OT1/cmtt/m/n/12 https : / / es . mathworks .
+ []
+
+
+Overfull \hbox (16.97243pt too wide) in paragraph at lines 22--22
+\OT1/cmtt/m/n/12 https : / / www . un . org / sustainabledevelopment / news / communications -[] material/$\OT1/cmr/m/n/12 . 
  []
 
 
@@ -1542,7 +1879,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[42]
+[48]
 Overfull \hbox (11.3783pt too wide) in paragraph at lines 22--22
 []\OT1/cmr/m/n/12 Zheng Zhang et al. ``The High-Voltage In-te-lli-gent Po-wer Mo-du-le with Series-Connected
  []
@@ -1554,7 +1891,7 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
 
-[43] (./main.aux
+[49] (./main.aux
 LaTeX Info: Redefining \sptext on input line 11.
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
@@ -1571,23 +1908,26 @@ LaTeX Font Warning: Size substitutions with differences
 
 LaTeX Warning: There were undefined references.
 
+
+LaTeX Warning: There were multiply-defined labels.
+
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 20300 strings out of 467168
- 376225 string characters out of 5413705
- 1330924 words of memory out of 5000000
- 49263 multiletter control sequences out of 15000+600000
- 637232 words of font info for 72 fonts, out of 8000000 for 9000
+ 32910 strings out of 467168
+ 661193 string characters out of 5413705
+ 1592833 words of memory out of 5000000
+ 61628 multiletter control sequences out of 15000+600000
+ 638558 words of font info for 76 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 88i,17n,134p,1279b,3164s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb>
-Output written on main.pdf (51 pages, 4018737 bytes).
+ 104i,12n,134p,1279b,3164s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb>
+Output written on main.pdf (55 pages, 4468367 bytes).
 PDF statistics:
- 327 PDF objects out of 1000 (max. 8388607)
- 190 compressed objects within 2 object streams
+ 343 PDF objects out of 1000 (max. 8388607)
+ 192 compressed objects within 2 object streams
  0 named destinations out of 1000 (max. 500000)
- 121 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 158 words of extra memory for PDF output out of 10000 (max. 10000000)
 

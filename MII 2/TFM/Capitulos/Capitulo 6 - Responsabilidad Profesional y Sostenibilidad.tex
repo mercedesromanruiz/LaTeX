@@ -1,6 +1,56 @@
 \chapter{Responsabilidad profesional y sostenibilidad}
-\section{Evolución de impactos (social, económico y medioambiental)}
+\section{Evaluación de impactos (social, económico y medioambiental)}
+
+En este trabajo se modela en Simulink el \ac{MOSFET} de \ac{SiC} del módulo IM828-XCC y se comparan los modelos obtenidos con las curvas del fabricante. Aunque todo el desarrollo se ha realizado mediante simulación, sin fabricar ni ensayar ningún equipo, sus resultados pueden contribuir al diseño de convertidores de potencia y accionamientos eléctricos con mejores prestaciones.
+
+Además del ámbito universitario, los resultados pueden ser de interés para quienes diseñan convertidores y accionamientos eléctricos: fabricantes de semiconductores y de equipos de electrónica de potencia, ingenieros de control y empresas de sectores como la automoción, el ferrocarril, la aeronáutica o las energías renovables. En todos ellos, los dispositivos de \ac{SiC} se están abriendo paso gracias a sus menores pérdidas.
+
+En el ámbito social, el trabajo puede tener tres efectos principales:
+
+\begin{itemize}
+    \item \textbf{Valor formativo.} Todo el proceso, desde la obtención de los datos de las hojas del fabricante hasta la validación de los modelos, queda documentado y puede repetirse, por lo que resulta útil para otros estudiantes que se inicien en la electrónica de potencia. Los modelos pueden aprovecharse también en trabajos posteriores o como punto de partida de unos ensayos experimentales.
+    \item \textbf{Difusión de una tecnología reciente.} Disponer de modelos que pueden integrarse fácilmente en Simulink facilita el uso de los \acs{MOSFET} de \ac{SiC} en el diseño de convertidores, una tecnología cada vez más presente en aplicaciones de alta potencia.
+    \item \textbf{Apoyo a la electrificación.} Unos convertidores más eficientes y fiables mejoran las prestaciones del vehículo eléctrico, la tracción ferroviaria o la maquinaria industrial frente a las alternativas de combustión, lo que contribuye a los objetivos de reducción de emisiones de la Unión Europea.
+\end{itemize}
+
+En el plano económico, la simulación permite estudiar el comportamiento del dispositivo y descartar diseños antes de fabricar ningún prototipo, con el consiguiente ahorro de componentes, horas de ensayo y uso de equipos de medida. Además, como los modelos se han obtenido únicamente a partir de la información pública del fabricante y con un programa de uso muy extendido, pueden reutilizarse en otros simuladores sin coste adicional.
+
+En cuanto al medio ambiente, los efectos directos del trabajo se limitan al consumo eléctrico del ordenador empleado y a los recursos necesarios para su fabricación. Al final de su vida útil, el equipo deberá depositarse en un punto de recogida de residuos electrónicos para que sus componentes puedan reciclarse.
+
+Por otro lado, frente a una validación puramente experimental, la simulación evita fabricar placas de ensayo, convertidores y bancos de pruebas y, con ello, los residuos y el consumo eléctrico asociados a los ensayos. Además, permite repetir cada prueba con distintos parámetros sin necesidad de material adicional.
 
 \section{Análisis de aspectos legales y éticos}
 
+Al ser un trabajo de simulación, no se han realizado ensayos ni se han manipulado tensiones peligrosas, por lo que no le es de aplicación ninguna normativa de seguridad eléctrica. Si los modelos se utilizaran para diseñar un convertidor real, este sí tendría que cumplir las directivas europeas de baja tensión y de compatibilidad electromagnética, además de las normas de seguridad de los accionamientos eléctricos.
+
+Por otro lado, los datos que publica el fabricante en sus hojas de características se obtienen siguiendo las normas internacionales de medida de semiconductores, como la \ac{IEC}~60747-8 para los transistores de efecto de campo. Esto permite comparar los resultados de los modelos con los de otros dispositivos con un mismo criterio.
+
+En cuanto a los aspectos legales, MATLAB y Simulink se han utilizado con la licencia académica de la universidad, pensada para la docencia y la investigación. La documentación de Infineon y los artículos consultados en IEEE Xplore se han empleado respetando sus condiciones de uso y los derechos de autor, citando siempre su origen.
+
+Desde el punto de vista ético, los resultados se presentan tal y como se han obtenido, sin retocar los datos para mejorar el ajuste con las curvas del fabricante. También se han señalado los límites de los modelos: fuera del rango que cubren esas curvas, los valores obtenidos por extrapolación deben tomarse con prudencia, y convendría confirmarlos con ensayos antes de usarlos en un diseño real.
+
 \section{Contribución a los Objetivos de Desarrollo Sostenible (ODS)}
+
+El trabajo guarda relación con varios de los \ac{ODS} de la Agenda 2030 de las Naciones Unidas, que se muestran en la figura~\ref{fig: ODS}:
+
+\begin{itemize}
+    \item \textbf{ODS 7: Energía asequible y no contaminante.} Los \acs{MOSFET} de \ac{SiC} reducen las pérdidas de los convertidores, y disponer de modelos fiables permite aprovechar mejor sus ventajas en el diseño. De este modo, se reduce la energía que se pierde en la conversión, tanto en las instalaciones renovables como en los accionamientos.
+    \item \textbf{ODS 9: Industria, innovación e infraestructura.} El trabajo facilita que una tecnología de semiconductores reciente se incorpore al diseño de equipos industriales mediante herramientas de simulación de uso habitual.
+    \item \textbf{ODS 11: Ciudades y comunidades sostenibles.} Unos accionamientos más eficientes y fiables favorecen un transporte urbano eléctrico más limpio y menos ruidoso.
+    \item \textbf{ODS 13: Acción por el clima.} Al reducir el consumo de energía de los convertidores, se reducen de forma indirecta las emisiones de gases de efecto invernadero ligadas a la generación eléctrica.
+\end{itemize}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.22\textwidth]{Imagenes/ODS 7.png}
+    \hfill
+    \includegraphics[width=0.22\textwidth]{Imagenes/ODS 9.png}
+    \hfill
+    \includegraphics[width=0.22\textwidth]{Imagenes/ODS 11.png}
+    \hfill
+    \includegraphics[width=0.22\textwidth]{Imagenes/ODS 13.png}
+    \caption{Objetivos de Desarrollo Sostenible relacionados con el trabajo \cite{ONU_ODS}}
+    \label{fig: ODS}
+\end{figure}
+
+En resumen, aunque se trata de un trabajo de simulación, sus resultados contribuyen al diseño de convertidores y accionamientos más eficientes y fiables, con aplicación en sectores clave para la transición energética.

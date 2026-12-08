@@ -2,4 +2,216 @@
 
 \section{Planificación temporal (Diagrama de Gantt)}
 
+Para planificar el trabajo se han empleado dos herramientas habituales en la gestión de proyectos: la \ac{EDT} y el diagrama de Gantt.
+
+La \acs{EDT} divide el proyecto en seis fases, y cada una de ellas en tareas más concretas:
+
+\begin{enumerate}
+    \item \textbf{Estudio previo y revisión bibliográfica.} Estudio de los accionamientos eléctricos y de las máquinas multifásicas, que constituyen la aplicación final del trabajo, y revisión de la bibliografía sobre los \acs{MOSFET} de \ac{SiC}, su modelado y su encapsulado en módulos de potencia.
+    \item \textbf{Recopilación de datos del fabricante.} Búsqueda de la documentación del IM828-XCC y de los dispositivos de la misma tecnología (hojas de datos, notas de aplicación y modelos SPICE), así como de las herramientas de simulación con las que podían utilizarse.
+    \item \textbf{Modelado en Simulink.} Construcción de los primeros modelos de prueba y, a continuación, de los modelos del \acs{MOSFET} del IM828-XCC con los distintos bloques disponibles.
+    \item \textbf{Tratamiento de datos y validación.} Extracción de las curvas de las hojas de datos, tratamiento de los puntos obtenidos y comparación de los resultados de las simulaciones con las curvas del fabricante, tanto en régimen estático como en conmutación.
+    \item \textbf{Redacción de la memoria.} Definición de la estructura, redacción de los capítulos y revisión final del documento.
+    \item \textbf{Defensa.} Preparación de la presentación y ensayo de la defensa ante el tribunal.
+\end{enumerate}
+
+La figura~\ref{fig: EDT} recoge esta estructura en forma de esquema, que permite ver con mayor claridad las fases y sus tareas. Las tareas aparecen en un tono más claro que la fase a la que pertenecen.
+
+\begin{figure}
+    \centering
+    \begin{tikzpicture}[
+            raiz/.style={draw, line width=0.4pt, fill=azulTFM, text=white, font=\footnotesize\bfseries, inner sep=2mm},
+            fase/.style={draw, line width=0.4pt, fill=azulTFM, text=white, font=\scriptsize,
+                         align=center, minimum width=2.3cm, inner sep=1mm, minimum height=1.1cm},
+            tarea/.style={draw, line width=0.4pt, fill=azulTFM!15, font=\scriptsize,
+                          align=center, minimum width=1.95cm, inner sep=1mm, minimum height=0.95cm, anchor=west},
+            linea/.style={line width=0.4pt},
+        ]
+        % Nodo raíz
+        \node[raiz] (r) at (0,0) {Trabajo Fin de Máster};
+        % Fases
+        \foreach \f/\texto in {
+                0/{1. Estudio previo\\y revisión\\bibliográfica},
+                1/{2. Recopilación\\de datos del\\fabricante},
+                2/{3. Modelado\\en Simulink},
+                3/{4. Tratamiento\\de datos y\\validación},
+                4/{5. Redacción\\de la memoria},
+                5/{6. Defensa}} {
+            \node[fase] (f\f) at ({(\f-2.5)*2.65}, -1.8) {\texto};
+            \draw[linea] (r.south) -- ++(0,-0.45) -| (f\f.north);
+        }
+        % Tareas: fase / posición / texto
+        \foreach \f/\t/\texto in {
+                0/1/{Accionamientos\\y máquinas\\multifásicas},
+                0/2/{MOSFET\\de SiC y su\\modelado},
+                0/3/{Módulos IPM\\y el\\IM828-XCC},
+                1/1/{Hojas de\\datos y notas\\de aplicación},
+                1/2/{Modelos\\SPICE de\\Infineon},
+                1/3/{Herramientas\\de simulación},
+                2/1/{Modelos\\de prueba},
+                2/2/{MOSFET\\(Ideal,\\Switching)},
+                2/3/{N-Channel\\MOSFET},
+                2/4/{Modelo\\SPICE},
+                3/1/{Extracción de\\las curvas},
+                3/2/{Tratamiento\\de los datos},
+                3/3/{Validación\\estática},
+                3/4/{Validación\\dinámica},
+                4/1/{Estructura\\e índice},
+                4/2/{Redacción\\de capítulos},
+                4/3/{Revisión\\final},
+                5/1/{Presentación},
+                5/2/{Ensayo de\\la defensa}} {
+            \node[tarea] (t\f\t) at ({(\f-2.5)*2.65-0.8}, {-3.45-1.3*(\t-1)}) {\texto};
+            \draw[linea] ({(\f-2.5)*2.65-1.0}, -2.35) |- (t\f\t.west);
+        }
+    \end{tikzpicture}
+    \caption{Estructura de descomposición del trabajo}
+    \label{fig: EDT}
+\end{figure}
+
+A partir de la \acs{EDT} se ha elaborado el diagrama de Gantt de la figura~\ref{fig: Gantt}, que sitúa cada tarea en el tiempo entre septiembre de 2025 y febrero de 2027. Este diagrama muestra qué tareas se solapan y cómo se ha repartido el tiempo disponible. Los rombos marcan la entrega de la memoria, el 1 de febrero de 2027, y la defensa, prevista para la última semana de ese mes.
+
+\begin{figure}
+    \centering
+    \begin{ganttchart}[
+            time slot format=isodate-yearmonth,
+            time slot unit=month,
+            x unit=6.5mm, y unit chart=6.5mm, y unit title=5mm,
+            canvas/.append style={draw=black, line width=0.4pt},
+            hgrid=false,
+            vgrid={*1{black!25, dotted}},
+            title/.append style={draw=black, fill=none},
+            title label font=\scriptsize, title label node/.append style={inner sep=0pt},
+            bar label font=\footnotesize,
+            milestone label font=\footnotesize\upshape,
+            bar/.append style={fill=azulTFM, draw=black, line width=0.4pt},
+            bar height=0.55,
+            milestone/.append style={fill=black},
+            milestone height=0.55,
+        ]{2025-09}{2027-02}
+        \gantttitle{2025}{4} \gantttitle{2026}{12} \gantttitle{2027}{2} \\
+        \gantttitle{Sep}{1} \gantttitle{Oct}{1} \gantttitle{Nov}{1} \gantttitle{Dic}{1} \gantttitle{Ene}{1} \gantttitle{Feb}{1} \gantttitle{Mar}{1} \gantttitle{Abr}{1} \gantttitle{May}{1} \gantttitle{Jun}{1} \gantttitle{Jul}{1} \gantttitle{Ago}{1} \gantttitle{Sep}{1} \gantttitle{Oct}{1} \gantttitle{Nov}{1} \gantttitle{Dic}{1} \gantttitle{Ene}{1} \gantttitle{Feb}{1} \\
+        \ganttbar{Estudio previo}{2025-09}{2026-01} \\
+        \ganttbar{Revisión bibliográfica}{2026-02}{2026-04} \\
+        \ganttbar{Recopilación de datos}{2026-03}{2026-08} \\
+        \ganttbar{Modelos de prueba}{2026-02}{2026-03} \\
+        \ganttbar{Modelado del MOSFET}{2026-09}{2026-10} \\
+        \ganttbar{Tratamiento y validación}{2026-10}{2026-12} \\
+        \ganttbar{Redacción de la memoria}{2026-10}{2027-01} \\
+        \ganttmilestone[milestone left shift=0.75, milestone right shift=0.25]{Entrega de la memoria}{2027-01} \\
+        \ganttbar{Preparación de la defensa}{2027-02}{2027-02} \\
+        \ganttmilestone[milestone left shift=0.4, milestone right shift=-0.1]{Defensa}{2027-02}
+    \end{ganttchart}
+    \caption{Diagrama de Gantt del proyecto}
+    \label{fig: Gantt}
+\end{figure}
+
+Durante los primeros meses se estudiaron los accionamientos eléctricos y las máquinas multifásicas. A continuación se revisó la bibliografía sobre el modelado de \acs{MOSFET} de \ac{SiC} y, en paralelo, se construyeron los primeros modelos en Simulink con un dispositivo de prueba, lo que permitió familiarizarse con los bloques disponibles antes de abordar el dispositivo objeto de estudio.
+
+La recopilación de datos y modelos del fabricante fue la fase más larga. Al tratarse de un componente relativamente reciente, la información disponible era escasa y cambiaba con frecuencia, por lo que fue necesario revisar periódicamente la web de Infineon a lo largo de todo el proyecto. Buena parte de esta información se encontró, además, siguiendo las referencias de los propios documentos: a partir de los publicados junto al módulo se localizaron otros con datos más útiles para el modelado. Por otro lado, parte del tiempo se dedicó a vías que finalmente no dieron resultado. Se solicitó información directamente a Infineon, sin obtener respuesta, y se tramitó la licencia académica de PLECS, ya que el único modelo del componente que ofrecía el fabricante estaba en ese formato. Sin embargo, este modelo resultó ser demasiado simple para los objetivos del trabajo. Una vez reunida la documentación, se modeló el \acs{MOSFET} del IM828-XCC y se trataron los datos extraídos de las gráficas para validar los modelos.
+
+La redacción de la memoria se solapó con estas dos últimas fases, de modo que cada capítulo pudo escribirse a medida que se obtenían los resultados correspondientes. A lo largo de todo el proyecto se mantuvieron reuniones periódicas de seguimiento con el tutor, presenciales y por videoconferencia, en las que se revisaron los avances y se fijaron los siguientes pasos.
+
 \section{Presupuesto y evaluación de costes de ingeniería}
+
+Aunque este trabajo no busca un beneficio económico, su desarrollo implica unos costes. A continuación se estiman de forma orientativa, agrupados en tres partidas: herramientas y medios materiales, recursos humanos y consumo energético.
+
+\textbf{Herramientas y medios materiales.} La mayor parte del software empleado no ha supuesto ningún coste: MATLAB y Simulink se han usado con la licencia académica de la universidad, y la memoria se ha escrito en \LaTeX, que es software libre. Los artículos se han consultado en IEEE Xplore gracias a la suscripción de la universidad y a la cuota de miembro estudiante del \ac{IEEE} de la alumna, que es la única que se imputa al proyecto.
+
+Como equipo se ha utilizado un ordenador portátil personal, un ASUS ZenBook 13 OLED (UX325EA) comprado en junio de 2023 por 699 euros. Se considera una vida útil de cinco años, equivalente a unas 8800 horas de uso, y se imputa al proyecto la parte correspondiente a las 360 horas de trabajo:
+
+\begin{equation}
+    C_{\text{ordenador}} = 699 \cdot \frac{360}{8800} = 28{,}60~\text{\texteuro}
+\end{equation}
+
+La tabla~\ref{tab: Coste medios materiales} resume los costes de esta partida.
+
+\begin{table}[H]
+    \centering
+    \caption{Coste de herramientas y medios materiales}
+    \label{tab: Coste medios materiales}
+    \begin{tabular}{| l | c | c |}
+        \hline
+        \textbf{Concepto} & \textbf{Coste (\texteuro)} & \textbf{Imputado (\texteuro)} \\
+        \hline
+        Ordenador portátil & 699,00 & 28,60 \\
+        \hline
+        MATLAB y Simulink (licencia académica) & 0,00 & 0,00 \\
+        \hline
+        \LaTeX{} (software libre) & 0,00 & 0,00 \\
+        \hline
+        IEEE Xplore (suscripción de la universidad) & 0,00 & 0,00 \\
+        \hline
+        Cuota de miembro estudiante del \acs{IEEE} & 23,20 & 23,20 \\
+        \hline
+        \textbf{Total} & & \textbf{51,80} \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\textbf{Recursos humanos.} El trabajo corresponde a 12 créditos \ac{ECTS}. Con la equivalencia habitual de 30 horas por crédito, la dedicación estimada es de 360 horas. Se ha tomado un coste orientativo de 15~\texteuro/h para la alumna y de 40~\texteuro/h para el tutor, cuya dedicación se estima en un 10~\% de la de la alumna. La tabla~\ref{tab: Coste recursos humanos} recoge el resultado.
+
+\begin{table}[H]
+    \centering
+    \caption{Coste de recursos humanos}
+    \label{tab: Coste recursos humanos}
+    \begin{tabular}{| l | c | c | c |}
+        \hline
+        \textbf{Concepto} & \textbf{Horas} & \textbf{Coste horario (\texteuro/h)} & \textbf{Coste (\texteuro)} \\
+        \hline
+        Alumna & 360 & 15 & 5400,00 \\
+        \hline
+        Tutor & 36 & 40 & 1440,00 \\
+        \hline
+        \textbf{Total} & & & \textbf{6840,00} \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\textbf{Consumo energético.} Para estimar el consumo se ha tomado una potencia media del ordenador de 20~W, un valor intermedio entre los 6~W que consume en reposo y los 31~W a plena carga, ya que el trabajo ha combinado la redacción con las simulaciones. Para las 360 horas de trabajo, la energía consumida es:
+
+\begin{equation}
+    E = 0{,}02 \cdot 360 = 7{,}2~\text{kWh}
+\end{equation}
+
+Con un precio medio de la electricidad de 0,20~\texteuro/kWh, su coste resulta:
+
+\begin{equation}
+    C_{\text{energía}} = 7{,}2 \cdot 0{,}20 = 1{,}44~\text{\texteuro}
+\end{equation}
+
+\begin{table}[H]
+    \centering
+    \caption{Coste del consumo energético}
+    \label{tab: Coste consumo energetico}
+    \begin{tabular}{| l | c | c |}
+        \hline
+        \textbf{Concepto} & \textbf{Valor} & \textbf{Coste (\texteuro)} \\
+        \hline
+        Consumo energético & 7,2~kWh & 1,44 \\
+        \hline
+        \textbf{Total} & & \textbf{1,44} \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\textbf{Resumen del presupuesto.} La tabla~\ref{tab: Resumen presupuesto} reúne las tres partidas. El coste total estimado del proyecto asciende a 6893,24 euros, de los que casi todo corresponde a recursos humanos, lo que es habitual en un trabajo de simulación en el que no se adquieren equipos específicos.
+
+\begin{table}[H]
+    \centering
+    \caption{Resumen del presupuesto}
+    \label{tab: Resumen presupuesto}
+    \begin{tabular}{| l | c |}
+        \hline
+        \textbf{Partida} & \textbf{Coste (\texteuro)} \\
+        \hline
+        Herramientas y medios materiales & 51,80 \\
+        \hline
+        Recursos humanos & 6840,00 \\
+        \hline
+        Consumo energético & 1,44 \\
+        \hline
+        \textbf{Total} & \textbf{6893,24} \\
+        \hline
+    \end{tabular}
+\end{table}

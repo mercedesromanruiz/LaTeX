@@ -191,6 +191,127 @@ INPUT c:/texlive/2026/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/l3packages/l3keys2e/l3keys2e.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex
 INPUT c:/texlive/2026/texmf-dist/tex/latex/lipsum/lipsum.ltd.tex
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgfgantt/pgfgantt.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgfgantt/pgfgantt.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/frontendlayer/tikz.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgf.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfrcs.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-common.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfutil-latex.def
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfrcs.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/pgf.revision.tex
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/basiclayer/pgfcore.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/systemlayer/pgfsys.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgf.cfg
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-pdftex.def
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcore.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathutil.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathparser.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.trigonometric.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.random.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.comparison.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.base.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.round.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfunctions.integerarithmetics.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathcalc.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmathfloat.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfint.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransformations.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorequick.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcoretransparency.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleshapes.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmoduleplot.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/compatibility/pgfcomp-version-1-18.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgffor.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfkeys.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfkeys.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/math/pgfmath.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/math/pgfmath.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgffor.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryplothandlers.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/modules/pgfmodulematrix.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarytopaths.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryarrows.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryarrows.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibraryarrows.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarybackgrounds.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarybackgrounds.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarycalc.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypatterns.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypatterns.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibrarypatterns.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/pgflibrarypatterns.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibrarypositioning.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryshapes.geometric.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibraryshapes.geometric.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.geometric.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/libraries/shapes/pgflibraryshapes.geometric.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfcalendar.sty
+INPUT c:/texlive/2026/texmf-dist/tex/latex/pgf/utilities/pgfcalendar.sty
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfcalendar.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfcalendar.code.tex
+INPUT c:/texlive/2026/texmf-dist/tex/generic/pgf/utilities/pgfcalendar.code.tex
 INPUT ./Paquetes y Variables/Variables.tex
 INPUT ./Paquetes y Variables/Variables.tex
 INPUT Paquetes y Variables/Variables.tex
@@ -224,18 +345,6 @@ INPUT ./main.bbl
 INPUT ./main.bbl
 INPUT ./main.bbl
 INPUT main.bbl
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-OUTPUT main.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
-INPUT ./Documentos/Portada.pdf
 INPUT ./Documentos/Terminos.tex
 INPUT ./Documentos/Terminos.tex
 INPUT Documentos/Terminos.tex
@@ -245,6 +354,7 @@ INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx12.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbxti10.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmti12.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmcsc10.tfm
+OUTPUT main.pdf
 INPUT c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr8.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr6.tfm
@@ -414,12 +524,56 @@ INPUT ./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics
 INPUT ./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png
 INPUT ./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png
 INPUT ./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png
+INPUT ./Imagenes/N-Channel MOSFET Turn On Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn On Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn On Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn On Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn On Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn Off Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn Off Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn Off Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn Off Waveform.png
+INPUT ./Imagenes/N-Channel MOSFET Turn Off Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn Off Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn Off Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn Off Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn Off Waveform.png
+INPUT ./Imagenes/AN2017-46 Turn Off Waveform.png
 INPUT ./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
 INPUT ./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
 INPUT Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
+INPUT ./Imagenes/ODS 7.png
+INPUT ./Imagenes/ODS 7.png
+INPUT ./Imagenes/ODS 7.png
+INPUT ./Imagenes/ODS 7.png
+INPUT ./Imagenes/ODS 7.png
+INPUT ./Imagenes/ODS 9.png
+INPUT ./Imagenes/ODS 9.png
+INPUT ./Imagenes/ODS 9.png
+INPUT ./Imagenes/ODS 9.png
+INPUT ./Imagenes/ODS 9.png
+INPUT ./Imagenes/ODS 11.png
+INPUT ./Imagenes/ODS 11.png
+INPUT ./Imagenes/ODS 11.png
+INPUT ./Imagenes/ODS 11.png
+INPUT ./Imagenes/ODS 11.png
+INPUT ./Imagenes/ODS 13.png
+INPUT ./Imagenes/ODS 13.png
+INPUT ./Imagenes/ODS 13.png
+INPUT ./Imagenes/ODS 13.png
+INPUT ./Imagenes/ODS 13.png
 INPUT ./Capitulos/Capitulo 7 - Gestión del Proyecto.tex
 INPUT ./Capitulos/Capitulo 7 - Gestión del Proyecto.tex
 INPUT Capitulos/Capitulo 7 - Gestión del Proyecto.tex
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmbx10.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm0800.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm0600.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcbx1200.tfm
 INPUT ./Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex
 INPUT ./Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex
 INPUT Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex
@@ -434,6 +588,7 @@ INPUT ./Documentos/Indices.aux
 INPUT Documentos/Indices.aux
 INPUT main.run.xml
 OUTPUT main.run.xml
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmbxti10.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb
@@ -450,6 +605,7 @@ INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmti12.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmtt12.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb
