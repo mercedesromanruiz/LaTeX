@@ -10,12 +10,23 @@
 \usepackage{titlesec}
 \usepackage{pdfpages}
 \usepackage[top = 25mm, bottom = 25mm, right = 25mm, left = 25mm]{geometry}
+\usepackage[T1]{fontenc}
 \usepackage[spanish, es-tabla]{babel}
 
 \usepackage[backend=biber, style=numeric]{biblatex}
 \addbibresource{bibliografia.bib}
 
 \usepackage{matlab-prettifier}
+\lstset{
+  inputencoding=utf8,
+  extendedchars=true,
+  literate=
+    {á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1
+    {Á}{{\'A}}1 {É}{{\'E}}1 {Í}{{\'I}}1 {Ó}{{\'O}}1 {Ú}{{\'U}}1 {Ñ}{{\~N}}1
+    {º}{{\textordmasculine}}1 {°}{{\textdegree}}1
+}
+
+\setlength{\emergencystretch}{3em}
 
 \usepackage{lipsum}
 

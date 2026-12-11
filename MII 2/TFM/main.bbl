@@ -251,6 +251,13 @@
       \field{journaltitle}{https://www.infineon.com/part/IM828-XCC}
       \field{title}{IM828-XCC - Intelligent power modules (IPM) | Infineon Technologies}
     \endentry
+    \entry{infineonIMZ120R045M1}{misc}{}{}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{https://www.infineon.com/part/IMZ120R045M1}
+      \field{title}{IMZ120R045M1 - Silicon carbide MOSFET discretes | Infineon Technologies}
+    \endentry
     \entry{infineonAN2017-46}{report}{}{}
       \name{author}{1}{}{%
         {{hash=8aea662ff77fef4f35191d192d1b1114}{%
@@ -885,7 +892,7 @@
       \field{howpublished}{\url{https://www.mathworks.com/solutions/power-electronics/circuit-design.html}}
       \field{title}{Power Electronics Circuit Design with {MATLAB} and {Simscape Electrical}}
     \endentry
-    \entry{MathWorks_SimscapeElectrical}{misc}{}{}
+    \entry{MathWorks_SiCMOSFETSPICE}{misc}{}{}
       \name{author}{1}{}{%
         {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
            family={{The MathWorks, Inc.}},
@@ -900,6 +907,28 @@
       \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
       \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
       \field{extraname}{6}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://www.mathworks.com/help/sps/ug/sic-mosfet-tabulated.html}}
+      \field{title}{{SiC MOSFET Parameterization Using Simulation Results from SPICE}: Simscape Electrical Documentation}
+    \endentry
+    \entry{MathWorks_SimscapeElectrical}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=f7e77d254db6886d60f16d8cc7d84ee7}{%
+           family={{The MathWorks, Inc.}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{fullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{bibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorbibnamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
+      \field{extraname}{7}
       \field{sortinit}{T}
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{labelnamesource}{author}
@@ -921,7 +950,7 @@
       \strng{authornamehash}{f7e77d254db6886d60f16d8cc7d84ee7}
       \strng{authorfullhash}{f7e77d254db6886d60f16d8cc7d84ee7}
       \strng{authorfullhashraw}{f7e77d254db6886d60f16d8cc7d84ee7}
-      \field{extraname}{7}
+      \field{extraname}{8}
       \field{sortinit}{T}
       \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
       \field{labelnamesource}{author}

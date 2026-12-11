@@ -2467,8 +2467,10 @@
     <bcf:citekey order="107" intorder="1">MathWorks_NChannelMOSFET</bcf:citekey>
     <bcf:citekey order="108" intorder="1">infineonAN2017-46</bcf:citekey>
     <bcf:citekey order="109" intorder="1">MathWorks_GraphDataExtractor</bcf:citekey>
-    <bcf:citekey order="110" intorder="1">ONU_ODS</bcf:citekey>
-    <bcf:citekey order="111" intorder="1">ONU_ODS</bcf:citekey>
+    <bcf:citekey order="110" intorder="1">infineonIMZ120R045M1</bcf:citekey>
+    <bcf:citekey order="111" intorder="1">MathWorks_SiCMOSFETSPICE</bcf:citekey>
+    <bcf:citekey order="112" intorder="1">ONU_ODS</bcf:citekey>
+    <bcf:citekey order="113" intorder="1">ONU_ODS</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="nty">

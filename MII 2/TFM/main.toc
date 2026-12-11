@@ -20,18 +20,19 @@
 \contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{27}{}%
 \contentsline {section}{\numberline {4.1}Bloque MOSFET (Ideal, Switching) con puerto térmico}{27}{}%
 \contentsline {section}{\numberline {4.2}N-Channel MOSFET}{29}{}%
-\contentsline {section}{\numberline {4.3}SPICE NMOS}{32}{}%
-\contentsline {subsection}{\numberline {4.3.1}Infineon SPICE MOSFET model}{32}{}%
-\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{33}{}%
-\contentsline {section}{\numberline {5.1}MOSFET (Ideal, Switching)}{33}{}%
-\contentsline {section}{\numberline {5.2}N-Channel MOSFET}{33}{}%
-\contentsline {section}{\numberline {5.3}SPICE}{33}{}%
-\contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{35}{}%
-\contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{35}{}%
-\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{36}{}%
-\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{36}{}%
-\contentsline {chapter}{\numberline {7}Gestión del proyecto}{39}{}%
-\contentsline {section}{\numberline {7.1}Planificación temporal (Diagrama de Gantt)}{39}{}%
-\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{41}{}%
-\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{45}{}%
-\contentsline {chapter}{Bibliografía}{46}{}%
+\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{31}{}%
+\contentsline {subsection}{\numberline {4.2.2}Parametrización a partir del modelo SPICE del fabricante}{32}{}%
+\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{35}{}%
+\contentsline {section}{\numberline {5.1}MOSFET (Ideal, Switching)}{35}{}%
+\contentsline {section}{\numberline {5.2}N-Channel MOSFET}{35}{}%
+\contentsline {section}{\numberline {5.3}SPICE}{35}{}%
+\contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{39}{}%
+\contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{39}{}%
+\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{40}{}%
+\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{40}{}%
+\contentsline {chapter}{\numberline {7}Gestión del proyecto}{43}{}%
+\contentsline {section}{\numberline {7.1}Planificación temporal}{43}{}%
+\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{45}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{49}{}%
+\contentsline {chapter}{Bibliografía}{50}{}%
+\contentsline {chapter}{\numberline {A}Código de tratamiento de datos}{55}{}%
