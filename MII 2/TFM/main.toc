@@ -2,37 +2,36 @@
 \contentsline {chapter}{\numberline {1}Introducción}{7}{}%
 \contentsline {section}{\numberline {1.1}Antecedentes y motivación}{7}{}%
 \contentsline {section}{\numberline {1.2}Objetivos del trabajo}{8}{}%
-\contentsline {section}{\numberline {1.3}Metodología y estructura de la memoria}{8}{}%
-\contentsline {chapter}{\numberline {2}Estado del arte}{9}{}%
-\contentsline {section}{\numberline {2.1}Evolución de los inversores}{9}{}%
-\contentsline {section}{\numberline {2.2}Tecnologías de semiconductores}{10}{}%
-\contentsline {subsection}{\numberline {2.2.1}Transistor MOSFET}{11}{}%
-\contentsline {section}{\numberline {2.3}El MOSFET de SiC}{12}{}%
-\contentsline {subsection}{\numberline {2.3.1}Propiedades del carburo de silicio}{12}{}%
-\contentsline {subsection}{\numberline {2.3.2}Ventajas e inconvenientes}{13}{}%
-\contentsline {subsection}{\numberline {2.3.3}Estructura del dispositivo}{13}{}%
-\contentsline {subsection}{\numberline {2.3.4}Aplicaciones}{14}{}%
-\contentsline {section}{\numberline {2.4}Módulos inteligentes de potencia (IPM)}{14}{}%
-\contentsline {chapter}{\numberline {3}Entorno de simulación y objeto de estudio}{17}{}%
-\contentsline {section}{\numberline {3.1}MOSFET CoolSiC de 1200~V}{17}{}%
-\contentsline {section}{\numberline {3.2}Especificaciones y parámetros del módulo IM828-XCC}{21}{}%
-\contentsline {section}{\numberline {3.3}Software de simulación: Simulink}{24}{}%
-\contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{27}{}%
-\contentsline {section}{\numberline {4.1}Bloque MOSFET (Ideal, Switching) con puerto térmico}{27}{}%
-\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{29}{}%
-\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{31}{}%
-\contentsline {subsection}{\numberline {4.2.2}Parametrización a partir del modelo SPICE del fabricante}{32}{}%
-\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{35}{}%
-\contentsline {section}{\numberline {5.1}MOSFET (Ideal, Switching)}{35}{}%
-\contentsline {section}{\numberline {5.2}N-Channel MOSFET}{35}{}%
-\contentsline {section}{\numberline {5.3}SPICE}{35}{}%
-\contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{39}{}%
-\contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{39}{}%
-\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{40}{}%
-\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{40}{}%
-\contentsline {chapter}{\numberline {7}Gestión del proyecto}{43}{}%
-\contentsline {section}{\numberline {7.1}Planificación temporal}{43}{}%
-\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{45}{}%
-\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{49}{}%
-\contentsline {chapter}{Bibliografía}{50}{}%
-\contentsline {chapter}{\numberline {A}Código de tratamiento de datos}{55}{}%
+\contentsline {section}{\numberline {1.3}Metodología y estructura de la memoria}{9}{}%
+\contentsline {chapter}{\numberline {2}Estado del arte}{11}{}%
+\contentsline {section}{\numberline {2.1}Evolución de los inversores}{11}{}%
+\contentsline {section}{\numberline {2.2}Tecnologías de semiconductores}{12}{}%
+\contentsline {subsection}{\numberline {2.2.1}Transistor MOSFET}{13}{}%
+\contentsline {section}{\numberline {2.3}El MOSFET de SiC}{14}{}%
+\contentsline {subsection}{\numberline {2.3.1}Propiedades del carburo de silicio}{14}{}%
+\contentsline {subsection}{\numberline {2.3.2}Ventajas e inconvenientes}{15}{}%
+\contentsline {subsection}{\numberline {2.3.3}Estructura del dispositivo}{15}{}%
+\contentsline {subsection}{\numberline {2.3.4}Aplicaciones}{16}{}%
+\contentsline {section}{\numberline {2.4}Módulos inteligentes de potencia (IPM)}{16}{}%
+\contentsline {chapter}{\numberline {3}Entorno de simulación y objeto de estudio}{19}{}%
+\contentsline {section}{\numberline {3.1}MOSFET CoolSiC de 1200~V}{19}{}%
+\contentsline {section}{\numberline {3.2}Especificaciones y parámetros del módulo IM828-XCC}{23}{}%
+\contentsline {section}{\numberline {3.3}Software de simulación: Simulink}{26}{}%
+\contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{29}{}%
+\contentsline {section}{\numberline {4.1}Bloque MOSFET (Ideal, Switching) con puerto térmico}{29}{}%
+\contentsline {section}{\numberline {4.2}N-Channel MOSFET}{31}{}%
+\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{33}{}%
+\contentsline {subsection}{\numberline {4.2.2}Parametrización a partir del modelo SPICE del fabricante}{34}{}%
+\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{37}{}%
+\contentsline {section}{\numberline {5.1}Comportamiento estático}{37}{}%
+\contentsline {section}{\numberline {5.2}Comportamiento dinámico}{37}{}%
+\contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{41}{}%
+\contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{41}{}%
+\contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{42}{}%
+\contentsline {section}{\numberline {6.3}Contribución a los Objetivos de Desarrollo Sostenible (ODS)}{42}{}%
+\contentsline {chapter}{\numberline {7}Gestión del proyecto}{45}{}%
+\contentsline {section}{\numberline {7.1}Planificación temporal}{45}{}%
+\contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{47}{}%
+\contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{51}{}%
+\contentsline {chapter}{Bibliografía}{52}{}%
+\contentsline {chapter}{\numberline {A}Código de tratamiento de datos}{57}{}%

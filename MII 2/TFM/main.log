@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  8 DEC 2026 20:55
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  12 DEC 2026 21:17
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -886,37 +886,25 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 11.
  (./Documentos/Indices.aux)
 
-LaTeX Warning: Label `fig: Validacion - NChannelMOSFET-TurnOn' multiply defined.
+LaTeX Warning: Label `fig:y equals x' multiply defined.
 
 
-LaTeX Warning: Label `sub@fig: Validacion - NChannelMOSFET-TurnOn' multiply defined.
+LaTeX Warning: Label `sub@fig:y equals x' multiply defined.
 
 
-LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
+LaTeX Warning: Label `fig:three sin x' multiply defined.
 
 
-LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
+LaTeX Warning: Label `sub@fig:three sin x' multiply defined.
 
 
-LaTeX Warning: Label `fig: Validacion Estatica' multiply defined.
+LaTeX Warning: Label `fig:five over x' multiply defined.
 
 
-LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
+LaTeX Warning: Label `sub@fig:five over x' multiply defined.
 
 
-LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
-
-
-LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
-
-
-LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
-
-
-LaTeX Warning: Label `fig: Validacion - Typical transfer characteristics' multiply defined.
-
-
-LaTeX Warning: Label `sub@fig: Validacion - Typical transfer characteristics' multiply defined.
+LaTeX Warning: Label `fig:three graphs' multiply defined.
 
 )
 \openout1 = `main.aux'.
@@ -1027,68 +1015,177 @@ Package biblatex Info: Reference section=0 on input line 6.
 Package biblatex Info: Reference segment=0 on input line 6.
 \c@lstlisting=\count522
 Package babel Info: Main language set to 'spanish'.
- (./Documentos/Terminos.tex
+<Documentos/Portada.pdf, id=4, 1232.5648pt x 844.11362pt>
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf>
+Package pdftex.def Info: Documentos/Portada.pdf  used on input line 9.
+(pdftex.def)             Requested size: 1232.5618pt x 844.11156pt.
+<Documentos/Portada.pdf, id=6, page=1, 1232.5648pt x 844.11362pt>
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf, page 1>
+Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
+(pdftex.def)             Requested size: 1232.5618pt x 844.11156pt.
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf, page 1>
+Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
+(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf, page 1>
+Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
+(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf, page 1>
+Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
+(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
+File: Documentos/Portada.pdf Graphic file (type pdf)
+<use Documentos/Portada.pdf, page 1>
+Package pdftex.def Info: Documentos/Portada.pdf , page1 used on input line 9.
+(pdftex.def)             Requested size: 845.43025pt x 578.98715pt.
+ [1
+
+
+
+ <./Documentos/Portada.pdf>] (./Documentos/Portada.tex
+<Imagenes/Logo UPM.png, id=33, 398.6895pt x 213.6783pt>
+File: Imagenes/Logo UPM.png Graphic file (type png)
+<use Imagenes/Logo UPM.png>
+Package pdftex.def Info: Imagenes/Logo UPM.png  used on input line 9.
+(pdftex.def)             Requested size: 159.33473pt x 85.3948pt.
+<Imagenes/Logo ETSII UPM.png, id=35, 240.1773pt x 123.8226pt>
+File: Imagenes/Logo ETSII UPM.png Graphic file (type png)
+<use Imagenes/Logo ETSII UPM.png>
+Package pdftex.def Info: Imagenes/Logo ETSII UPM.png  used on input line 13.
+(pdftex.def)             Requested size: 159.33473pt x 82.14449pt.
+
+Overfull \hbox (2.61049pt too wide) in paragraph at lines 7--15
+[][] [] 
+ []
+
+
+LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <13> not available
+(Font)              size <12> substituted on input line 18.
+
+
+LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <15> not available
+(Font)              size <14.4> substituted on input line 20.
+
 
 LaTeX Font Warning: Font shape `T1/cmr/m/n' in size <20> not available
-(Font)              size <20.74> substituted on input line 2.
+(Font)              size <20.74> substituted on input line 28.
 
 
 LaTeX Font Warning: Font shape `T1/cmr/bx/n' in size <20> not available
-(Font)              size <20.74> substituted on input line 2.
+(Font)              size <20.74> substituted on input line 28.
+
+[2{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc} <./Imagenes/Logo UPM.png> <./Imagenes/Logo ETSII UPM.png>] [2
+
+]) (./Documentos/DeclaracionOriginalidad.tex) (./Documentos/Resumen.tex
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[1{c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}
+[3
 
 
 ]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[2]
+[4]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[3]) (./Documentos/Acronimos.tex
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
-
-[4])
-
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [5
 
-]
+]) (./Documentos/Agradecimientos.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[6
+[6]
+Overfull \hbox (30.0pt too wide) in paragraph at lines 4--13
+[][] 
+ []
+
+[7] [7
+
+] [8
+
+] [8
+
+]) (./Documentos/Terminos.tex
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[9
+
+]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[10]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[11]) (./Documentos/Acronimos.tex
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[12])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[13
+
+]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[14
 
 ]
 \openout2 = `Documentos/Indices.aux'.
@@ -1099,11 +1196,11 @@ LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [1
 
@@ -1118,11 +1215,11 @@ Package babel Info: 'spanish' activates 'spanish' shorthands.
 (babel)             Reported on input line 3.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.61858pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.61858pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.61858pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.61858pt}.
 
 [2] (./main.lof
 LaTeX Info: Redefining \sptext on input line 1.
@@ -1146,11 +1243,11 @@ Package acronym Info: Label `acro:MOSFET' overridden on input line 12.
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [3
 
@@ -1160,11 +1257,11 @@ LaTeX Info: Redefining \. on input line 10.
 LaTeX Info: Redefining \% on input line 10.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.61858pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.61858pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.61858pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.61858pt}.
 
 [4
 
@@ -1182,22 +1279,22 @@ Package acronym Info: Label `acro:MOSFET' overridden on input line 10.
 
 )
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [5{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}] (./Documentos/Cuerpo.tex (./Capitulos/Capitulo 1 - Introduccion.tex
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.61858pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.61858pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.61858pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.61858pt}.
 
 [6
 
@@ -1205,12 +1302,12 @@ Package fancyhdr Warning: \headheight is too small (12.0pt):
 
 ]
 Cap\'{\i }tulo 1.
-<Imagenes/electricity-mix.png, id=55, 3412.75pt x 2959.055pt>
+<Imagenes/electricity-mix.png, id=121, 3412.75pt x 2959.055pt>
 File: Imagenes/electricity-mix.png Graphic file (type png)
 <use Imagenes/electricity-mix.png>
 Package pdftex.def Info: Imagenes/electricity-mix.png  used on input line 9.
 (pdftex.def)             Requested size: 204.85846pt x 177.5808pt.
-<Imagenes/car-sales.png, id=57, 3412.75pt x 2409.0pt>
+<Imagenes/car-sales.png, id=122, 3412.75pt x 2409.0pt>
 File: Imagenes/car-sales.png Graphic file (type png)
 <use Imagenes/car-sales.png>
 Package pdftex.def Info: Imagenes/car-sales.png  used on input line 15.
@@ -1227,32 +1324,57 @@ Underfull \vbox (badness 1472) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [7]
-Package acronym Info: Label `acro:MOSFET' overridden on input line 36.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 34.
 Package acronym Info: Label `acro:IPM' newly defined as it shall be overridden
-although it is yet undefined on input line 36.
+although it is yet undefined on input line 34.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 39.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 41.
+LaTeX Info: Redefining \. on input line 43.
+LaTeX Info: Redefining \% on input line 43.
+
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[8 <./Imagenes/electricity-mix.png> <./Imagenes/car-sales.png>]
+Package acronym Info: Label `acro:MOSFET' overridden on input line 49.
+Package acronym Info: Label `acro:IPM' overridden on input line 53.
+Package acronym Info: Label `acro:ODS' newly defined as it shall be overridden
+although it is yet undefined on input line 61.
 ) (./Capitulos/Capitulo 2 - Estado del Arte.tex
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[9]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[8 <./Imagenes/electricity-mix.png> <./Imagenes/car-sales.png>]
+[10]
 Cap\'{\i }tulo 2.
 Package acronym Info: Label `acro:PWM' newly defined as it shall be overridden
 although it is yet undefined on input line 7.
-<Imagenes/inversor_trifasico.png, id=69, 346.1733pt x 150.68295pt>
+<Imagenes/inversor_trifasico.png, id=140, 346.1733pt x 150.68295pt>
 File: Imagenes/inversor_trifasico.png Graphic file (type png)
 <use Imagenes/inversor_trifasico.png>
 Package pdftex.def Info: Imagenes/inversor_trifasico.png  used on input line 11.
@@ -1262,20 +1384,20 @@ Underfull \vbox (badness 1552) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[9
+[11
 
  <./Imagenes/inversor_trifasico.png (PNG copy)>]
 Package acronym Info: Label `acro:IGBT' newly defined as it shall be overridden
 although it is yet undefined on input line 21.
 Package acronym Info: Label `acro:GaN' overridden on input line 24.
 Package acronym Info: Label `acro:IGBT' overridden on input line 24.
-<Imagenes/Distribucion de bandas de energia en los solidos.png, id=73, 708.39656pt x 350.81062pt>
+<Imagenes/Distribucion de bandas de energia en los solidos.png, id=144, 708.39656pt x 350.81062pt>
 File: Imagenes/Distribucion de bandas de energia en los solidos.png Graphic file (type png)
 <use Imagenes/Distribucion de bandas de energia en los solidos.png>
 Package pdftex.def Info: Imagenes/Distribucion de bandas de energia en los solidos.png  used on input line 34.
@@ -1284,14 +1406,14 @@ LaTeX Info: Redefining \. on input line 44.
 LaTeX Info: Redefining \% on input line 44.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[10]
-<Imagenes/MOSFET Canal N Esquema.png, id=77, 548.0475pt x 436.63126pt>
+[12]
+<Imagenes/MOSFET Canal N Esquema.png, id=148, 548.0475pt x 436.63126pt>
 File: Imagenes/MOSFET Canal N Esquema.png Graphic file (type png)
 <use Imagenes/MOSFET Canal N Esquema.png>
 Package pdftex.def Info: Imagenes/MOSFET Canal N Esquema.png  used on input line 47.
@@ -1301,21 +1423,21 @@ Underfull \vbox (badness 2150) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[11 <./Imagenes/Distribucion de bandas de energia en los solidos.png> <./Imagenes/MOSFET Canal N Esquema.png>]
+[13 <./Imagenes/Distribucion de bandas de energia en los solidos.png> <./Imagenes/MOSFET Canal N Esquema.png>]
 Package acronym Info: Label `acro:WBG' newly defined as it shall be overridden
 although it is yet undefined on input line 83.
 
 
-LaTeX Warning: Citation '15' on page 12 undefined on input line 87.
+LaTeX Warning: Citation '15' on page 14 undefined on input line 87.
 
 
-LaTeX Warning: Citation '15' on page 12 undefined on input line 87.
+LaTeX Warning: Citation '15' on page 14 undefined on input line 87.
 
 
 Underfull \vbox (badness 2027) has occurred while \output is active []
@@ -1324,33 +1446,33 @@ LaTeX Info: Redefining \. on input line 107.
 LaTeX Info: Redefining \% on input line 107.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[12]
-<Imagenes/MOSFET SiC planar.png, id=91, 225.0006pt x 152.2488pt>
+[14]
+<Imagenes/MOSFET SiC planar.png, id=163, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC planar.png Graphic file (type png)
 <use Imagenes/MOSFET SiC planar.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC planar.png  used on input line 134.
 (pdftex.def)             Requested size: 204.85846pt x 138.61862pt.
-<Imagenes/MOSFET SiC trinchera.png, id=92, 225.0006pt x 152.2488pt>
+<Imagenes/MOSFET SiC trinchera.png, id=164, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC trinchera.png Graphic file (type png)
 <use Imagenes/MOSFET SiC trinchera.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC trinchera.png  used on input line 140.
 (pdftex.def)             Requested size: 204.85846pt x 138.61862pt.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[13]
-<Imagenes/WBG semiconductor applications.jpg, id=97, 2330.7075pt x 1830.84pt>
+[15]
+<Imagenes/WBG semiconductor applications.jpg, id=168, 2330.7075pt x 1830.84pt>
 File: Imagenes/WBG semiconductor applications.jpg Graphic file (type jpg)
 <use Imagenes/WBG semiconductor applications.jpg>
 Package pdftex.def Info: Imagenes/WBG semiconductor applications.jpg  used on input line 155.
@@ -1362,41 +1484,41 @@ LaTeX Info: Redefining \. on input line 165.
 LaTeX Info: Redefining \% on input line 165.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[14 <./Imagenes/MOSFET SiC planar.png (PNG copy)> <./Imagenes/MOSFET SiC trinchera.png (PNG copy)>]) (./Capitulos/Capitulo 3 - Entorno de Simulaci贸n y Objeto de Estudio.tex
+[16 <./Imagenes/MOSFET SiC planar.png (PNG copy)> <./Imagenes/MOSFET SiC trinchera.png (PNG copy)>]) (./Capitulos/Capitulo 3 - Entorno de Simulaci贸n y Objeto de Estudio.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[15 <./Imagenes/WBG semiconductor applications.jpg>]
+[17 <./Imagenes/WBG semiconductor applications.jpg>]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[16
+[18
 
 ]
 Cap\'{\i }tulo 3.
-<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=107, 946.28531pt x 220.57407pt>
+<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=178, 946.28531pt x 220.57407pt>
 File: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png Graphic file (type png)
 <use Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>
 Package pdftex.def Info: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png  used on input line 9.
 (pdftex.def)             Requested size: 341.43307pt x 79.58498pt.
-<Imagenes/Infineon SiC MOSFET cell.png, id=108, 134.00063pt x 258.21469pt>
+<Imagenes/Infineon SiC MOSFET cell.png, id=179, 134.00063pt x 258.21469pt>
 File: Imagenes/Infineon SiC MOSFET cell.png Graphic file (type png)
 <use Imagenes/Infineon SiC MOSFET cell.png>
 Package pdftex.def Info: Imagenes/Infineon SiC MOSFET cell.png  used on input line 16.
@@ -1405,20 +1527,20 @@ Package acronym Info: Label `acro:JFET' newly defined as it shall be overridden
 although it is yet undefined on input line 21.
 Package acronym Info: Label `acro:JFET' overridden on input line 23.
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[17 <./Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>]
-<Imagenes/Typical Output Characteristics.png, id=113, 376.40625pt x 381.67593pt>
+[19 <./Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>]
+<Imagenes/Typical Output Characteristics.png, id=184, 376.40625pt x 381.67593pt>
 File: Imagenes/Typical Output Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Output Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Output Characteristics.png  used on input line 27.
 (pdftex.def)             Requested size: 227.62206pt x 230.81273pt.
 Package acronym Info: Label `acro:JFET' overridden on input line 33.
-<Imagenes/Typical Transfer Characteristics.png, id=114, 355.3275pt x 352.31625pt>
+<Imagenes/Typical Transfer Characteristics.png, id=185, 355.3275pt x 352.31625pt>
 File: Imagenes/Typical Transfer Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Transfer Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Transfer Characteristics.png  used on input line 39.
@@ -1427,32 +1549,32 @@ LaTeX Info: Redefining \. on input line 45.
 LaTeX Info: Redefining \% on input line 45.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[18 <./Imagenes/Infineon SiC MOSFET cell.png>]
+[20 <./Imagenes/Infineon SiC MOSFET cell.png>]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[19 <./Imagenes/Typical Output Characteristics.png> <./Imagenes/Typical Transfer Characteristics.png>]
-<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=125, 409.53pt x 375.65344pt>
+[21 <./Imagenes/Typical Output Characteristics.png> <./Imagenes/Typical Transfer Characteristics.png>]
+<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=196, 409.53pt x 375.65344pt>
 File: Imagenes/Typical capacitance as a function of the drain-source voltage.png Graphic file (type png)
 <use Imagenes/Typical capacitance as a function of the drain-source voltage.png>
 Package pdftex.def Info: Imagenes/Typical capacitance as a function of the drain-source voltage.png  used on input line 48.
 (pdftex.def)             Requested size: 227.62206pt x 208.79965pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=126, 381.67593pt x 395.22656pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=197, 381.67593pt x 395.22656pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png  used on input line 59.
 (pdftex.def)             Requested size: 218.51521pt x 226.2705pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=127, 391.4625pt x 392.96812pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=198, 391.4625pt x 392.96812pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png  used on input line 65.
@@ -1464,19 +1586,19 @@ LaTeX Info: Redefining \. on input line 77.
 LaTeX Info: Redefining \% on input line 77.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[20 <./Imagenes/Typical capacitance as a function of the drain-source voltage.png>]
-<Imagenes/IM828-XCC.png, id=132, 504.38437pt x 237.13594pt>
+[22 <./Imagenes/Typical capacitance as a function of the drain-source voltage.png>]
+<Imagenes/IM828-XCC.png, id=203, 504.38437pt x 237.13594pt>
 File: Imagenes/IM828-XCC.png Graphic file (type png)
 <use Imagenes/IM828-XCC.png>
 Package pdftex.def Info: Imagenes/IM828-XCC.png  used on input line 80.
 (pdftex.def)             Requested size: 227.62206pt x 107.01773pt.
-<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=133, 496.85625pt x 529.22719pt>
+<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=204, 496.85625pt x 529.22719pt>
 File: Imagenes/IM828-XCC Internal Electrical Schematic.png Graphic file (type png)
 <use Imagenes/IM828-XCC Internal Electrical Schematic.png>
 Package pdftex.def Info: Imagenes/IM828-XCC Internal Electrical Schematic.png  used on input line 89.
@@ -1486,13 +1608,13 @@ Underfull \vbox (badness 1270) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[21 <./Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png> <./Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png> <./Imagenes/IM828-XCC.png>]
+[23 <./Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png> <./Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png> <./Imagenes/IM828-XCC.png>]
 Package acronym Info: Label `acro:SOI' newly defined as it shall be overridden
 although it is yet undefined on input line 98.
 Package acronym Info: Label `acro:NTC' newly defined as it shall be overridden
@@ -1504,55 +1626,55 @@ LaTeX Info: Redefining \. on input line 105.
 LaTeX Info: Redefining \% on input line 105.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[22 <./Imagenes/IM828-XCC Internal Electrical Schematic.png>]
+[24 <./Imagenes/IM828-XCC Internal Electrical Schematic.png>]
 Underfull \hbox (badness 1859) in paragraph at lines 151--151
 []|\T1/cmr/m/n/12 Energ韆 de en-cen-di-do (25 \TS1/cmr/m/n/12 癨T1/cmr/m/n/12 C /
  []
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[23]
+[25]
 LaTeX Info: Redefining \. on input line 166.
 LaTeX Info: Redefining \% on input line 166.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[24]) (./Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex
+[26]) (./Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[25]
+[27]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[26
+[28
 
 ]
 Cap\'{\i }tulo 4.
@@ -1562,63 +1684,63 @@ Overfull \hbox (3.64417pt too wide) in paragraph at lines 13--13
  []
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[27]
+[29]
 LaTeX Info: Redefining \. on input line 35.
 LaTeX Info: Redefining \% on input line 35.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[28]
+[30]
 Overfull \hbox (2.58754pt too wide) in paragraph at lines 46--47
 []\T1/cmr/m/n/12 La fi-gu-ra 4.1[] mues-tra el blo-que pa-ra-me-tri-za-do con el com-po-nen-te []. 
  []
 
-<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=166, 712.91344pt x 776.9025pt>
+<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=238, 712.91344pt x 776.9025pt>
 File: Imagenes/Block Parameters MOSFET (Ideal, Switching).png Graphic file (type png)
 <use Imagenes/Block Parameters MOSFET (Ideal, Switching).png>
 Package pdftex.def Info: Imagenes/Block Parameters MOSFET (Ideal, Switching).png  used on input line 52.
 (pdftex.def)             Requested size: 227.62206pt x 248.04485pt.
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[29]
+[31]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 74.
 LaTeX Info: Redefining \% on input line 74.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[30 <./Imagenes/Block Parameters MOSFET (Ideal, Switching).png>]
+[32 <./Imagenes/Block Parameters MOSFET (Ideal, Switching).png>]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[31]
-<Imagenes/Block Parameters N-Channel MOSFET.png, id=179, 709.90219pt x 774.64406pt>
+[33]
+<Imagenes/Block Parameters N-Channel MOSFET.png, id=251, 709.90219pt x 774.64406pt>
 File: Imagenes/Block Parameters N-Channel MOSFET.png Graphic file (type png)
 <use Imagenes/Block Parameters N-Channel MOSFET.png>
 Package pdftex.def Info: Imagenes/Block Parameters N-Channel MOSFET.png  used on input line 94.
@@ -1627,230 +1749,253 @@ LaTeX Info: Redefining \. on input line 102.
 LaTeX Info: Redefining \% on input line 102.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[32 <./Imagenes/Block Parameters N-Channel MOSFET.png>]
+[34 <./Imagenes/Block Parameters N-Channel MOSFET.png>]
 Underfull \hbox (badness 3189) in paragraph at lines 103--104
 []\T1/cmr/m/n/12 Un mo-de-lo [][] no pue-de in-tro-du-cir-se di-rec-ta-men-te en el blo-que \T1/cmr/m/it/12 N-
  []
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[33]
+[35]
 
-LaTeX Warning: Reference `fig: Block Parameters: N-Channel MOSFET SPICE' on page 34 undefined on input line 121.
+LaTeX Warning: Reference `fig: Block Parameters: N-Channel MOSFET SPICE' on page 36 undefined on input line 121.
 
 ) (./Capitulos/Capitulo 5 - Validaci贸n y Comparativa de Resultados.tex
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[34]
+[36]
 Cap\'{\i }tulo 5.
-<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=191, 808.9422pt x 487.0998pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=263, 855.195pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png>
-Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png  used on input line 7.
-(pdftex.def)             Requested size: 218.51521pt x 131.57072pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=192, 808.9422pt x 487.0998pt>
-File: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png Graphic file (type png)
-<use Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png  used on input line 14.
-(pdftex.def)             Requested size: 218.51521pt x 131.57072pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=193, 808.9422pt x 487.0998pt>
-File: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png Graphic file (type png)
-<use Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png  used on input line 21.
-(pdftex.def)             Requested size: 218.51521pt x 131.57072pt.
-<Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png, id=194, 860.4948pt x 604.1772pt>
-File: Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png Graphic file (type png)
-<use Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png>
-Package pdftex.def Info: Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png  used on input line 35.
-(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
-<Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png, id=195, 860.4948pt x 604.1772pt>
-File: Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png Graphic file (type png)
-<use Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png>
-Package pdftex.def Info: Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png  used on input line 42.
-(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
-<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=196, 860.4948pt x 604.1772pt>
-File: Imagenes/N-Channel MOSFET Turn On Waveform.png Graphic file (type png)
-<use Imagenes/N-Channel MOSFET Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 54.
-(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
-<Imagenes/AN2017-46 Turn On Waveform.png, id=197, 422.32782pt x 316.93407pt>
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png  used on input line 9.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png, id=264, 855.195pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png  used on input line 16.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png, id=265, 855.195pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png  used on input line 23.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png, id=266, 855.195pt x 681.747pt>
+File: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png Graphic file (type png)
+<use Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png>
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png  used on input line 35.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/N-Channel MOSFET - Typical transfer characteristics.png, id=267, 855.195pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET - Typical transfer characteristics.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png  used on input line 42.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png, id=268, 855.195pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png  used on input line 49.
+(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+<Imagenes/AN2017-46 Turn On Waveform.png, id=269, 422.32782pt x 316.93407pt>
 File: Imagenes/AN2017-46 Turn On Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 61.
+Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 63.
 (pdftex.def)             Requested size: 218.51521pt x 163.98453pt.
-<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=198, 860.4948pt x 604.1772pt>
-File: Imagenes/N-Channel MOSFET Turn Off Waveform.png Graphic file (type png)
-<use Imagenes/N-Channel MOSFET Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 68.
-(pdftex.def)             Requested size: 218.51521pt x 153.42242pt.
-<Imagenes/AN2017-46 Turn Off Waveform.png, id=199, 816.80156pt x 608.2725pt>
+<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=270, 893.739pt x 681.747pt>
+File: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png Graphic file (type png)
+<use Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png>
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png  used on input line 70.
+(pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
+<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=271, 893.739pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET Turn On Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET Turn On Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 77.
+(pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
+<Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png, id=272, 875.9124pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png  used on input line 84.
+(pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
+<Imagenes/AN2017-46 Turn Off Waveform.png, id=273, 816.80156pt x 608.2725pt>
 File: Imagenes/AN2017-46 Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 75.
+Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 96.
 (pdftex.def)             Requested size: 218.51521pt x 162.72289pt.
+<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=274, 893.739pt x 681.747pt>
+File: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png Graphic file (type png)
+<use Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png>
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png  used on input line 103.
+(pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
+<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=275, 875.9124pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET Turn Off Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET Turn Off Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 110.
+(pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
+<Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png, id=276, 875.9124pt x 681.747pt>
+File: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png Graphic file (type png)
+<use Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png>
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png  used on input line 117.
+(pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
 ) (./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[35
+[37
 
- <./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png (PNG copy)>]
+ <./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png (PNG copy)>]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[36 <./Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png (PNG copy)> <./Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png (PNG copy)> <./Imagenes/Validacion Estatica Mejorada - R_DS(on) frente a T_j.png (PNG copy)> <./Imagenes/Validacion Estatica Mejorada - Typical transfer characteristics (VDS = 20).png (PNG copy)>]
+[38 <./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png (PNG copy)> <./Imagenes/AN2017-46 Turn On Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png (PNG copy)>]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[37 <./Imagenes/N-Channel MOSFET Turn On Waveform.png (PNG copy)> <./Imagenes/AN2017-46 Turn On Waveform.png> <./Imagenes/N-Channel MOSFET Turn Off Waveform.png (PNG copy)> <./Imagenes/AN2017-46 Turn Off Waveform.png>]
+[39 <./Imagenes/AN2017-46 Turn Off Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png (PNG copy)>]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[38
+[40
 
 ]
 Cap\'{\i }tulo 6.
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[39]
+[41]
 Package acronym Info: Label `acro:IEC' newly defined as it shall be overridden
 although it is yet undefined on input line 26.
-Package acronym Info: Label `acro:ODS' newly defined as it shall be overridden
-although it is yet undefined on input line 34.
 LaTeX Info: Redefining \. on input line 38.
 LaTeX Info: Redefining \% on input line 38.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[40]
-<Imagenes/ODS 7.png, id=221, 722.7pt x 722.7pt>
+[42]
+<Imagenes/ODS 7.png, id=298, 722.7pt x 722.7pt>
 File: Imagenes/ODS 7.png Graphic file (type png)
 <use Imagenes/ODS 7.png>
 Package pdftex.def Info: Imagenes/ODS 7.png  used on input line 45.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 9.png, id=222, 722.7pt x 722.7pt>
+<Imagenes/ODS 9.png, id=299, 722.7pt x 722.7pt>
 File: Imagenes/ODS 9.png Graphic file (type png)
 <use Imagenes/ODS 9.png>
 Package pdftex.def Info: Imagenes/ODS 9.png  used on input line 47.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 11.png, id=223, 722.7pt x 722.7pt>
+<Imagenes/ODS 11.png, id=300, 722.7pt x 722.7pt>
 File: Imagenes/ODS 11.png Graphic file (type png)
 <use Imagenes/ODS 11.png>
 Package pdftex.def Info: Imagenes/ODS 11.png  used on input line 49.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 13.png, id=224, 722.7pt x 722.7pt>
+<Imagenes/ODS 13.png, id=301, 722.7pt x 722.7pt>
 File: Imagenes/ODS 13.png Graphic file (type png)
 <use Imagenes/ODS 13.png>
 Package pdftex.def Info: Imagenes/ODS 13.png  used on input line 51.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
 ) (./Capitulos/Capitulo 7 - Gesti贸n del Proyecto.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[41 <./Imagenes/ODS 7.png> <./Imagenes/ODS 9.png> <./Imagenes/ODS 11.png> <./Imagenes/ODS 13.png>]
+[43 <./Imagenes/ODS 7.png> <./Imagenes/ODS 9.png> <./Imagenes/ODS 11.png> <./Imagenes/ODS 13.png>]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[42
+[44
 
 ]
 Cap\'{\i }tulo 7.
 Package acronym Info: Label `acro:EDT' newly defined as it shall be overridden
 although it is yet undefined on input line 5.
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[43]
+[45]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 LaTeX Info: Redefining \. on input line 118.
 LaTeX Info: Redefining \% on input line 118.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[44]
+[46]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[45]
+[47]
 Package acronym Info: Label `acro:ECTS' newly defined as it shall be overridden
 although it is yet undefined on input line 156.
 ) (./Capitulos/Capitulo 8 - Conclusiones y L铆neas Futuras.tex
@@ -1858,92 +2003,92 @@ LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[46]
+[48]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[47]
+[49]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[48
+[50
 
 ]
 Cap\'{\i }tulo 8.
 ))
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[49] (./Documentos/Bibliografia.tex)
+[51] (./Documentos/Bibliografia.tex)
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[50
+[52
 
 ]
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[51]
+[53]
 LaTeX Info: Redefining \. on input line 3.
 LaTeX Info: Redefining \% on input line 3.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[52] (./Documentos/Apendices.tex (./Apendices/Tratamiento Datos.tex
+[54] (./Documentos/Apendices.tex (./Apendices/Tratamiento Datos.tex
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[53]
+[55]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[54
+[56
 
 ]
 Ap\'{e}ndice A.
@@ -1976,24 +2121,24 @@ LaTeX Info: Symbol \textminus not provided by
             Default family used instead on input line 24.
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[55{c:/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}]
+[57{c:/texlive/2026/texmf-dist/fonts/enc/dvips/base/8r.enc}]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[56]
+[58]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 100.
@@ -2023,13 +2168,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[57]
+[59]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 155.
@@ -2059,13 +2204,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[58]
+[60]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 208.
@@ -2107,13 +2252,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[59]
+[61]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 254.
@@ -2122,13 +2267,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[60]
+[62]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 315.
@@ -2158,13 +2303,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[61]
+[63]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 397.
@@ -2191,13 +2336,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[62]
+[64]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 425.
@@ -2212,13 +2357,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[63]
+[65]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 496.
@@ -2245,13 +2390,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[64]
+[66]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 533.
@@ -2281,13 +2426,13 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[65]
+[67]
 LaTeX Info: Symbol \textminus not provided by
             font family fvm in TS1 encoding.
             Default family used instead on input line 586.
@@ -2296,13 +2441,13 @@ LaTeX Info: Symbol \textminus not provided by
             Default family used instead on input line 587.
 )))
 
-Package fancyhdr Warning: \headheight is too small (12.0pt): 
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
 (fancyhdr)                \setlength{\headheight}{14.49998pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-2.49998pt}.
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[66] (./main.aux
+[68] (./main.aux
 LaTeX Info: Redefining \sptext on input line 11.
 LaTeX Info: Redefining \. on input line 11.
 LaTeX Info: Redefining \% on input line 11.
@@ -2314,7 +2459,7 @@ L3 programming layer <2026-06-18>
 
 
 LaTeX Font Warning: Size substitutions with differences
-(Font)              up to 0.74pt have occurred.
+(Font)              up to 1.0pt have occurred.
 
 
 LaTeX Warning: There were undefined references.
@@ -2327,18 +2472,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33844 strings out of 467168
- 672396 string characters out of 5413705
- 1977245 words of memory out of 5000000
- 62522 multiletter control sequences out of 15000+600000
+ 33940 strings out of 467168
+ 676849 string characters out of 5413705
+ 1978356 words of memory out of 5000000
+ 62606 multiletter control sequences out of 15000+600000
  650300 words of font info for 88 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 104i,12n,134p,1279b,3161s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
-Output written on main.pdf (72 pages, 4890017 bytes).
+ 104i,17n,134p,1279b,3161s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
+Output written on main.pdf (85 pages, 5689074 bytes).
 PDF statistics:
- 442 PDF objects out of 1000 (max. 8388607)
- 255 compressed objects within 3 object streams
+ 524 PDF objects out of 1000 (max. 8388607)
+ 304 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
- 173 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 223 words of extra memory for PDF output out of 10000 (max. 10000000)
 

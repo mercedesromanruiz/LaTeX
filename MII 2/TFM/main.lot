@@ -1,19 +1,19 @@
 \babel@toc {spanish}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {2.1}{\ignorespaces Comparativa de materiales semiconductores para aplicaciones de potencia \blx@tocontentsinit {0}\cite {15}}}{13}{}%
-\contentsline {table}{\numberline {2.2}{\ignorespaces Ventajas y desventajas del \acs {MOSFET} de \acs {SiC} frente a los dispositivos de silicio}}{13}{}%
+\contentsline {table}{\numberline {2.1}{\ignorespaces Comparativa de materiales semiconductores para aplicaciones de potencia \blx@tocontentsinit {0}\cite {15}}}{15}{}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Ventajas y desventajas del \acs {MOSFET} de \acs {SiC} frente a los dispositivos de silicio}}{15}{}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {3.1}{\ignorespaces Valores máximos y condiciones de funcionamiento recomendadas del IM828-XCC \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{23}{}%
-\contentsline {table}{\numberline {3.2}{\ignorespaces Parámetros de conmutación del IM828-XCC ($V_{DC} = 600$~V, $I_D = 20$~A, $T_J = 25$~\textdegree C salvo indicación) \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{24}{}%
+\contentsline {table}{\numberline {3.1}{\ignorespaces Valores máximos y condiciones de funcionamiento recomendadas del IM828-XCC \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{25}{}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Parámetros de conmutación del IM828-XCC ($V_{DC} = 600$~V, $I_D = 20$~A, $T_J = 25$~\textdegree C salvo indicación) \blx@tocontentsinit {0}\cite {infineonIM828-XCC}}}{26}{}%
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {4.1}{\ignorespaces Niveles de detalle de los modelos de \acs {MOSFET} en Simscape Electrical \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{28}{}%
+\contentsline {table}{\numberline {4.1}{\ignorespaces Niveles de detalle de los modelos de \acs {MOSFET} en Simscape Electrical \blx@tocontentsinit {0}\cite {mathworks_choose_semiconductor}}}{30}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
 \addvspace {10\p@ }
-\contentsline {table}{\numberline {7.1}{\ignorespaces Coste de herramientas y medios materiales}}{46}{}%
-\contentsline {table}{\numberline {7.2}{\ignorespaces Coste de recursos humanos}}{46}{}%
-\contentsline {table}{\numberline {7.3}{\ignorespaces Coste del consumo energético}}{46}{}%
-\contentsline {table}{\numberline {7.4}{\ignorespaces Resumen del presupuesto}}{47}{}%
+\contentsline {table}{\numberline {7.1}{\ignorespaces Coste de herramientas y medios materiales}}{48}{}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Coste de recursos humanos}}{48}{}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Coste del consumo energético}}{48}{}%
+\contentsline {table}{\numberline {7.4}{\ignorespaces Resumen del presupuesto}}{49}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }
