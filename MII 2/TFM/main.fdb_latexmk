@@ -1,19 +1,19 @@
 # Fdb version 4
-["biber main"] 1797103204.63579 "main.bcf" "main.bbl" "main" 1797106673.84479 0
-  "bibliografia.bib" 1796757148 20832 ec987ba9b31706071a683224b073c844 ""
-  "main.bcf" 1797106673 115594 294a79f836735bbca5c41051cf171d75 "pdflatex"
+["biber main"] 1797278551.7436 "main.bcf" "main.bbl" "main" 1797278569.01423 0
+  "bibliografia.bib" 1797278532 20832 84475890a70eb94baa04bb91f772c30d ""
+  "main.bcf" 1797278568 115594 2eeea54a0696f01cb0a43a8b90cb8cf4 "pdflatex"
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1797106666.85716 "c:/Users/merce/Documents/GitHub/LaTeX/MII 2/TFM/main.tex" "main.pdf" "main" 1797106673.84615 0
+["pdflatex"] 1797278562.01531 "c:/Users/merce/Documents/GitHub/LaTeX/MII 2/TFM/main.tex" "main.pdf" "main" 1797278569.01526 0
   "Apendices/Codigos/TratamientoDatos.m" 1794739207 18855 0fdb49bd7b033dc786086466add07d32 ""
   "Apendices/Tratamiento Datos.tex" 1796749684 229 6c5026e264e17af464747bcad455871b ""
   "Capitulos/Capitulo 1 - Introduccion.tex" 1797099077 8533 370b8a7f96ea63773dc2e59e75e98440 ""
   "Capitulos/Capitulo 2 - Estado del Arte.tex" 1796501605 18812 ca7d8ab1ee9938ac289c355cc76786b8 ""
   "Capitulos/Capitulo 3 - Entorno de Simulación y Objeto de Estudio.tex" 1796501027 21078 423d748ce29e9f0522007f957f16d8fd ""
-  "Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex" 1796759612 22726 2d3a9c4a64cd2de1ed251d849cd2bcf8 ""
-  "Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex" 1797106656 4553 4d83692b6cc529a0bf39c9cb2cce1e86 ""
+  "Capitulos/Capitulo 4 - Modelado del MOSFET de SiC en Simulink.tex" 1797278532 22002 a6e410257e5ec4aece91dc7071b28799 ""
+  "Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex" 1797106788 4553 4d83692b6cc529a0bf39c9cb2cce1e86 ""
   "Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex" 1796725792 6664 ad7f3342c11230339b5bc85f8797b835 ""
   "Capitulos/Capitulo 7 - Gestión del Proyecto.tex" 1796727804 13898 479aa7cf875a78425d0121cf4932b70e ""
   "Capitulos/Capitulo 8 - Conclusiones y Líneas Futuras.tex" 1796500706 40 3ba72dc133114e5fda1d83f3fca1d59b ""
@@ -23,7 +23,7 @@
   "Documentos/Bibliografia.tex" 1784730477 67 a099c9267d67a5fc87c53ee57cbeb489 ""
   "Documentos/Cuerpo.tex" 1796474236 535 c3865bb0b44010f61e87fa2d5e79da80 ""
   "Documentos/DeclaracionOriginalidad.tex" 1784730477 0 d41d8cd98f00b204e9800998ecf8427e ""
-  "Documentos/Indices.aux" 1797106669 4897 25fae03a52bfeffa52eb66a0d7b25e85 "pdflatex"
+  "Documentos/Indices.aux" 1797278564 4897 25fae03a52bfeffa52eb66a0d7b25e85 "pdflatex"
   "Documentos/Indices.tex" 1784730477 129 ad3a8183d0cc5371a2af6d44fb51c94a ""
   "Documentos/Portada.pdf" 1784730477 258779 d6d4af93e9c6d4f01f2a66fbea8e2509 ""
   "Documentos/Portada.tex" 1797101379 1244 3eb7d22e1fe0e8e907f5d6e303d05d24 ""
@@ -32,7 +32,6 @@
   "Imagenes/AN2017-46 Turn Off Waveform.png" 1796580042 219057 5760f74905fa9423c4a56e645d32b514 ""
   "Imagenes/AN2017-46 Turn On Waveform.png" 1796580006 82763 45ff8cd1efcbd4d1693a252271502294 ""
   "Imagenes/Block Parameters MOSFET (Ideal, Switching).png" 1795348630 147731 23754ce56081cd454514f4299069cf91 ""
-  "Imagenes/Block Parameters N-Channel MOSFET.png" 1795348683 115409 3665b990cc473c8cfa1f5154fe4c18be ""
   "Imagenes/Distribucion de bandas de energia en los solidos.png" 1788520235 115907 405ac8f838ea7724c47ab5703f5fc713 ""
   "Imagenes/IM828-XCC Internal Electrical Schematic.png" 1791713152 90412 ae8968d1f61168fd944ab21adf55e907 ""
   "Imagenes/IM828-XCC.png" 1796467045 198383 f58ad38e4de214764a92bbd48f9d3515 ""
@@ -317,13 +316,13 @@
   "c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map" 1784821207 5619402 ad1310ccf7f36101ef3e8f014a173c46 ""
   "c:/texlive/2026/texmf-var/web2c/pdftex/pdflatex.fmt" 1784821465 3656533 773d87b1cbe476f9946ea1deef910b9e ""
   "c:/texlive/2026/texmf.cnf" 1784821165 713 e69b156964470283e0530f5060668171 ""
-  "main.aux" 1797106673 37161 0878548e56a3cf886366dce67eac9167 "pdflatex"
-  "main.bbl" 1797103207 50304 df6f719a8a6855730e003e2231aa0196 "biber main"
-  "main.lof" 1797106673 3305 878ede6814b2598af9125808f9fde5f5 "pdflatex"
-  "main.lot" 1797106673 1526 2626aa0dd55c7750d9a3192b59a26d40 "pdflatex"
-  "main.run.xml" 1797106673 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
+  "main.aux" 1797278568 36893 e919178f0776109fdfa7d18fa6b23a78 "pdflatex"
+  "main.bbl" 1797278554 50304 a456740b0d65bdfb65e4ce6cb7abfaeb "biber main"
+  "main.lof" 1797278568 3201 54a018678e88d9a3677b1298efaad2a1 "pdflatex"
+  "main.lot" 1797278568 1526 2626aa0dd55c7750d9a3192b59a26d40 "pdflatex"
+  "main.run.xml" 1797278568 2307 531e499b1a7f4d649f9e350d9af93e36 "pdflatex"
   "main.tex" 1797099666 615 9550fbc39e72b16c6200b4871f1fb714 ""
-  "main.toc" 1797106673 2986 764057cbc9a164a3f32e7a3b32d8a7f4 "pdflatex"
+  "main.toc" 1797278568 2986 764057cbc9a164a3f32e7a3b32d8a7f4 "pdflatex"
   (generated)
   "Documentos/Indices.aux"
   "main.aux"

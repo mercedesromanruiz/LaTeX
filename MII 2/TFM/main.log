@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  12 DEC 2026 21:17
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  14 DEC 2026 21:02
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1740,14 +1740,12 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [33]
-<Imagenes/Block Parameters N-Channel MOSFET.png, id=251, 709.90219pt x 774.64406pt>
-File: Imagenes/Block Parameters N-Channel MOSFET.png Graphic file (type png)
-<use Imagenes/Block Parameters N-Channel MOSFET.png>
-Package pdftex.def Info: Imagenes/Block Parameters N-Channel MOSFET.png  used on input line 94.
-(pdftex.def)             Requested size: 227.62206pt x 248.37578pt.
-LaTeX Info: Redefining \. on input line 102.
-LaTeX Info: Redefining \% on input line 102.
+Underfull \hbox (badness 3189) in paragraph at lines 96--97
+[]\T1/cmr/m/n/12 Un mo-de-lo [][] no pue-de in-tro-du-cir-se di-rec-ta-men-te en el blo-que \T1/cmr/m/it/12 N-
+ []
 
+LaTeX Info: Redefining \. on input line 103.
+LaTeX Info: Redefining \% on input line 103.
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1755,11 +1753,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[34 <./Imagenes/Block Parameters N-Channel MOSFET.png>]
-Underfull \hbox (badness 3189) in paragraph at lines 103--104
-[]\T1/cmr/m/n/12 Un mo-de-lo [][] no pue-de in-tro-du-cir-se di-rec-ta-men-te en el blo-que \T1/cmr/m/it/12 N-
- []
-
+[34]) (./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1768,10 +1762,6 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [35]
-
-LaTeX Warning: Reference `fig: Block Parameters: N-Channel MOSFET SPICE' on page 36 undefined on input line 121.
-
-) (./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
@@ -1784,72 +1774,72 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 
 [36]
 Cap\'{\i }tulo 5.
-<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=263, 855.195pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=261, 855.195pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png  used on input line 9.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png, id=264, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png, id=262, 855.195pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png  used on input line 16.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png, id=265, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png, id=263, 855.195pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png  used on input line 23.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png, id=266, 855.195pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png, id=264, 855.195pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png  used on input line 35.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET - Typical transfer characteristics.png, id=267, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET - Typical transfer characteristics.png, id=265, 855.195pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png  used on input line 42.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png, id=268, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png, id=266, 855.195pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png  used on input line 49.
 (pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/AN2017-46 Turn On Waveform.png, id=269, 422.32782pt x 316.93407pt>
+<Imagenes/AN2017-46 Turn On Waveform.png, id=267, 422.32782pt x 316.93407pt>
 File: Imagenes/AN2017-46 Turn On Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn On Waveform.png>
 Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 63.
 (pdftex.def)             Requested size: 218.51521pt x 163.98453pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=270, 893.739pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=268, 893.739pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png  used on input line 70.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=271, 893.739pt x 681.747pt>
+<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=269, 893.739pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET Turn On Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET Turn On Waveform.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 77.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png, id=272, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png, id=270, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png  used on input line 84.
 (pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
-<Imagenes/AN2017-46 Turn Off Waveform.png, id=273, 816.80156pt x 608.2725pt>
+<Imagenes/AN2017-46 Turn Off Waveform.png, id=271, 816.80156pt x 608.2725pt>
 File: Imagenes/AN2017-46 Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn Off Waveform.png>
 Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 96.
 (pdftex.def)             Requested size: 218.51521pt x 162.72289pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=274, 893.739pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=272, 893.739pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png  used on input line 103.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=275, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=273, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET Turn Off Waveform.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 110.
 (pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
-<Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png, id=276, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png, id=274, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png  used on input line 117.
@@ -1919,22 +1909,22 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [42]
-<Imagenes/ODS 7.png, id=298, 722.7pt x 722.7pt>
+<Imagenes/ODS 7.png, id=296, 722.7pt x 722.7pt>
 File: Imagenes/ODS 7.png Graphic file (type png)
 <use Imagenes/ODS 7.png>
 Package pdftex.def Info: Imagenes/ODS 7.png  used on input line 45.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 9.png, id=299, 722.7pt x 722.7pt>
+<Imagenes/ODS 9.png, id=297, 722.7pt x 722.7pt>
 File: Imagenes/ODS 9.png Graphic file (type png)
 <use Imagenes/ODS 9.png>
 Package pdftex.def Info: Imagenes/ODS 9.png  used on input line 47.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 11.png, id=300, 722.7pt x 722.7pt>
+<Imagenes/ODS 11.png, id=298, 722.7pt x 722.7pt>
 File: Imagenes/ODS 11.png Graphic file (type png)
 <use Imagenes/ODS 11.png>
 Package pdftex.def Info: Imagenes/ODS 11.png  used on input line 49.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 13.png, id=301, 722.7pt x 722.7pt>
+<Imagenes/ODS 13.png, id=299, 722.7pt x 722.7pt>
 File: Imagenes/ODS 13.png Graphic file (type png)
 <use Imagenes/ODS 13.png>
 Package pdftex.def Info: Imagenes/ODS 13.png  used on input line 51.
@@ -2462,9 +2452,6 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 1.0pt have occurred.
 
 
-LaTeX Warning: There were undefined references.
-
-
 LaTeX Warning: There were multiply-defined labels.
 
 Package logreq Info: Writing requests to 'main.run.xml'.
@@ -2472,18 +2459,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 33940 strings out of 467168
- 676849 string characters out of 5413705
- 1978356 words of memory out of 5000000
- 62606 multiletter control sequences out of 15000+600000
+ 33931 strings out of 467168
+ 676391 string characters out of 5413705
+ 1978284 words of memory out of 5000000
+ 62597 multiletter control sequences out of 15000+600000
  650300 words of font info for 88 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  104i,17n,134p,1279b,3161s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
-Output written on main.pdf (85 pages, 5689074 bytes).
+Output written on main.pdf (85 pages, 5604503 bytes).
 PDF statistics:
- 524 PDF objects out of 1000 (max. 8388607)
+ 522 PDF objects out of 1000 (max. 8388607)
  304 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
- 223 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 218 words of extra memory for PDF output out of 10000 (max. 10000000)
 
