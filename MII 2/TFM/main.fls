@@ -424,13 +424,13 @@ OUTPUT main.toc
 INPUT ./main.lof
 INPUT ./main.lof
 INPUT main.lof
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm
+INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 OUTPUT main.lof
 INPUT ./main.lot
 INPUT ./main.lot
 INPUT main.lot
-INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/tcrm1200.tfm
 OUTPUT main.lot
-INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc
 INPUT ./Documentos/Cuerpo.tex
 INPUT ./Documentos/Cuerpo.tex
 INPUT Documentos/Cuerpo.tex
@@ -545,7 +545,17 @@ INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
 INPUT ./Imagenes/Block Parameters MOSFET (Ideal, Switching).png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET.png
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/jknappen/ec/ectt1200.tfm
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
+INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
 INPUT ./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 INPUT ./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 INPUT Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
@@ -579,6 +589,25 @@ INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/Typical Output Characteristics.png
+INPUT ./Imagenes/Typical Output Characteristics.png
+INPUT ./Imagenes/Typical Output Characteristics.png
+INPUT ./Imagenes/Typical Output Characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png

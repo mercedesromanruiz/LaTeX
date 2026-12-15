@@ -18,15 +18,18 @@
 \contentsline {figure}{\numberline {3.8}{\ignorespaces Esquema eléctrico del módulo IM828-XCC}}{24}{}%
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del bloque MOSFET (Ideal, Switching)}}{32}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del bloque N-Channel MOSFET parametrizado con la hoja de datos}}{34}{}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Parámetros del bloque N-Channel MOSFET parametrizado con el modelo SPICE}}{37}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces Three simple graphs}}{37}{}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces Three simple graphs}}{38}{}%
-\contentsline {figure}{\numberline {5.3}{\ignorespaces Formas de onda de encendido.}}{38}{}%
-\contentsline {figure}{\numberline {5.4}{\ignorespaces Formas de onda de apagado.}}{39}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Resistencia en conducción frente a la temperatura de la unión}}{40}{}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Característica de transferencia}}{40}{}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Característica de salida}}{41}{}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Formas de onda de encendido con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{42}{}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Formas de onda de apagado con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{43}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {6.1}{\ignorespaces Objetivos de Desarrollo Sostenible relacionados con el trabajo \blx@tocontentsinit {0}\cite {ONU_ODS}}}{43}{}%
+\contentsline {figure}{\numberline {6.1}{\ignorespaces Objetivos de Desarrollo Sostenible relacionados con el trabajo \blx@tocontentsinit {0}\cite {ONU_ODS}}}{49}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {7.1}{\ignorespaces Estructura de descomposición del trabajo}}{46}{}%
-\contentsline {figure}{\numberline {7.2}{\ignorespaces Diagrama de Gantt del proyecto}}{47}{}%
+\contentsline {figure}{\numberline {7.1}{\ignorespaces Estructura de descomposición del trabajo}}{52}{}%
+\contentsline {figure}{\numberline {7.2}{\ignorespaces Diagrama de Gantt del proyecto}}{53}{}%
 \addvspace {10\p@ }
 \addvspace {10\p@ }

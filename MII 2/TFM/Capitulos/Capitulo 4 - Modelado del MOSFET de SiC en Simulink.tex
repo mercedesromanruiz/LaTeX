@@ -87,7 +87,14 @@ Por ello, antes de introducir los datos en el bloque, se ha realizado un tratami
     \item \textbf{Coherencia entre curvas.} Se eliminan los puntos que contradicen la relación esperada entre curvas de una misma gráfica. Las capacidades deben cumplir $C_{rss} < C_{oss} < C_{iss}$ para cada $V_{DS}$, y la corriente inversa debe crecer con $V_{GS}$ para una misma $V_{SD}$.
 \end{itemize}
 
-Por último, los datos depurados se han remuestreado sobre las rejillas comunes que requiere el formato tabulado del bloque, para las temperaturas de unión de 25 y 175~\textdegree C. La corriente de drenador se ha completado hasta altas tensiones con el valor de saturación de la característica de transferencia, y se ha considerado nula para las tensiones de puerta de apagado. La curva del diodo de cuerpo se ha extrapolado linealmente más allá del último punto disponible, y las capacidades se han interpolado en escala doble logarítmica. En todos los casos se ha empleado una interpolación que conserva la monotonía de los datos y no introduce oscilaciones entre puntos.
+Por último, los datos depurados se han remuestreado sobre las rejillas comunes que requiere el formato tabulado del bloque, para las temperaturas de unión de 25 y 175~\textdegree C. La corriente de drenador se ha completado hasta altas tensiones con el valor de saturación de la característica de transferencia, y se ha considerado nula para las tensiones de puerta de apagado. La curva del diodo de cuerpo se ha extrapolado linealmente más allá del último punto disponible, y las capacidades se han interpolado en escala doble logarítmica. En todos los casos se ha empleado una interpolación que conserva la monotonía de los datos y no introduce oscilaciones entre puntos. La figura~\ref{fig: Block Parameters: N-Channel MOSFET} muestra los parámetros del bloque una vez introducidos los datos tratados.
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Block Parameters N-Channel MOSFET.png}
+    \caption{Parámetros del bloque N-Channel MOSFET parametrizado con la hoja de datos}
+    \label{fig: Block Parameters: N-Channel MOSFET}
+\end{figure}
 
 \subsection{Parametrización a partir del modelo SPICE del fabricante}
 
@@ -111,6 +118,13 @@ El ejemplo de MathWorks emplea el simulador SIMetrix, con el que el fabricante h
     \item \textbf{Formato de las tablas.} LTspice devuelve los resultados con un formato distinto del de SIMetrix, que el bloque no acepta directamente. Por un lado, la característica del diodo se obtiene con las tensiones en orden decreciente, mientras que el bloque exige que sean estrictamente crecientes, por lo que se ha reordenado. Por otro, el vector de tensiones de las capacidades se devuelve como fila en lugar de como columna. Además, LTspice guarda los resultados en precisión simple, de modo que una tensión de 0,1~V se almacena como 0,10000000149~V. Por ello, los ejes de tensión se han redondeado a los valores programados.
 \end{itemize}
 
-Con estos ajustes, la generación completa de las tablas tarda unos seis minutos.
+Con estos ajustes, la generación completa de las tablas tarda unos seis minutos. La figura~\ref{fig: Block Parameters: N-Channel MOSFET SPICE} muestra los parámetros del bloque una vez introducidas las tablas obtenidas.
 
 Este procedimiento evita la extracción manual de puntos y el tratamiento posterior de los datos, ya que las tablas proceden directamente de un modelo continuo del dispositivo. Sin embargo, su precisión depende de la del modelo \ac{SPICE}, que según el propio fabricante describe un dispositivo típico y no incluye por completo la recuperación inversa del diodo de cuerpo. Además, por debajo de la tensión umbral el modelo da corrientes de fuga muy pequeñas de signo negativo, que el bloque señala con un aviso, aunque no impiden la simulación.
+
+\begin{figure}
+    \centering
+    \includegraphics[width = 0.5 \textwidth]{Imagenes/Block Parameters N-Channel MOSFET SPICE.png}
+    \caption{Parámetros del bloque N-Channel MOSFET parametrizado con el modelo SPICE}
+    \label{fig: Block Parameters: N-Channel MOSFET SPICE}
+\end{figure}
