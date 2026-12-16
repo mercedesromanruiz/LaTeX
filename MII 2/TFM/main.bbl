@@ -258,6 +258,43 @@
       \field{journaltitle}{https://www.infineon.com/part/IMW120R045M1}
       \field{title}{IMW120R045M1 - Silicon carbide MOSFET discretes | Infineon Technologies}
     \endentry
+    \entry{infineonAN2020-41}{report}{}{}
+      \name{author}{1}{}{%
+        {{hash=8aea662ff77fef4f35191d192d1b1114}{%
+           family={{Infineon Technologies AG}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Infineon Technologies AG}%
+      }
+      \strng{namehash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{fullhash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{fullhashraw}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{bibnamehash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{authorbibnamehash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{authornamehash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{authorfullhash}{8aea662ff77fef4f35191d192d1b1114}
+      \strng{authorfullhashraw}{8aea662ff77fef4f35191d192d1b1114}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{4}
+      \field{note}{Revision 2.01}
+      \field{number}{AN2020-41}
+      \field{title}{{1200 V CIPOS Maxi CoolSiC MOSFET IPM application note}}
+      \field{type}{Application Note}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 68}
+      \range{pages}{68}
+      \verb{urlraw}
+      \verb https://www.infineon.com/assets/row/public/documents/cross-divisions/42/infineon-cipos-maxi-coolsic-mosfet-ipm-application-note-en.pdf
+      \endverb
+      \verb{url}
+      \verb https://www.infineon.com/assets/row/public/documents/cross-divisions/42/infineon-cipos-maxi-coolsic-mosfet-ipm-application-note-en.pdf
+      \endverb
+    \endentry
     \entry{infineonAN2017-46}{report}{}{}
       \name{author}{1}{}{%
         {{hash=8aea662ff77fef4f35191d192d1b1114}{%
@@ -275,6 +312,7 @@
       \strng{authornamehash}{8aea662ff77fef4f35191d192d1b1114}
       \strng{authorfullhash}{8aea662ff77fef4f35191d192d1b1114}
       \strng{authorfullhashraw}{8aea662ff77fef4f35191d192d1b1114}
+      \field{extraname}{2}
       \field{sortinit}{I}
       \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
       \field{labelnamesource}{author}
@@ -1060,7 +1098,6 @@
       \keyw{MOSFET;Costs;Silicon carbide;Multichip modules;Switches;High-voltage techniques;Logic gates;gate driver;Power Module;Series-Connected}
     \endentry
   \enddatalist
-  \missing{15}
 \endrefsection
 \endinput
 

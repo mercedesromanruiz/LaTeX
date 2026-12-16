@@ -559,36 +559,6 @@ INPUT ./Imagenes/Block Parameters N-Channel MOSFET SPICE.png
 INPUT ./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 INPUT ./Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
 INPUT Capitulos/Capitulo 5 - Validación y Comparativa de Resultados.tex
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
-INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
-INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
 INPUT ./Imagenes/Typical Output Characteristics.png
 INPUT ./Imagenes/Typical Output Characteristics.png
 INPUT ./Imagenes/Typical Output Characteristics.png
@@ -608,6 +578,66 @@ INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
 INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png
+INPUT ./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png
 INPUT ./Imagenes/AN2017-46 Turn On Waveform.png

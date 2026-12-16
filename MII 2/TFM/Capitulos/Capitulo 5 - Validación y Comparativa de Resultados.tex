@@ -4,6 +4,43 @@
 
 Para validar el comportamiento estático de los modelos se han simulado tres de las curvas características que el fabricante proporciona en la nota de aplicación AN2017-46. Por un lado, la resistencia en conducción en función de la temperatura de la unión, con $V_{GS} = 15$~V y corrientes de drenador de 20 y 40~A. Por otro, la característica de transferencia, obtenida con $V_{DS} = 20$~V para temperaturas de la unión de 25 y 175~\textdegree C. Por último, la característica de salida, que recoge la corriente de drenador en función de $V_{DS}$ para varias tensiones de puerta a esas mismas temperaturas. En las dos primeras, el resultado de cada simulación se ha superpuesto a la curva de referencia, de modo que la diferencia entre ambas se aprecia directamente. En la característica de salida, en cambio, el número de curvas es mayor, por lo que las simuladas se presentan junto a las de referencia con los mismos ejes y escalas~\cite{infineonAN2017-46}.
 
+La figura~\ref{fig: Validacion salida} recoge la característica de salida con tensiones de puerta de 17, 15, 13, 10 y 7~V. El bloque \textit{MOSFET (Ideal, Switching)} describe la conducción con una única curva para cada temperatura, por lo que da la misma corriente con cualquier tensión de puerta superior a la tensión umbral. Esta curva queda cerca de la de referencia con 15~V, pero se aleja mucho de las demás. Por ejemplo, con $V_{GS} = 7$~V y $V_{DS} = 4$~V el modelo da unos 55~A a 25~\textdegree C, cuando según la referencia el dispositivo apenas supera 1~A.
+
+Los dos modelos \textit{N-Channel MOSFET}, en cambio, reproducen la familia de curvas. La pendiente disminuye de forma progresiva al aumentar $V_{DS}$ y, con tensiones de puerta bajas, la corriente a 175~\textdegree C es mayor que a 25~\textdegree C, mientras que con tensiones altas ocurre lo contrario. El modelo parametrizado con las curvas de la nota de aplicación coincide prácticamente con la referencia, aunque sus curvas presentan pequeños escalones. Estos escalones no se deben a la simulación, sino a la precisión con la que se han extraído los puntos de las curvas de referencia, ya que el bloque interpola directamente entre los valores de la tabla. El modelo obtenido a partir del modelo \ac{SPICE} da las curvas más suaves y, a 25~\textdegree C, se ajusta bien a la referencia, aunque con 13 y 15~V la corriente queda algo por debajo. A 175~\textdegree C, sin embargo, sobrestima la corriente con las tensiones de puerta más altas y la subestima con las más bajas: con $V_{GS} = 10$~V y $V_{DS} = 10$~V da unos 28~A, frente a unos 32~A en la referencia. Este comportamiento es coherente con la resistencia en conducción obtenida con este modelo, que a 175~\textdegree C queda por debajo de la de referencia.
+
+\begin{figure}
+    \centering
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/Typical Output Characteristics.png}
+        \caption{Referencia (AN2017-46).}
+        \label{fig: Validacion salida - Referencia}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png}
+        \caption{MOSFET (Ideal, Switching).}
+        \label{fig: Validacion salida - Ideal}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET - Typical output characteristics.png}
+        \caption{N-Channel MOSFET, nota de aplicación.}
+        \label{fig: Validacion salida - NChannel HD}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png}
+        \caption{N-Channel MOSFET, modelo SPICE.}
+        \label{fig: Validacion salida - NChannel SPICE}
+    \end{subfigure}
+    \caption{Característica de salida}
+    \label{fig: Validacion salida}
+\end{figure}
+
 La figura~\ref{fig: Validacion RDSon} muestra la resistencia en conducción obtenida con cada modelo. En el modelo \textit{MOSFET (Ideal, Switching)}, la resistencia crece de forma prácticamente lineal con la temperatura, por lo que solo coincide con la curva de referencia en un punto para cada corriente. A 25~\textdegree C la sobrestima un 11~\% con 20~A y un 20~\% con 40~A, mientras que a 175~\textdegree C queda entre un 3 y un 6~\% por debajo. El modelo \textit{N-Channel MOSFET} parametrizado con las curvas de la nota de aplicación se ajusta a la referencia hasta 125~\textdegree C, con diferencias inferiores al 5~\%. Por encima de esta temperatura, la resistencia simulada crece más despacio que la de referencia y a 175~\textdegree C queda un 7~\% por debajo. El modelo obtenido a partir del modelo \ac{SPICE} presenta una pendiente menor: a 25~\textdegree C la resistencia simulada es entre un 5 y un 9~\% mayor que la de referencia y a 175~\textdegree C, entre un 13 y un 15~\% menor. Hay que tener en cuenta que la nota de aplicación presenta esta curva como un ejemplo de la tecnología, por lo que no tiene por qué corresponder exactamente al dispositivo que describe el modelo \ac{SPICE}.
 
 \begin{figure}
@@ -60,47 +97,85 @@ En la característica de transferencia, recogida en la figura~\ref{fig: Validaci
     \label{fig: Validacion transferencia}
 \end{figure}
 
+\section{Comportamiento dinámico}
 
-La figura~\ref{fig: Validacion salida} recoge la característica de salida con tensiones de puerta de 17, 15, 13, 10 y 7~V. El bloque \textit{MOSFET (Ideal, Switching)} describe la conducción con una única curva para cada temperatura, por lo que da la misma corriente con cualquier tensión de puerta superior a la tensión umbral. Esta curva queda cerca de la de referencia con 15~V, pero se aleja mucho de las demás. Por ejemplo, con $V_{GS} = 7$~V y $V_{DS} = 4$~V el modelo da unos 55~A a 25~\textdegree C, cuando según la referencia el dispositivo apenas supera 1~A.
+El comportamiento dinámico se ha validado en dos pasos. En primer lugar, se han simulado las energías de conmutación que la nota de aplicación AN2020-41 proporciona para el propio módulo IM828-XCC. Estas curvas se obtienen mediante un ensayo con carga inductiva a una temperatura de la unión de 150~\textdegree C y recogen $E_{on}$, $E_{off}$ y su suma, $E_{tot}$, en función de la corriente de drenador para tensiones de alimentación del circuito de disparo $V_{DD}$ de 15 y 18~V. Esta tensión es la que el circuito de disparo aplica a la puerta para encender el \ac{MOSFET}, mientras que el apagado se realiza con 0~V. Además, el circuito de disparo del módulo limita la velocidad de conmutación a unos pocos voltios por nanosegundo, muy por debajo de lo que permite el \ac{MOSFET} de \ac{SiC} por sí solo~\cite{infineonAN2020-41}. Por ello, en la simulación este circuito se ha representado mediante una resistencia de puerta equivalente para el encendido y otra para el apagado.
 
-Los dos modelos \textit{N-Channel MOSFET}, en cambio, reproducen la familia de curvas. La pendiente disminuye de forma progresiva al aumentar $V_{DS}$ y, con tensiones de puerta bajas, la corriente a 175~\textdegree C es mayor que a 25~\textdegree C, mientras que con tensiones altas ocurre lo contrario. El modelo parametrizado con las curvas de la nota de aplicación coincide prácticamente con la referencia, aunque sus curvas presentan pequeños escalones. Estos escalones no se deben a la simulación, sino a la precisión con la que se han extraído los puntos de las curvas de referencia, ya que el bloque interpola directamente entre los valores de la tabla. El modelo obtenido a partir del modelo \ac{SPICE} da las curvas más suaves y, a 25~\textdegree C, se ajusta bien a la referencia, aunque con 13 y 15~V la corriente queda algo por debajo. A 175~\textdegree C, sin embargo, sobrestima la corriente con las tensiones de puerta más altas y la subestima con las más bajas: con $V_{GS} = 10$~V y $V_{DS} = 10$~V da unos 28~A, frente a unos 32~A en la referencia. Este comportamiento es coherente con la resistencia en conducción obtenida con este modelo, que a 175~\textdegree C queda por debajo de la de referencia.
+La figura~\ref{fig: Validacion energias} superpone las energías simuladas a las de referencia y la tabla~\ref{tab: Energias conmutacion} recoge los valores obtenidos con 40~A. El modelo \textit{MOSFET (Ideal, Switching)} subestima mucho las pérdidas: su energía total con 40~A es de unos 960~$\mu$J, frente a 3870~$\mu$J en la referencia con 15~V, y $E_{off}$ apenas aumenta con la corriente. Además, el resultado es el mismo con 15 y con 18~V, ya que el bloque calcula las energías a partir de tablas que dependen de la corriente, pero no de la tensión de puerta. Estas tablas proceden de la hoja de datos de un \ac{MOSFET} discreto, que conmuta mucho más rápido que el módulo, lo que puede explicar buena parte de la diferencia.
+
+Los dos modelos \textit{N-Channel MOSFET} se acercan bastante más a la referencia. Con 15~V, el modelo parametrizado con las curvas de la nota de aplicación AN2017-46 reproduce $E_{on}$ con una diferencia del 9~\%, pero subestima $E_{off}$ en torno a un 30~\%, de modo que la energía total queda un 15~\% por debajo. El modelo obtenido a partir del modelo \ac{SPICE}, en cambio, reproduce casi exactamente $E_{on}$ y sobrestima $E_{off}$ en torno a un 30~\%, por lo que la energía total queda un 14~\% por encima. Al pasar a 18~V, ambos modelos reducen $E_{on}$ y mantienen prácticamente $E_{off}$, como ocurre en la referencia. Sin embargo, esta reducción de $E_{on}$ supera el 30~\%, frente al 18~\% que indica el fabricante, por lo que con 18~V los dos modelos subestiman $E_{on}$, en un 29 y un 18~\%, respectivamente.
 
 \begin{figure}
     \centering
-    \begin{subfigure}[c]{0.48\textwidth}
+    \begin{subfigure}[c]{0.45\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{Imagenes/Typical Output Characteristics.png}
-        \caption{Referencia (AN2017-46).}
-        \label{fig: Validacion salida - Referencia}
+        \includegraphics[width=\textwidth]{Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png}
+        \caption{MOSFET (Ideal, Switching), 15~V.}
+        \label{fig: Validacion energias - Ideal 15}
     \end{subfigure}
     \hfill
-    \begin{subfigure}[c]{0.48\textwidth}
+    \begin{subfigure}[c]{0.45\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png}
-        \caption{MOSFET (Ideal, Switching).}
-        \label{fig: Validacion salida - Ideal}
+        \includegraphics[width=\textwidth]{Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png}
+        \caption{MOSFET (Ideal, Switching), 18~V.}
+        \label{fig: Validacion energias - Ideal 18}
     \end{subfigure}
     \hfill
-    \begin{subfigure}[c]{0.48\textwidth}
+    \begin{subfigure}[c]{0.45\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET - Typical output characteristics.png}
-        \caption{N-Channel MOSFET, nota de aplicación.}
-        \label{fig: Validacion salida - NChannel HD}
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png}
+        \caption{N-Channel MOSFET, nota de aplicación, 15~V.}
+        \label{fig: Validacion energias - NChannel HD 15}
     \end{subfigure}
     \hfill
-    \begin{subfigure}[c]{0.48\textwidth}
+    \begin{subfigure}[c]{0.45\textwidth}
         \centering
-        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png}
-        \caption{N-Channel MOSFET, modelo SPICE.}
-        \label{fig: Validacion salida - NChannel SPICE}
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png}
+        \caption{N-Channel MOSFET, nota de aplicación, 18~V.}
+        \label{fig: Validacion energias - NChannel HD 18}
     \end{subfigure}
-    \caption{Característica de salida}
-    \label{fig: Validacion salida}
+    \hfill
+    \begin{subfigure}[c]{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png}
+        \caption{N-Channel MOSFET, modelo SPICE, 15~V.}
+        \label{fig: Validacion energias - NChannel SPICE 15}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[c]{0.45\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png}
+        \caption{N-Channel MOSFET, modelo SPICE, 18~V.}
+        \label{fig: Validacion energias - NChannel SPICE 18}
+    \end{subfigure}
+    \caption{Energías de conmutación del módulo con $T_j = 150$~\textdegree C}
+    \label{fig: Validacion energias}
 \end{figure}
 
-\section{Comportamiento dinámico}
+\begin{table}
+    \centering
+    \caption{Energías de conmutación del módulo con $I_D = 40$~A y $T_j = 150$~\textdegree C}
+    \label{tab: Energias conmutacion}
+    \begin{tabular}{|l|c|c|c|c|c|}
+        \hline
+        \textbf{Energía ($\mu$J)} & \textbf{$V_{DD}$ (V)} & \textbf{Referencia} & \textbf{Ideal} & \textbf{Nota de aplicación} & \textbf{Modelo SPICE} \\
+        \hline
+        $E_{on}$ & 15 & 2380 & 800 ($-66$~\%) & 2173 ($-9$~\%) & 2340 ($-2$~\%) \\
+        \cline{2-6}
+         & 18 & 1950 & 800 ($-59$~\%) & 1381 ($-29$~\%) & 1600 ($-18$~\%) \\
+        \hline
+        $E_{off}$ & 15 & 1570 & 160 ($-90$~\%) & 1112 ($-29$~\%) & 2060 (+31~\%) \\
+        \cline{2-6}
+         & 18 & 1470 & 160 ($-89$~\%) & 1119 ($-24$~\%) & 2075 (+41~\%) \\
+        \hline
+        $E_{tot}$ & 15 & 3870 & 960 ($-75$~\%) & 3285 ($-15$~\%) & 4410 (+14~\%) \\
+        \cline{2-6}
+         & 18 & 3420 & 960 ($-72$~\%) & 2500 ($-27$~\%) & 3680 (+8~\%) \\
+        \hline
+    \end{tabular}
+\end{table}
 
-El comportamiento dinámico se ha validado con el ensayo de doble pulso que recoge la nota de aplicación AN2017-46 para el encapsulado TO-247 de tres terminales. En este ensayo, el \ac{MOSFET} conmuta una carga inductiva alimentada a 800~V, con una temperatura de la unión de 175~\textdegree C y una tensión de puerta de $+15$~V en conducción y $-5$~V en corte. Como diodo de libre circulación se emplea el diodo de cuerpo de otro \ac{MOSFET} del mismo tipo. Las formas de onda de encendido y de apagado se obtienen con una corriente de 20~A y dos resistencias de puerta externas, de 4 y 15~$\Omega$, lo que permite comprobar además si cada modelo recoge el efecto de esta resistencia sobre la velocidad de conmutación~\cite{infineonAN2017-46}.
+A continuación, se ha simulado el ensayo de doble pulso que recoge la nota de aplicación AN2017-46 para el encapsulado TO-247 de tres terminales, que permite comparar en detalle las formas de onda de cada conmutación. En este ensayo, el \ac{MOSFET} conmuta una carga inductiva alimentada a 800~V, con una temperatura de la unión de 175~\textdegree C y una tensión de puerta de $+15$~V en conducción y $-5$~V en corte. Como diodo de libre circulación se emplea el diodo de cuerpo de otro \ac{MOSFET} del mismo tipo. Las formas de onda de encendido y de apagado se obtienen con una corriente de 20~A y dos resistencias de puerta externas, de 4 y 15~$\Omega$, lo que permite comprobar además si cada modelo recoge el efecto de esta resistencia sobre la velocidad de conmutación~\cite{infineonAN2017-46}.
 
 Dado el número de señales que intervienen en cada conmutación, las formas de onda simuladas no se han superpuesto a las de referencia, sino que se presentan junto a ellas con los mismos ejes y escalas. Las figuras~\ref{fig: Validacion encendido} y~\ref{fig: Validacion apagado} recogen el encendido y el apagado, respectivamente, y la tabla~\ref{tab: Parametros conmutacion} resume los tiempos y las energías de conmutación medidos en cada caso.
 
@@ -225,8 +300,8 @@ En conjunto, el modelo parametrizado con las curvas de la nota de aplicación es
 
 \section{Comparativa de los modelos}
 
-Los resultados anteriores muestran que los tres modelos responden a usos distintos. El modelo \textit{MOSFET (Ideal, Switching)} da una estimación razonable de la resistencia en conducción, con errores de hasta un 20~\% a baja temperatura, pero no reproduce las características de transferencia y de salida ni las formas de onda de la conmutación.
+Los resultados anteriores muestran que los tres modelos responden a usos distintos. El modelo \textit{MOSFET (Ideal, Switching)} da una estimación razonable de la resistencia en conducción, con errores de hasta un 20~\% a baja temperatura, pero no reproduce las características de transferencia y de salida ni las formas de onda de la conmutación. Además, subestima las energías de conmutación del módulo en más de un 70~\%, ya que sus tablas de pérdidas proceden de un \ac{MOSFET} discreto que conmuta mucho más rápido.
 
-Los dos modelos \textit{N-Channel MOSFET}, en cambio, reproducen las características estáticas y la forma de las conmutaciones. El parametrizado con las curvas de la nota de aplicación se ajusta mejor a la resistencia en conducción y a la mayoría de los parámetros de conmutación, con energías entre un 20 y un 33~\% superiores a las de referencia. El obtenido a partir del modelo \ac{SPICE} reproduce mejor la característica de transferencia y el amortiguamiento de las oscilaciones, pero llega a duplicar la energía de apagado. Ninguno de los dos alcanza el pico de corriente del encendido, debido a la falta de recuperación inversa del diodo, y ambos retrasan el encendido respecto a la referencia.
+Los dos modelos \textit{N-Channel MOSFET}, en cambio, reproducen las características estáticas y la forma de las conmutaciones. El parametrizado con las curvas de la nota de aplicación se ajusta mejor a la resistencia en conducción y a la mayoría de los parámetros de conmutación, con energías entre un 20 y un 33~\% superiores a las de referencia en el ensayo de doble pulso. Sin embargo, con las curvas del módulo ocurre lo contrario y la energía total queda entre un 15 y un 27~\% por debajo de la de referencia. El obtenido a partir del modelo \ac{SPICE} reproduce mejor la característica de transferencia y el amortiguamiento de las oscilaciones, pero llega a duplicar la energía de apagado en el ensayo de doble pulso. Con las curvas del módulo, por el contrario, es el que más se acerca a la referencia, con una energía total entre un 8 y un 14~\% superior. Ninguno de los dos alcanza el pico de corriente del encendido, debido a la falta de recuperación inversa del diodo, y ambos retrasan el encendido respecto a la referencia.
 
 En cuanto a la parametrización, el modelo basado en la nota de aplicación exige extraer y depurar manualmente cada curva, mientras que el basado en el modelo \ac{SPICE} genera las tablas de forma automática y cubre todo el rango de tensiones de bloqueo, aunque depende de que el fabricante proporcione ese modelo. Por tanto, el modelo \textit{MOSFET (Ideal, Switching)} resulta adecuado para simular el accionamiento completo durante intervalos largos, por ejemplo para estudiar su control, mientras que los modelos \textit{N-Channel MOSFET} son los indicados cuando interesa el detalle de cada conmutación, como en el diseño del circuito de disparo.

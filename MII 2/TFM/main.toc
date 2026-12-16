@@ -20,12 +20,12 @@
 \contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{29}{}%
 \contentsline {section}{\numberline {4.1}Bloque MOSFET (Ideal, Switching) con puerto térmico}{29}{}%
 \contentsline {section}{\numberline {4.2}N-Channel MOSFET}{31}{}%
-\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{33}{}%
+\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{32}{}%
 \contentsline {subsection}{\numberline {4.2.2}Parametrización a partir del modelo SPICE del fabricante}{34}{}%
-\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{39}{}%
-\contentsline {section}{\numberline {5.1}Comportamiento estático}{39}{}%
-\contentsline {section}{\numberline {5.2}Comportamiento dinámico}{41}{}%
-\contentsline {section}{\numberline {5.3}Comparativa de los modelos}{44}{}%
+\contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{37}{}%
+\contentsline {section}{\numberline {5.1}Comportamiento estático}{37}{}%
+\contentsline {section}{\numberline {5.2}Comportamiento dinámico}{39}{}%
+\contentsline {section}{\numberline {5.3}Comparativa de los modelos}{45}{}%
 \contentsline {chapter}{\numberline {6}Responsabilidad profesional y sostenibilidad}{47}{}%
 \contentsline {section}{\numberline {6.1}Evaluación de impactos (social, económico y medioambiental)}{47}{}%
 \contentsline {section}{\numberline {6.2}Análisis de aspectos legales y éticos}{48}{}%
@@ -34,5 +34,7 @@
 \contentsline {section}{\numberline {7.1}Planificación temporal}{51}{}%
 \contentsline {section}{\numberline {7.2}Presupuesto y evaluación de costes de ingeniería}{53}{}%
 \contentsline {chapter}{\numberline {8}Conclusiones y líneas futuras}{57}{}%
-\contentsline {chapter}{Bibliografía}{58}{}%
-\contentsline {chapter}{\numberline {A}Código de tratamiento de datos}{63}{}%
+\contentsline {section}{\numberline {8.1}Conclusiones}{57}{}%
+\contentsline {section}{\numberline {8.2}Líneas futuras}{59}{}%
+\contentsline {chapter}{Bibliografía}{60}{}%
+\contentsline {chapter}{\numberline {A}Código de tratamiento de datos}{65}{}%

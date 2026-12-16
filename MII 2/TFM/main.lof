@@ -19,13 +19,14 @@
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {4.1}{\ignorespaces Parámetros del bloque MOSFET (Ideal, Switching)}}{32}{}%
 \contentsline {figure}{\numberline {4.2}{\ignorespaces Parámetros del bloque N-Channel MOSFET parametrizado con la hoja de datos}}{34}{}%
-\contentsline {figure}{\numberline {4.3}{\ignorespaces Parámetros del bloque N-Channel MOSFET parametrizado con el modelo SPICE}}{37}{}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Parámetros del bloque N-Channel MOSFET parametrizado con el modelo SPICE}}{36}{}%
 \addvspace {10\p@ }
-\contentsline {figure}{\numberline {5.1}{\ignorespaces Resistencia en conducción frente a la temperatura de la unión}}{40}{}%
-\contentsline {figure}{\numberline {5.2}{\ignorespaces Característica de transferencia}}{40}{}%
-\contentsline {figure}{\numberline {5.3}{\ignorespaces Característica de salida}}{41}{}%
-\contentsline {figure}{\numberline {5.4}{\ignorespaces Formas de onda de encendido con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{42}{}%
-\contentsline {figure}{\numberline {5.5}{\ignorespaces Formas de onda de apagado con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{43}{}%
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Característica de salida}}{38}{}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Resistencia en conducción frente a la temperatura de la unión}}{39}{}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Característica de transferencia}}{40}{}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Energías de conmutación del módulo con $T_j = 150$~\textdegree C}}{41}{}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces Formas de onda de encendido con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{43}{}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces Formas de onda de apagado con $I_{DS} = 20$~A y $T_j = 175$~\textdegree C}}{44}{}%
 \addvspace {10\p@ }
 \contentsline {figure}{\numberline {6.1}{\ignorespaces Objetivos de Desarrollo Sostenible relacionados con el trabajo \blx@tocontentsinit {0}\cite {ONU_ODS}}}{49}{}%
 \addvspace {10\p@ }
