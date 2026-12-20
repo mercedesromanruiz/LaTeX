@@ -20,7 +20,7 @@ CoolSiC es el nombre comercial con el que Infineon agrupa sus dispositivos de \a
 
 Esta celda presenta dos particularidades. La primera es que el canal se forma en una sola de las paredes de la trinchera, orientada según un plano de cristal en el que la unión con el óxido presenta pocos defectos, lo que facilita la conducción por el canal y permite emplear un óxido de puerta más grueso y, por tanto, más robusto. La segunda son las regiones p+ profundas conectadas a la fuente, que protegen el óxido de la trinchera cuando el dispositivo está en bloqueo. Entre ellas queda un estrecho paso de la región de deriva por el que debe circular la corriente, que se comporta como un \acs{JFET} integrado en la propia celda: cuanto mayor es la tensión drenador-fuente, más se estrecha este paso y más se limita la corriente. Estas mismas regiones forman, además, el diodo de cuerpo del dispositivo \cite{infineonAN2017-46}. 
 
-Esta estructura se refleja directamente en las curvas características que publica el fabricante. La figura~\ref{fig: Caracteristicas de Salida CoolSiC} recoge las características de salida para varias tensiones de puerta a 25 y 175~\textdegree C. Con tensiones drenador-fuente bajas, el dispositivo se comporta como una resistencia cuyo valor fija la tensión de puerta. Al aumentar la corriente, la pendiente de las curvas disminuye de forma progresiva, sin el codo marcado que separa la región lineal de la de saturación en el \ac{MOSFET} ideal descrito anteriormente. Este comportamiento se debe al \acs{JFET} integrado, que va estrangulando el paso de corriente conforme crece la tensión drenador-fuente, y tiene la ventaja de limitar la corriente en caso de cortocircuito \cite{infineonAN2017-46}. 
+Esta estructura se refleja directamente en las curvas características que publica el fabricante. La figura~\ref{fig: Caracteristicas de Salida CoolSiC} recoge las características de salida para varias tensiones de puerta a 25 y 175~\textdegree C. Con tensiones drenador-fuente bajas, el dispositivo se comporta como una resistencia cuyo valor fija la tensión de puerta. Al aumentar la corriente, la pendiente de las curvas disminuye de forma progresiva, sin el codo marcado que presenta un \ac{MOSFET} ideal entre la región lineal y la de saturación. Este comportamiento se debe al \acs{JFET} integrado, que va estrangulando el paso de corriente conforme crece la tensión drenador-fuente, y tiene la ventaja de limitar la corriente en caso de cortocircuito \cite{infineonAN2017-46}. 
 
 \begin{figure}
     \centering
@@ -30,7 +30,7 @@ Esta estructura se refleja directamente en las curvas características que publi
 \end{figure}
 
 
-La misma figura muestra que el efecto de la temperatura depende de la tensión de puerta. Con tensiones de puerta altas, la corriente disminuye al calentarse el dispositivo, mientras que con tensiones bajas ocurre lo contrario, por lo que no conviene mantenerlo encendido con una tensión de puerta reducida. En el punto de trabajo recomendado domina el primer efecto, y la resistencia en conducción $R_{DS(on)}$ aumenta con la temperatura en todo el rango de funcionamiento. Esto se debe a que $R_{DS(on)}$ es la suma de las resistencias del canal, del \acs{JFET} y de la región de deriva: la del canal disminuye con la temperatura, pero las otras dos aumentan y son las que pesan más. Gracias a ello, si varios dispositivos se conectan en paralelo, el que más se calienta conduce menos corriente y el reparto se equilibra por sí solo \cite{infineonAN2017-46}.
+La misma figura muestra que el efecto de la temperatura depende de la tensión de puerta. Con tensiones de puerta altas, la corriente disminuye al calentarse el dispositivo, mientras que con tensiones bajas ocurre lo contrario, por lo que no conviene mantenerlo encendido con una tensión de puerta reducida. En el punto de trabajo recomendado domina el primer efecto, y la resistencia en conducción $R_{DS(on)}$ aumenta con la temperatura en todo el rango de funcionamiento. Esto se debe a que $R_{DS(on)}$ es la suma de las resistencias del canal, del \acs{JFET} y de la región de deriva: la del canal disminuye con la temperatura, pero las otras dos aumentan y son las que pesan más. Este coeficiente de temperatura positivo favorece el reparto de corriente cuando se conectan varios dispositivos en paralelo: si uno de ellos se calienta más que los demás, su $R_{DS(on)}$ aumenta y conduce una parte menor de la corriente, lo que tiende a equilibrar el reparto \cite{infineonAN2017-46}.
 
 En esta tecnología, la tensión umbral típica supera los 4~V \cite{11269412}. Este valor da un buen margen frente al ruido y permite apagar el dispositivo con 0~V en muchas aplicaciones, aunque en las conmutaciones más rápidas se recomienda una tensión de apagado negativa. La tensión umbral disminuye al aumentar la temperatura y también al aumentar la tensión drenador-fuente, un efecto propio de los canales cortos. Por su parte, la característica de transferencia de la figura~\ref{fig: Caracteristicas de Transferencia CoolSiC} se mide con una tensión drenador-fuente fija de 20~V y presenta un punto de cruce en torno a $V_{GS} = 15$~V: por encima de esa tensión de puerta, la corriente disminuye con la temperatura \cite{infineonAN2017-46}.
 
@@ -87,7 +87,7 @@ El encapsulado, que se muestra en la figura~\ref{fig: Modulo IM828-XCC}, se deno
 \begin{figure}
     \centering
     \includegraphics[width = 0.5  \textwidth]{Imagenes/IM828-XCC Internal Electrical Schematic.png}
-    \caption{Esquema eléctrico del módulo IM828-XCC}
+    \caption{Esquema eléctrico del módulo IM828-XCC \cite{infineonIM828-XCC}}
     \label{fig: Esquema Electrico del módulo IM828-XCC}
 \end{figure}
 
@@ -120,7 +120,7 @@ La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las 
         Corriente de pulso & $I_{DP}$ & $\pm$60~A \\
         Potencia disipada por \ac{MOSFET} & $P_{tot}$ & 86~W \\
         Tiempo máximo de cortocircuito ($V_{DC} \leq 800$~V) & $t_{SC}$ & 3~\textmu s \\
-        Temperatura de unión & $T_J$ & $-40$ a 150~\textdegree C \\
+        Temperatura de unión & $T_j$ & $-40$ a 150~\textdegree C \\
         Resistencia térmica unión-carcasa por \ac{MOSFET} & $R_{thJC}$ & 1,45~K/W \\
         Tensión de alimentación del circuito de disparo & $V_{DD}$ & 13,5 -- 18,5~V (15~V típ.) \\
         Frecuencia de conmutación máxima ($V_{DD} = 15$~V) & $f_{PWM}$ & 80~kHz \\
@@ -131,11 +131,11 @@ La tabla~\ref{tab: Valores maximos IM828-XCC} recoge los valores máximos y las 
 
 La hoja de datos del módulo apenas incluye curvas características; en su lugar, da una serie de valores medidos en el propio módulo, con su circuito de disparo y $V_{DD} = 15$~V. En conducción, con una corriente de 20~A, la resistencia $R_{DS(on)}$ es de 55~m$\Omega$ a 25~\textdegree C (87~m$\Omega$ como máximo) y de 70~m$\Omega$ a 150~\textdegree C, mientras que la caída de tensión del diodo de cuerpo es de 3,9~V a 25~\textdegree C y 3,8~V a 150~\textdegree C \cite{infineonIM828-XCC}.
 
-Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM828-XCC}, se miden con 600~V y 20~A y se dan por separado para los interruptores superiores e inferiores, ya que los valores difieren de unos a otros. En ambos casos, el retardo de propagación, de unos 900~ns, es varias veces mayor que la propia conmutación, que dura entre 50 y 230~ns. Las energías se dan a 25 y 150~\textdegree C.
+Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM828-XCC}, se miden con 600~V y 20~A y se dan por separado para los interruptores superiores e inferiores, ya que los valores difieren de unos a otros. En ambos casos, el retardo de propagación, de unos 900~ns, es varias veces mayor que la propia conmutación, que dura entre 45 y 230~ns. Las energías se dan a 25 y 150~\textdegree C.
 
 \begin{table}
     \centering
-    \caption{Parámetros de conmutación del IM828-XCC ($V_{DC} = 600$~V, $I_D = 20$~A, $T_J = 25$~\textdegree C salvo indicación) \cite{infineonIM828-XCC}}
+    \caption{Parámetros de conmutación del IM828-XCC ($V_{DC} = 600$~V, $I_D = 20$~A, $T_j = 25$~\textdegree C salvo indicación) \cite{infineonIM828-XCC}}
     \label{tab: Conmutacion IM828-XCC}
     \begin{tabular}{| m{0.4\textwidth} | c | >{\centering\arraybackslash}m{0.16\textwidth} | >{\centering\arraybackslash}m{0.16\textwidth} |}
         \hline
@@ -155,7 +155,7 @@ Los parámetros de conmutación, recogidos en la tabla~\ref{tab: Conmutacion IM8
     \end{tabular}
 \end{table}
 
-Para facilitar el diseño con el IM828-XCC, Infineon ofrece además la placa de evaluación EVAL-M1-IM828-A, que forma parte de su plataforma modular iMOTION MADK para control de motores. La placa incorpora el módulo junto con el filtro de interferencias, el rectificador de entrada, los condensadores del bus de continua y una resistencia de medida de corriente, y se conecta a una placa de control a través de un conector de 20 terminales (M1). Está pensada para alimentarse directamente de la red trifásica; la placa está optimizada para 380~V, con un rango de entrada admisible de 320 a 480~V.\cite{infineonEVAL-M1-IM828-A}.
+Para facilitar el diseño con el IM828-XCC, Infineon ofrece además la placa de evaluación EVAL-M1-IM828-A, que forma parte de su plataforma modular iMOTION MADK para control de motores. La placa incorpora el módulo junto con el filtro de interferencias, el rectificador de entrada, los condensadores del bus de continua y una resistencia de medida de corriente, y se conecta a una placa de control a través de un conector de 20 terminales (M1). Está pensada para alimentarse directamente de la red trifásica; la placa está optimizada para 380~V, con un rango de entrada admisible de 320 a 480~V~\cite{infineonEVAL-M1-IM828-A}.
 
 \section{Software de simulación: Simulink}
 

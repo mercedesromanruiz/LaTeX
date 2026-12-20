@@ -45,9 +45,9 @@ Fig2a = [Fig2a; aux];
 % Borrar todas aquellas filas con un NaN
 
 Fig2a = rmmissing(Fig2a); 
-Ordenar por Vds y quitar las Vds repetidas promediando los valores de Ids que compartan Vds
+% Ordenar por Vds y quitar las Vds repetidas promediando los valores de Ids que compartan Vds
 Fig2a = groupsummary(Fig2a, {'Tj', 'Vgs', 'Vds'}, "mean", "Ids"); Fig2a = removevars(Fig2a, "GroupCount"); Fig2a = renamevars(Fig2a, "mean_Ids", "Ids");
-Forzar que todas las curvas pasen por el inicio Vds = 0 V, Ids = 0 A
+% Forzar que todas las curvas pasen por el inicio Vds = 0 V, Ids = 0 A
 tvPairs = unique(Fig2a(:, {'Tj', 'Vgs'}), 'rows');
 
 zeroRows = tvPairs;

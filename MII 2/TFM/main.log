@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  16 DEC 2026 20:09
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.7.23)  20 DEC 2026 14:21
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -354,8 +354,8 @@ Package babel Info: Making . an active character on input line 675.
 Package babel Info: Making < an active character on input line 722.
 Package babel Info: Making > an active character on input line 722.
 ))
-LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 15.
-LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 15.
+LaTeX Encoding Info:    Redeclaring text command \guillemotleft (encoding OT1) on input line 16.
+LaTeX Encoding Info:    Redeclaring text command \guillemotright (encoding OT1) on input line 16.
  (c:/texlive/2026/texmf-dist/tex/latex/biblatex/biblatex.sty
 Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
  (c:/texlive/2026/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
@@ -948,8 +948,8 @@ Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
 * \textheight=702.78308pt
 * \oddsidemargin=-1.1381pt
 * \evensidemargin=-1.1381pt
-* \topmargin=-33.0119pt
-* \headheight=12.0pt
+* \topmargin=-35.5119pt
+* \headheight=14.5pt
 * \headsep=19.8738pt
 * \topskip=12.0pt
 * \footskip=30.0pt
@@ -1063,7 +1063,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 [3
 
 
-]
+{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1129,7 +1129,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[11]) (./Documentos/Acronimos.tex
+[11]
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1137,7 +1137,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[12])
+[12]) (./Documentos/Acronimos.tex
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1145,9 +1145,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[13
-
-]
+[13]
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1156,6 +1154,24 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [14
+
+])
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[15]
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[16
 
 ]
 \openout2 = `Documentos/Indices.aux'.
@@ -1221,7 +1237,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 [3
 
 
-{c:/texlive/2026/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}])
+])
 \tf@lof=\write6
 \openout6 = `main.lof'.
 
@@ -1274,12 +1290,12 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 
 ]
 Cap\'{\i }tulo 1.
-<Imagenes/electricity-mix.png, id=121, 3412.75pt x 2959.055pt>
+<Imagenes/electricity-mix.png, id=128, 3412.75pt x 2959.055pt>
 File: Imagenes/electricity-mix.png Graphic file (type png)
 <use Imagenes/electricity-mix.png>
 Package pdftex.def Info: Imagenes/electricity-mix.png  used on input line 9.
 (pdftex.def)             Requested size: 204.85846pt x 177.5808pt.
-<Imagenes/car-sales.png, id=122, 3412.75pt x 2409.0pt>
+<Imagenes/car-sales.png, id=129, 3412.75pt x 2409.0pt>
 File: Imagenes/car-sales.png Graphic file (type png)
 <use Imagenes/car-sales.png>
 Package pdftex.def Info: Imagenes/car-sales.png  used on input line 15.
@@ -1320,7 +1336,12 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 
 [8 <./Imagenes/electricity-mix.png> <./Imagenes/car-sales.png>]
 Package acronym Info: Label `acro:MOSFET' overridden on input line 49.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 53.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 53.
 Package acronym Info: Label `acro:IPM' overridden on input line 53.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 53.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 55.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 57.
 
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -1347,7 +1368,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 Cap\'{\i }tulo 2.
 Package acronym Info: Label `acro:PWM' newly defined as it shall be overridden
 although it is yet undefined on input line 7.
-<Imagenes/inversor_trifasico.png, id=140, 346.1733pt x 150.68295pt>
+<Imagenes/inversor_trifasico.png, id=146, 346.1733pt x 150.68295pt>
 File: Imagenes/inversor_trifasico.png Graphic file (type png)
 <use Imagenes/inversor_trifasico.png>
 Package pdftex.def Info: Imagenes/inversor_trifasico.png  used on input line 11.
@@ -1366,15 +1387,17 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 [11
 
  <./Imagenes/inversor_trifasico.png (PNG copy)>]
-Package acronym Info: Label `acro:IGBT' newly defined as it shall be overridden
-although it is yet undefined on input line 21.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 20.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 21.
 Package acronym Info: Label `acro:GaN' overridden on input line 24.
-Package acronym Info: Label `acro:IGBT' overridden on input line 24.
-<Imagenes/Distribucion de bandas de energia en los solidos.png, id=144, 708.39656pt x 350.81062pt>
+Package acronym Info: Label `acro:MOSFET' overridden on input line 24.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 26.
+<Imagenes/Distribucion de bandas de energia en los solidos.png, id=150, 708.39656pt x 350.81062pt>
 File: Imagenes/Distribucion de bandas de energia en los solidos.png Graphic file (type png)
 <use Imagenes/Distribucion de bandas de energia en los solidos.png>
 Package pdftex.def Info: Imagenes/Distribucion de bandas de energia en los solidos.png  used on input line 34.
 (pdftex.def)             Requested size: 227.62206pt x 112.72203pt.
+Package acronym Info: Label `acro:MOSFET' overridden on input line 39.
 LaTeX Info: Redefining \. on input line 44.
 LaTeX Info: Redefining \% on input line 44.
 
@@ -1386,7 +1409,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [12]
-<Imagenes/MOSFET Canal N Esquema.png, id=148, 548.0475pt x 436.63126pt>
+<Imagenes/MOSFET Canal N Esquema.png, id=155, 548.0475pt x 436.63126pt>
 File: Imagenes/MOSFET Canal N Esquema.png Graphic file (type png)
 <use Imagenes/MOSFET Canal N Esquema.png>
 Package pdftex.def Info: Imagenes/MOSFET Canal N Esquema.png  used on input line 47.
@@ -1419,12 +1442,12 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [14]
-<Imagenes/MOSFET SiC planar.png, id=163, 225.0006pt x 152.2488pt>
+<Imagenes/MOSFET SiC planar.png, id=169, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC planar.png Graphic file (type png)
 <use Imagenes/MOSFET SiC planar.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC planar.png  used on input line 134.
 (pdftex.def)             Requested size: 204.85846pt x 138.61862pt.
-<Imagenes/MOSFET SiC trinchera.png, id=164, 225.0006pt x 152.2488pt>
+<Imagenes/MOSFET SiC trinchera.png, id=170, 225.0006pt x 152.2488pt>
 File: Imagenes/MOSFET SiC trinchera.png Graphic file (type png)
 <use Imagenes/MOSFET SiC trinchera.png>
 Package pdftex.def Info: Imagenes/MOSFET SiC trinchera.png  used on input line 140.
@@ -1438,16 +1461,15 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [15]
-<Imagenes/WBG semiconductor applications.jpg, id=168, 2330.7075pt x 1830.84pt>
+<Imagenes/WBG semiconductor applications.jpg, id=174, 2330.7075pt x 1830.84pt>
 File: Imagenes/WBG semiconductor applications.jpg Graphic file (type jpg)
 <use Imagenes/WBG semiconductor applications.jpg>
 Package pdftex.def Info: Imagenes/WBG semiconductor applications.jpg  used on input line 155.
 (pdftex.def)             Requested size: 273.14923pt x 214.55104pt.
 Package acronym Info: Label `acro:Si' overridden on input line 156.
 Package acronym Info: Label `acro:Si' overridden on input line 156.
-Package acronym Info: Label `acro:IPM' overridden on input line 164.
-LaTeX Info: Redefining \. on input line 165.
-LaTeX Info: Redefining \% on input line 165.
+LaTeX Info: Redefining \. on input line 164.
+LaTeX Info: Redefining \% on input line 164.
 
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -1456,7 +1478,9 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[16 <./Imagenes/MOSFET SiC planar.png (PNG copy)> <./Imagenes/MOSFET SiC trinchera.png (PNG copy)>]) (./Capitulos/Capitulo 3 - Entorno de Simulación y Objeto de Estudio.tex
+[16 <./Imagenes/MOSFET SiC planar.png (PNG copy)> <./Imagenes/MOSFET SiC trinchera.png (PNG copy)>]
+Package acronym Info: Label `acro:IPM' overridden on input line 164.
+) (./Capitulos/Capitulo 3 - Entorno de Simulación y Objeto de Estudio.tex
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1475,16 +1499,14 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[18
-
-]
+[18]
 Cap\'{\i }tulo 3.
-<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=178, 946.28531pt x 220.57407pt>
+<Imagenes/Solutions using 1200 V CoolSiC MOSFET.png, id=185, 946.28531pt x 220.57407pt>
 File: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png Graphic file (type png)
 <use Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>
 Package pdftex.def Info: Imagenes/Solutions using 1200 V CoolSiC MOSFET.png  used on input line 9.
 (pdftex.def)             Requested size: 341.43307pt x 79.58498pt.
-<Imagenes/Infineon SiC MOSFET cell.png, id=179, 134.00063pt x 258.21469pt>
+<Imagenes/Infineon SiC MOSFET cell.png, id=186, 134.00063pt x 258.21469pt>
 File: Imagenes/Infineon SiC MOSFET cell.png Graphic file (type png)
 <use Imagenes/Infineon SiC MOSFET cell.png>
 Package pdftex.def Info: Imagenes/Infineon SiC MOSFET cell.png  used on input line 16.
@@ -1499,14 +1521,16 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[19 <./Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>]
-<Imagenes/Typical Output Characteristics.png, id=184, 376.40625pt x 381.67593pt>
+[19
+
+ <./Imagenes/Solutions using 1200 V CoolSiC MOSFET.png>]
+<Imagenes/Typical Output Characteristics.png, id=191, 376.40625pt x 381.67593pt>
 File: Imagenes/Typical Output Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Output Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Output Characteristics.png  used on input line 27.
 (pdftex.def)             Requested size: 227.62206pt x 230.81273pt.
 Package acronym Info: Label `acro:JFET' overridden on input line 33.
-<Imagenes/Typical Transfer Characteristics.png, id=185, 355.3275pt x 352.31625pt>
+<Imagenes/Typical Transfer Characteristics.png, id=192, 355.3275pt x 352.31625pt>
 File: Imagenes/Typical Transfer Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Transfer Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Transfer Characteristics.png  used on input line 39.
@@ -1530,17 +1554,17 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [21 <./Imagenes/Typical Output Characteristics.png> <./Imagenes/Typical Transfer Characteristics.png>]
-<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=196, 409.53pt x 375.65344pt>
+<Imagenes/Typical capacitance as a function of the drain-source voltage.png, id=202, 409.53pt x 375.65344pt>
 File: Imagenes/Typical capacitance as a function of the drain-source voltage.png Graphic file (type png)
 <use Imagenes/Typical capacitance as a function of the drain-source voltage.png>
 Package pdftex.def Info: Imagenes/Typical capacitance as a function of the drain-source voltage.png  used on input line 48.
 (pdftex.def)             Requested size: 227.62206pt x 208.79965pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=197, 381.67593pt x 395.22656pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png, id=203, 381.67593pt x 395.22656pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 25).png  used on input line 59.
 (pdftex.def)             Requested size: 218.51521pt x 226.2705pt.
-<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=198, 391.4625pt x 392.96812pt>
+<Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png, id=204, 391.4625pt x 392.96812pt>
 File: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png Graphic file (type png)
 <use Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png>
 Package pdftex.def Info: Imagenes/Reverse current as a function of the voltage at different gate voltages and temperature (Tj 175).png  used on input line 65.
@@ -1559,12 +1583,12 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [22 <./Imagenes/Typical capacitance as a function of the drain-source voltage.png>]
-<Imagenes/IM828-XCC.png, id=203, 504.38437pt x 237.13594pt>
+<Imagenes/IM828-XCC.png, id=209, 504.38437pt x 237.13594pt>
 File: Imagenes/IM828-XCC.png Graphic file (type png)
 <use Imagenes/IM828-XCC.png>
 Package pdftex.def Info: Imagenes/IM828-XCC.png  used on input line 80.
 (pdftex.def)             Requested size: 227.62206pt x 107.01773pt.
-<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=204, 496.85625pt x 529.22719pt>
+<Imagenes/IM828-XCC Internal Electrical Schematic.png, id=210, 496.85625pt x 529.22719pt>
 File: Imagenes/IM828-XCC Internal Electrical Schematic.png Graphic file (type png)
 <use Imagenes/IM828-XCC Internal Electrical Schematic.png>
 Package pdftex.def Info: Imagenes/IM828-XCC Internal Electrical Schematic.png  used on input line 89.
@@ -1674,7 +1698,7 @@ Overfull \hbox (2.58754pt too wide) in paragraph at lines 46--47
 []\T1/cmr/m/n/12 La fi-gu-ra 4.1[] mues-tra el blo-que pa-ra-me-tri-za-do con el com-po-nen-te []. 
  []
 
-<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=238, 712.91344pt x 776.9025pt>
+<Imagenes/Block Parameters MOSFET (Ideal, Switching).png, id=245, 712.91344pt x 776.9025pt>
 File: Imagenes/Block Parameters MOSFET (Ideal, Switching).png Graphic file (type png)
 <use Imagenes/Block Parameters MOSFET (Ideal, Switching).png>
 Package pdftex.def Info: Imagenes/Block Parameters MOSFET (Ideal, Switching).png  used on input line 52.
@@ -1706,7 +1730,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [33]
-<Imagenes/Block Parameters N-Channel MOSFET.png, id=251, 709.90219pt x 774.64406pt>
+<Imagenes/Block Parameters N-Channel MOSFET.png, id=257, 709.90219pt x 774.64406pt>
 File: Imagenes/Block Parameters N-Channel MOSFET.png Graphic file (type png)
 <use Imagenes/Block Parameters N-Channel MOSFET.png>
 Package pdftex.def Info: Imagenes/Block Parameters N-Channel MOSFET.png  used on input line 94.
@@ -1734,7 +1758,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [35]
-<Imagenes/Block Parameters N-Channel MOSFET SPICE.png, id=260, 723.45282pt x 813.0375pt>
+<Imagenes/Block Parameters N-Channel MOSFET SPICE.png, id=266, 723.45282pt x 813.0375pt>
 File: Imagenes/Block Parameters N-Channel MOSFET SPICE.png Graphic file (type png)
 <use Imagenes/Block Parameters N-Channel MOSFET SPICE.png>
 Package pdftex.def Info: Imagenes/Block Parameters N-Channel MOSFET SPICE.png  used on input line 127.
@@ -1756,17 +1780,17 @@ File: Imagenes/Typical Output Characteristics.png Graphic file (type png)
 <use Imagenes/Typical Output Characteristics.png>
 Package pdftex.def Info: Imagenes/Typical Output Characteristics.png  used on input line 15.
 (pdftex.def)             Requested size: 218.51521pt x 221.58185pt.
-<Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png, id=265, 855.195pt x 767.9892pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png, id=272, 855.195pt x 767.9892pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png  used on input line 22.
 (pdftex.def)             Requested size: 218.51521pt x 196.22722pt.
-<Imagenes/N-Channel MOSFET - Typical output characteristics.png, id=266, 855.195pt x 767.9892pt>
+<Imagenes/N-Channel MOSFET - Typical output characteristics.png, id=273, 855.195pt x 767.9892pt>
 File: Imagenes/N-Channel MOSFET - Typical output characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical output characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical output characteristics.png  used on input line 29.
 (pdftex.def)             Requested size: 218.51521pt x 196.22722pt.
-<Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png, id=267, 856.1586pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png, id=274, 856.1586pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png  used on input line 36.
@@ -1796,51 +1820,51 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [38 <./Imagenes/MOSFET (Ideal, Switching) - Typical output characteristics.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical output characteristics.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical output characteristics.png (PNG copy)>]
-<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=275, 855.195pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png, id=281, 936.1374pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png  used on input line 50.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png, id=276, 855.195pt x 681.747pt>
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
+<Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png, id=282, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png  used on input line 57.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
 
 Underfull \hbox (badness 5490) in paragraph at lines 58--58
 []\T1/cmr/m/n/10.95 (b) |N-Channel MOS-FET,
  []
 
-<Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png, id=277, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png, id=283, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png  used on input line 64.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
 
 Underfull \hbox (badness 7064) in paragraph at lines 65--65
 []\T1/cmr/m/n/10.95 (c) |N-Channel MOS-FET,
  []
 
-<Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png, id=278, 855.195pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png, id=284, 936.1374pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical transfer characteristics.png  used on input line 78.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
-<Imagenes/N-Channel MOSFET - Typical transfer characteristics.png, id=279, 855.195pt x 681.747pt>
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
+<Imagenes/N-Channel MOSFET - Typical transfer characteristics.png, id=285, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical transfer characteristics.png  used on input line 85.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
 
 Underfull \hbox (badness 5490) in paragraph at lines 86--86
 []\T1/cmr/m/n/10.95 (b) |N-Channel MOS-FET,
  []
 
-<Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png, id=280, 855.195pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png, id=286, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical transfer characteristics.png  used on input line 92.
-(pdftex.def)             Requested size: 136.57462pt x 108.87369pt.
+(pdftex.def)             Requested size: 136.57462pt x 99.45932pt.
 
 Underfull \hbox (badness 7064) in paragraph at lines 93--93
 []\T1/cmr/m/n/10.95 (c) |N-Channel MOS-FET,
@@ -1854,46 +1878,38 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [39 <./Imagenes/MOSFET (Ideal, Switching) - Typical on resistance vs juntion temperature.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical on resistance vs juntion temperature.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical on resistance vs juntion temperature.png (PNG copy)>]
-<Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png, id=284, 856.1586pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png, id=290, 936.1374pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png  used on input line 112.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-<Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png, id=285, 856.1586pt x 681.747pt>
+(pdftex.def)             Requested size: 204.85846pt x 149.18379pt.
+<Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png, id=291, 774.7344pt x 601.7682pt>
 File: Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png>
 Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png  used on input line 119.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-<Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png, id=286, 856.1586pt x 681.747pt>
+(pdftex.def)             Requested size: 204.85846pt x 159.11888pt.
+<Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png, id=292, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png  used on input line 126.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-<Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png, id=287, 856.1586pt x 681.747pt>
+(pdftex.def)             Requested size: 204.85846pt x 149.18379pt.
+<Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png, id=293, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png  used on input line 133.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-<Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png, id=288, 856.1586pt x 681.747pt>
+(pdftex.def)             Requested size: 204.85846pt x 149.18379pt.
+<Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png, id=294, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png  used on input line 140.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-<Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png, id=289, 856.1586pt x 681.747pt>
+(pdftex.def)             Requested size: 204.85846pt x 149.18379pt.
+<Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png, id=295, 936.1374pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png>
 Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png  used on input line 147.
-(pdftex.def)             Requested size: 204.85846pt x 163.12329pt.
-
-Overfull \hbox (64.97153pt too wide) in paragraph at lines 159--176
- [][] 
- []
-
-
-Underfull \vbox (badness 5711) has occurred while \output is active []
-
-LaTeX Info: Redefining \. on input line 180.
-LaTeX Info: Redefining \% on input line 180.
+(pdftex.def)             Requested size: 204.85846pt x 149.18379pt.
+LaTeX Info: Redefining \. on input line 181.
+LaTeX Info: Redefining \% on input line 181.
 
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -1911,51 +1927,73 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [41 <./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 15.png (PNG copy)> <./Imagenes/MOSFET (Ideal, Switching) - Typical switching energy losses at Tj 150 Vgs 18.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 15.png (PNG copy)> <./Imagenes/N-Channel MOSFET - Typical switching energy losses at Tj 150 Vgs 18.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 15.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE - Typical switching energy losses at Tj 150 Vgs 18.png (PNG copy)>]
-<Imagenes/AN2017-46 Turn On Waveform.png, id=296, 422.32782pt x 316.93407pt>
+<Imagenes/AN2017-46 Turn On Waveform.png, id=302, 422.32782pt x 316.93407pt>
 File: Imagenes/AN2017-46 Turn On Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 186.
+Package pdftex.def Info: Imagenes/AN2017-46 Turn On Waveform.png  used on input line 188.
 (pdftex.def)             Requested size: 218.51521pt x 163.98453pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=297, 893.739pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png, id=303, 893.739pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png  used on input line 193.
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png  used on input line 195.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=298, 893.739pt x 681.747pt>
+<Imagenes/N-Channel MOSFET Turn On Waveform.png, id=304, 893.739pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET Turn On Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 200.
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn On Waveform.png  used on input line 202.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png, id=299, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png, id=305, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png  used on input line 207.
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png  used on input line 209.
 (pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
-<Imagenes/AN2017-46 Turn Off Waveform.png, id=300, 816.80156pt x 608.2725pt>
+
+Underfull \vbox (badness 1406) has occurred while \output is active []
+
+LaTeX Info: Redefining \. on input line 220.
+LaTeX Info: Redefining \% on input line 220.
+
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[42 <./Imagenes/AN2017-46 Turn On Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png (PNG copy)>]
+<Imagenes/AN2017-46 Turn Off Waveform.png, id=311, 816.80156pt x 608.2725pt>
 File: Imagenes/AN2017-46 Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/AN2017-46 Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 223.
+Package pdftex.def Info: Imagenes/AN2017-46 Turn Off Waveform.png  used on input line 225.
 (pdftex.def)             Requested size: 218.51521pt x 162.72289pt.
-<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=301, 893.739pt x 681.747pt>
+<Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png, id=312, 893.739pt x 681.747pt>
 File: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png  used on input line 230.
+Package pdftex.def Info: Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png  used on input line 232.
 (pdftex.def)             Requested size: 218.51521pt x 166.68098pt.
-<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=302, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET Turn Off Waveform.png, id=313, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 237.
+Package pdftex.def Info: Imagenes/N-Channel MOSFET Turn Off Waveform.png  used on input line 239.
 (pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
-<Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png, id=303, 875.9124pt x 681.747pt>
+<Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png, id=314, 875.9124pt x 681.747pt>
 File: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png Graphic file (type png)
 <use Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png>
-Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png  used on input line 244.
+Package pdftex.def Info: Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png  used on input line 246.
 (pdftex.def)             Requested size: 218.51521pt x 170.07224pt.
 
+
+Package fancyhdr Warning: \headheight is too small (10.0pt): 
+(fancyhdr)                Make it at least 14.49998pt, for example:
+(fancyhdr)                \setlength{\headheight}{14.49998pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
+
+[43 <./Imagenes/AN2017-46 Turn Off Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png (PNG copy)>]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 253.
-LaTeX Info: Redefining \% on input line 253.
+LaTeX Info: Redefining \. on input line 308.
+LaTeX Info: Redefining \% on input line 308.
 
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -1964,7 +2002,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[42]
+[44]) (./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
 (fancyhdr)                Make it at least 14.49998pt, for example:
@@ -1972,30 +2010,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[43 <./Imagenes/AN2017-46 Turn On Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn On Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn On Waveform.png (PNG copy)>]
-LaTeX Info: Redefining \. on input line 253.
-LaTeX Info: Redefining \% on input line 253.
-
-
-Package fancyhdr Warning: \headheight is too small (10.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
-
-[44 <./Imagenes/AN2017-46 Turn Off Waveform.png> <./Imagenes/MOSFET (Ideal, Switching) Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET Turn Off Waveform.png (PNG copy)> <./Imagenes/N-Channel MOSFET SPICE Turn Off Waveform.png (PNG copy)>]
-Overfull \hbox (15.9871pt too wide) in paragraph at lines 260--297
- [][] 
- []
-
-
-Package fancyhdr Warning: \headheight is too small (10.0pt): 
-(fancyhdr)                Make it at least 14.49998pt, for example:
-(fancyhdr)                \setlength{\headheight}{14.49998pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
-
-[45]) (./Capitulos/Capitulo 6 - Responsabilidad Profesional y Sostenibilidad.tex
+[45]
 LaTeX Info: Redefining \. on input line 1.
 LaTeX Info: Redefining \% on input line 1.
 
@@ -2006,7 +2021,9 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[46]
+[46
+
+]
 Cap\'{\i }tulo 6.
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -2015,9 +2032,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
-[47
-
-]
+[47]
 Package acronym Info: Label `acro:IEC' newly defined as it shall be overridden
 although it is yet undefined on input line 26.
 LaTeX Info: Redefining \. on input line 38.
@@ -2031,22 +2046,22 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [48]
-<Imagenes/ODS 7.png, id=328, 722.7pt x 722.7pt>
+<Imagenes/ODS 7.png, id=335, 722.7pt x 722.7pt>
 File: Imagenes/ODS 7.png Graphic file (type png)
 <use Imagenes/ODS 7.png>
 Package pdftex.def Info: Imagenes/ODS 7.png  used on input line 45.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 9.png, id=329, 722.7pt x 722.7pt>
+<Imagenes/ODS 9.png, id=336, 722.7pt x 722.7pt>
 File: Imagenes/ODS 9.png Graphic file (type png)
 <use Imagenes/ODS 9.png>
 Package pdftex.def Info: Imagenes/ODS 9.png  used on input line 47.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 11.png, id=330, 722.7pt x 722.7pt>
+<Imagenes/ODS 11.png, id=337, 722.7pt x 722.7pt>
 File: Imagenes/ODS 11.png Graphic file (type png)
 <use Imagenes/ODS 11.png>
 Package pdftex.def Info: Imagenes/ODS 11.png  used on input line 49.
 (pdftex.def)             Requested size: 100.15425pt x 100.15175pt.
-<Imagenes/ODS 13.png, id=331, 722.7pt x 722.7pt>
+<Imagenes/ODS 13.png, id=338, 722.7pt x 722.7pt>
 File: Imagenes/ODS 13.png Graphic file (type png)
 <use Imagenes/ODS 13.png>
 Package pdftex.def Info: Imagenes/ODS 13.png  used on input line 51.
@@ -2154,8 +2169,8 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 [57]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
-LaTeX Info: Redefining \. on input line 19.
-LaTeX Info: Redefining \% on input line 19.
+LaTeX Info: Redefining \. on input line 18.
+LaTeX Info: Redefining \% on input line 18.
 
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -2165,7 +2180,7 @@ Package fancyhdr Warning: \headheight is too small (10.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-4.49998pt}.
 
 [58]
-Package acronym Info: Label `acro:NTC' overridden on input line 29.
+Package acronym Info: Label `acro:NTC' overridden on input line 28.
 ))
 
 Package fancyhdr Warning: \headheight is too small (10.0pt): 
@@ -2603,18 +2618,18 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 34043 strings out of 467168
- 684189 string characters out of 5413705
- 1980091 words of memory out of 5000000
- 62709 multiletter control sequences out of 15000+600000
+ 34039 strings out of 467168
+ 684267 string characters out of 5413705
+ 1980086 words of memory out of 5000000
+ 62705 multiletter control sequences out of 15000+600000
  650300 words of font info for 88 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 104i,17n,134p,1606b,3161s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 104i,17n,134p,1592b,3161s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmr8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy8.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/bera/fvmr8a.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbi1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2074.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfbx2488.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfcc1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfrm1440.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sfti1200.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/cm-super/sftt1200.pfb>
-Output written on main.pdf (93 pages, 6505441 bytes).
+Output written on main.pdf (95 pages, 6502816 bytes).
 PDF statistics:
- 560 PDF objects out of 1000 (max. 8388607)
- 321 compressed objects within 4 object streams
+ 566 PDF objects out of 1000 (max. 8388607)
+ 325 compressed objects within 4 object streams
  0 named destinations out of 1000 (max. 500000)
  273 words of extra memory for PDF output out of 10000 (max. 10000000)
 

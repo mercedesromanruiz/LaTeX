@@ -20,7 +20,7 @@
 \contentsline {chapter}{\numberline {4}Modelado del MOSFET de SiC en Simulink}{29}{}%
 \contentsline {section}{\numberline {4.1}Bloque MOSFET (Ideal, Switching) con puerto térmico}{29}{}%
 \contentsline {section}{\numberline {4.2}N-Channel MOSFET}{31}{}%
-\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la hoja de datos}{32}{}%
+\contentsline {subsection}{\numberline {4.2.1}Parametrización a partir de la nota de aplicación}{32}{}%
 \contentsline {subsection}{\numberline {4.2.2}Parametrización a partir del modelo SPICE del fabricante}{34}{}%
 \contentsline {chapter}{\numberline {5}Validación y comparativa de resultados}{37}{}%
 \contentsline {section}{\numberline {5.1}Comportamiento estático}{37}{}%
